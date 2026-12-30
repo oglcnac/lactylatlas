@@ -1,0 +1,25 @@
+{
+  "package": "pdbe-molstar",
+  "version": "3.12.0",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "file": "pdbe-molstar-plugin.js",
+      "bytes": 6098173,
+      "sha256": "965e97ab30aac25b90adb9e5037cd61624d7503aee8641a4322510dd5f36185d",
+      "source": "node_modules/pdbe-molstar/build/pdbe-molstar-plugin.js"
+    },
+    {
+      "file": "pdbe-molstar-light.css",
+      "bytes": 80807,
+      "sha256": "d7b3ce051de3f229ca686737116b60a31b190b23a2aba0fe32fc0dfb9699aa5a",
+      "source": "node_modules/pdbe-molstar/build/pdbe-molstar-light.css"
+    },
+    {
+      "file": "pdbe-molstar-plugin.js.LICENSE.txt",
+      "bytes": 2584,
+      "sha256": "c5d4008581e7d65c10fc61651039254d953b605001378a4aa04ecf99b15d71ce",
+      "source": "node_modules/pdbe-molstar/build/pdbe-molstar-plugin.js.LICENSE.txt"
+    }
+  ]
+}

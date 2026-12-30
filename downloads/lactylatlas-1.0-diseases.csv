@@ -1,0 +1,975 @@
+﻿disease_group,disease,histone_mark,species,accession,gene_name,position,papers,pmids
+Cancer,Liver cancer,H3K18,,,,,18,39099416;42265306;42910221;39990209;41454479;38939041;41731604;41952973;41980209;41987314;41996004;42193960;42676762;43073257;39976163;40050608;40305758;39422696
+Cancer,Liver cancer,H3K9,,,,,9,38670996;39099416;42265306;42910221;39990209;41731604;41980209;42676762;43073257
+Cancer,Liver cancer,H3K14,,,,,6,39099416;42265306;39990209;42676762;43073257;39890782
+Cancer,Liver cancer,H4K5,,,,,5,39099416;42265306;42910221;39990209;38939041
+Cancer,Liver cancer,H3K56,,,,,4,39099416;42265306;43073257;39311688
+Cancer,Liver cancer,H4K8,,,,,4,39099416;42265306;42910221;39990209
+Cancer,Liver cancer,H4K12,,,,,4,39099416;42265306;42910221;42481450
+Cancer,Liver cancer,H3K23,,,,,3,42265306;41980209;43073257
+Cancer,Liver cancer,H3K27,,,,,2,39990209;43073257
+Cancer,Liver cancer,H4K16,,,,,2,39099416;39990209
+Cancer,Liver cancer,,human,O60218,AKR1B10,173,1,41454479
+Cancer,Liver cancer,,human,P04075,ALDOA,230,1,39099416
+Cancer,Liver cancer,,human,P04075,ALDOA,322,1,39099416
+Cancer,Liver cancer,,human,Q9UBL3,ASH2L,312,1,40726441
+Cancer,Liver cancer,,human,P54132,BLM,24,1,40634292
+Cancer,Liver cancer,,human,P54132,BLM,31,1,40634292
+Cancer,Liver cancer,,human,P54132,BLM,38,1,40634292
+Cancer,Liver cancer,,human,O00425,IGF2BP3,76,1,39450426
+Cancer,Liver cancer,,human,O43175,PHGDH,394,1,43034283
+Cancer,Liver cancer,,mouse,P16546,Sptan1,1952,1,41243220
+Cancer,Liver cancer,,mouse,P16546,Sptan1,1957,1,41243220
+Cancer,Liver cancer,,human,Q9ULW0,TPX2,249,1,40107714
+Cancer,Colorectal cancer,H3K18,,,,,12,41482854;38769664;35959377;42412281;42844248;40405491;40665344;40707783;40775002;40784984;41399129;38216551
+Cancer,Colorectal cancer,H4K8,,,,,5,40113760;41482854;38769664;41387417;35959377
+Cancer,Colorectal cancer,H4K12,,,,,4,40113760;41482854;38769664;41387417
+Cancer,Colorectal cancer,H3K9,,,,,3,38670996;41482854;40707783
+Cancer,Colorectal cancer,H4K5,,,,,3,40113760;41482854;35959377
+Cancer,Colorectal cancer,H3K23,,,,,2,38769664;41387417
+Cancer,Colorectal cancer,H3K14,,,,,1,40707783
+Cancer,Colorectal cancer,H4K16,,,,,1,40113760
+Cancer,Colorectal cancer,,human,O95573,ACSL3,679,1,42380090
+Cancer,Colorectal cancer,,human,P07355,ANXA2,49,1,40900785
+Cancer,Colorectal cancer,,human,Q13185,CBX3,10,1,39018247
+Cancer,Colorectal cancer,,human,Q9HCK8,CHD8,246,1,40900785
+Cancer,Colorectal cancer,,human,Q96C19,EFHD2,9,1,42336814
+Cancer,Colorectal cancer,,human,Q96C19,EFHD2,188,1,42336814
+Cancer,Colorectal cancer,,human,Q96C19,EFHD2,233,1,42336814
+Cancer,Colorectal cancer,,human,P00367,GLUD1,503,1,43068981
+Cancer,Colorectal cancer,,human,Q13547,HDAC1,412,1,39888307
+Cancer,Colorectal cancer,,mouse,O09106,Hdac1,412,1,39888307
+Cancer,Colorectal cancer,,human,P08238,HSP90AB1,186,1,40900785
+Cancer,Colorectal cancer,,human,P43243,MATR3,487,1,40900785
+Cancer,Colorectal cancer,,human,Q08J23,NSUN2,356,1,38769664
+Cancer,Colorectal cancer,,human,O60927,PPP1R11,59,1,41793212
+Cancer,Colorectal cancer,,human,Q06830,PRDX1,178,1,40900785
+Cancer,Colorectal cancer,,human,Q9UKM9,RALY,165,1,40900785
+Cancer,Colorectal cancer,,mouse,Q6Q899,Rigi,852,1,38890429
+Cancer,Colorectal cancer,,human,P40879,SLC26A3,536,1,41617682
+Cancer,Colorectal cancer,,human,O95347,SMC2,749,1,40900785
+Cancer,Colorectal cancer,,human,P60174,TPI1,142,1,43199422
+Cancer,Colorectal cancer,,human,P60174,TPI1,188,1,43199422
+Cancer,Colorectal cancer,,mouse,P17751,Tpi1,142,1,43199422
+Cancer,Colorectal cancer,,mouse,P17751,Tpi1,188,1,43199422
+Cancer,Colorectal cancer,,human,Q14258,TRIM25,392,1,40900785
+Cancer,Colorectal cancer,,human,Q16881,TXNRD1,129,1,40900785
+Cancer,Colorectal cancer,,human,Q9NQZ2,UTP3,12,1,40900785
+Cancer,Colorectal cancer,,human,Q69YN4,VIRMA,1713,1,41017455
+Cancer,Gastric cancer,H3K18,,,,,5,41688430;38512451;38041125;42157923;40796546
+Cancer,Gastric cancer,H3K9,,,,,3,41688430;38041125;42157923
+Cancer,Gastric cancer,H4K12,,,,,3,41688430;41896533;38041125
+Cancer,Gastric cancer,H3K56,,,,,2,38041125;42157923
+Cancer,Gastric cancer,H4K8,,,,,2,41688430;38041125
+Cancer,Gastric cancer,H4K5,,,,,1,41688430
+Cancer,Gastric cancer,,human,P02655,APOC2,70,1,38981044
+Cancer,Gastric cancer,,mouse,Q05020,Apoc2,67,1,38981044
+Cancer,Gastric cancer,,human,P04626,ERBB2,1171,1,42860555
+Cancer,Gastric cancer,,human,P40939,HADHA,350,1,42958722
+Cancer,Gastric cancer,,human,P40939,HADHA,406,1,42958722
+Cancer,Gastric cancer,,mouse,Q8BMS1,Hadha,406,1,42958722
+Cancer,Gastric cancer,,human,Q86W50,METTL16,229,1,37863889
+Cancer,Gastric cancer,,human,Q86W50,METTL16,410,1,37863889
+Cancer,Gastric cancer,,human,O60934,NBN,388,1,38961290
+Cancer,Gastric cancer,,human,P31949,S100A11,27,1,42423863
+Cancer,Gastric cancer,,human,P31949,S100A11,55,1,42423863
+Cancer,Gastric cancer,,human,P28347,TEAD1,108,1,38512451
+Cancer,Gastric cancer,,human,P46937,YAP1,90,1,38512451
+Cancer,Pancreatic cancer,H3K18,,,,,10,42109266;40298941;41051446;41309519;41691486;42363279;42845029;39591911;40610403;38711083
+Cancer,Pancreatic cancer,H3K9,,,,,3,42109266;40298941;41051446
+Cancer,Pancreatic cancer,H3K14,,,,,2,42109266;40298941
+Cancer,Pancreatic cancer,H4K8,,,,,2,42109266;40298941
+Cancer,Pancreatic cancer,H4K12,,,,,2,42109266;41051446
+Cancer,Pancreatic cancer,H4K16,,,,,2,42109266;40298941
+Cancer,Pancreatic cancer,H2BK16,,,,,1,42109266
+Cancer,Pancreatic cancer,H3K27,,,,,1,41051446
+Cancer,Pancreatic cancer,H4K5,,,,,1,42109266
+Cancer,Pancreatic cancer,,human,Q13185,CBX3,10,1,39018247
+Cancer,Pancreatic cancer,,human,O43768,ENSA,63,1,39883522
+Cancer,Pancreatic cancer,,mouse,P60840,Ensa,63,1,39883522
+Cancer,Pancreatic cancer,,human,Q08J23,NSUN2,441,1,41356184
+Cancer,Pancreatic cancer,,human,Q08J23,NSUN2,640,1,41356184
+Cancer,Pancreatic cancer,,human,Q08J23,NSUN2,692,1,41356184
+Cancer,Pancreatic cancer,,human,Q08J23,NSUN2,712,1,41356184
+Cancer,Pancreatic cancer,,human,P19484,TFEB,91,1,39196068
+Cancer,Esophageal cancer,H3K9,,,,,5,38670996;40470706;41816976;42928409;40252727
+Cancer,Esophageal cancer,H3K18,,,,,5,38989468;40470706;41816976;42928409;43151263
+Cancer,Esophageal cancer,H4K12,,,,,3,38989468;40470706;41816976
+Cancer,Esophageal cancer,H3K14,,,,,2,40470706;42928409
+Cancer,Esophageal cancer,H4K8,,,,,2,38989468;40470706
+Cancer,Esophageal cancer,H4K16,,,,,2,38989468;40470706
+Cancer,Esophageal cancer,H2BK16,,,,,1,40470706
+Cancer,Esophageal cancer,H3K23,,,,,1,42928409
+Cancer,Esophageal cancer,H4K5,,,,,1,40470706
+Cancer,Esophageal cancer,,human,O43809,NUDT21,23,1,40425546
+Cancer,Esophageal cancer,,human,P40763,STAT3,631,1,42281240
+Cancer,Lung cancer,H3K18,,,,,10,41624845;41736683;42236665;42382700;40539245;40548893;40552757;40717692;41345704;37775731
+Cancer,Lung cancer,H3K9,,,,,3,38670996;41736683;37775731
+Cancer,Lung cancer,H4K12,,,,,3,42157854;41624845;37587486
+Cancer,Lung cancer,H4K8,,,,,2,43064722;34150616
+Cancer,Lung cancer,H3K14,,,,,1,37775731
+Cancer,Lung cancer,H3K27,,,,,1,41736683
+Cancer,Lung cancer,,human,P02655,APOC2,70,1,38981044
+Cancer,Lung cancer,,mouse,Q05020,Apoc2,67,1,38981044
+Cancer,Lung cancer,,human,Q9NZQ7,CD274,280,1,41864972
+Cancer,Lung cancer,,human,O14929,HAT1,15,1,41271679
+Cancer,Lung cancer,,human,Q9NZI8,IGF2BP1,228,1,42350387
+Cancer,Lung cancer,,human,P00338,LDHA,81,1,41190808
+Cancer,Lung cancer,,human,P00338,LDHA,318,1,41190808
+Cancer,Lung cancer,,human,P27694,RPA1,88,1,41271679
+Cancer,Lung cancer,,human,P27694,RPA1,163,1,41271679
+Cancer,Lung cancer,,human,P27694,RPA1,167,1,41271679
+Cancer,Lung cancer,,human,P27694,RPA1,267,1,41271679
+Cancer,Lung cancer,,human,P61956,SUMO2,11,1,41057295
+Cancer,Lung cancer,,human,P04637,TP53,120,1,41637551
+Cancer,Breast cancer,H3K18,,,,,5,39922804;39950833;40784455;41326912;38905316
+Cancer,Breast cancer,H3K9,,,,,1,38670996
+Cancer,Breast cancer,H3K14,,,,,1,40059196
+Cancer,Breast cancer,H4K12,,,,,1,38779451
+Cancer,Breast cancer,H4K79,,,,,1,40849487
+Cancer,Breast cancer,H4K91,,,,,1,40849487
+Cancer,Breast cancer,,human,P04406,GAPDH,215,2,40849487;38779451
+Cancer,Breast cancer,,human,P08237,PFKM,678,2,40849487;41454718
+Cancer,Breast cancer,,human,P68133,ACTA1,328,1,38779451
+Cancer,Breast cancer,,human,P68133,ACTA1,330,1,38779451
+Cancer,Breast cancer,,human,P04075,ALDOA,13,1,40849487
+Cancer,Breast cancer,,human,P04075,ALDOA,14,1,42131586
+Cancer,Breast cancer,,human,P04075,ALDOA,99,1,42131586
+Cancer,Breast cancer,,human,P04075,ALDOA,322,1,40849487
+Cancer,Breast cancer,,human,P07355,ANXA2,49,1,40849487
+Cancer,Breast cancer,,human,P54132,BLM,24,1,40634292
+Cancer,Breast cancer,,human,P54132,BLM,31,1,40634292
+Cancer,Breast cancer,,human,P54132,BLM,38,1,40634292
+Cancer,Breast cancer,,human,P13639,EEF2,239,1,38779451
+Cancer,Breast cancer,,human,P06733,ENO1,64,1,41771848
+Cancer,Breast cancer,,human,P06733,ENO1,89,1,40849487
+Cancer,Breast cancer,,human,P06733,ENO1,262,1,41771848
+Cancer,Breast cancer,,human,P04406,GAPDH,194,1,40849487
+Cancer,Breast cancer,,human,P09429,HMGB1,90,1,38779451
+Cancer,Breast cancer,,human,P07910,HNRNPC,8,1,38779451
+Cancer,Breast cancer,,human,P49959,MRE11,673,1,40963916
+Cancer,Breast cancer,,human,O75376,NCOR1,1404,1,40860433
+Cancer,Breast cancer,,human,Q92692,NECTIN2,412,1,42829916
+Cancer,Breast cancer,,human,P06748,NPM1,223,1,38779451
+Cancer,Breast cancer,,human,P06748,NPM1,239,1,38779451
+Cancer,Breast cancer,,human,P19338,NUCLEOLIN,71,1,40849487
+Cancer,Breast cancer,,human,P19338,NUCLEOLIN,132,1,40849487
+Cancer,Breast cancer,,human,P19338,NUCLEOLIN,223,1,40849487
+Cancer,Breast cancer,,human,P19338,NUCLEOLIN,467,1,40849487
+Cancer,Breast cancer,,human,P19338,NUCLEOLIN,477,1,40849487
+Cancer,Breast cancer,,human,P19338,NUCLEOLIN,577,1,40849487
+Cancer,Breast cancer,,human,P17858,PFKL,677,1,41454718
+Cancer,Breast cancer,,human,Q01813,PFKP,688,1,41454718
+Cancer,Breast cancer,,human,P00558,PGK1,131,1,40849487
+Cancer,Breast cancer,,human,P14618,PKM,125,1,42131586
+Cancer,Breast cancer,,human,P78527,PRKDC,2694,1,41454718
+Cancer,Breast cancer,,human,P78527,PRKDC,2908,1,41454718
+Cancer,Breast cancer,,human,Q9P258,RCC2,124,1,40145796
+Cancer,Breast cancer,,human,P61586,RHOA,118,1,41291745
+Cancer,Breast cancer,,human,P61586,RHOA,162,1,41291745
+Cancer,Breast cancer,,human,P27694,RPA1,167,1,42990836
+Cancer,Breast cancer,,human,P31949,S100A11,3,1,38779451
+Cancer,Breast cancer,,human,P31949,S100A11,55,1,38779451
+Cancer,Breast cancer,,human,P42224,STAT1,193,1,41454718
+Cancer,Breast cancer,,human,P62328,TMSB4X,12,1,38779451
+Cancer,Breast cancer,,human,P62328,TMSB4X,26,1,38779451
+Cancer,Breast cancer,,human,P62328,TMSB4X,32,1,38779451
+Cancer,Breast cancer,,human,Q9UPT9,USP22,134,1,42934489
+Cancer,Breast cancer,,mouse,Q5DU02,Usp22,134,1,42934489
+Cancer,Glioma,H3K18,,,,,7,41694603;42206447;41695483;42584947;43086218;38477507;37770937
+Cancer,Glioma,H3K9,,,,,5,38670996;41694603;42206447;43086218;38477507
+Cancer,Glioma,H3K14,,,,,3,41694603;42206447;38477507
+Cancer,Glioma,H4K8,,,,,3,41694603;42206447;41695483
+Cancer,Glioma,H3K56,,,,,2,41694603;38477507
+Cancer,Glioma,H4K12,,,,,2,41694603;42206447
+Cancer,Glioma,H4K16,,,,,2,41694603;41249152
+Cancer,Glioma,H2A.ZK11,,,,,1,41694603
+Cancer,Glioma,H2BK15,,,,,1,41694603
+Cancer,Glioma,H2BK16,,,,,1,41694603
+Cancer,Glioma,H3K23,,,,,1,41694603
+Cancer,Glioma,H4K5,,,,,1,41694603
+Cancer,Glioma,,human,P09622,DLD,445,1,42806865
+Cancer,Glioma,,human,O14929,HAT1,15,1,41694603
+Cancer,Glioma,,human,P27694,RPA1,88,1,41694603
+Cancer,Glioma,,human,Q96QD8,SLC38A2,472,1,43054469
+Cancer,Bladder cancer,H3K18,,,,,7,41408324;42669592;42454028;41757512;41199784;38481182;37684641
+Cancer,Bladder cancer,H3K9,,,,,3,41408324;42669592;42454028
+Cancer,Bladder cancer,H3K14,,,,,3,41408324;42669592;41199784
+Cancer,Bladder cancer,H4K12,,,,,3,41408324;42669592;42454028
+Cancer,Bladder cancer,H4K5,,,,,2,41408324;42669592
+Cancer,Bladder cancer,H4K16,,,,,2,41408324;42669592
+Cancer,Bladder cancer,H3K23,,,,,1,42669592
+Cancer,Bladder cancer,H3K27,,,,,1,42669592
+Cancer,Bladder cancer,H3K56,,,,,1,42669592
+Cancer,Bladder cancer,H4K8,,,,,1,41408324
+Cancer,Bladder cancer,,human,P54132,BLM,24,1,40634292
+Cancer,Bladder cancer,,human,P54132,BLM,31,1,40634292
+Cancer,Bladder cancer,,human,P54132,BLM,38,1,40634292
+Cancer,Bladder cancer,,human,O43143,DHX15,17,1,41408324
+Cancer,Bladder cancer,,human,P09651,HNRNPA1,350,1,41275207
+Cancer,Kidney cancer,H3K18,,,,,5,42270627;42448652;41198650;38233415;35637958
+Cancer,Kidney cancer,H3K14,,,,,1,38233415
+Cancer,Kidney cancer,H3K56,,,,,1,38233415
+Cancer,Kidney cancer,,human,P46937,YAP1,90,1,43015268
+Cancer,Prostate cancer,H3K18,,,,,4,42129130;42062247;42108466;40849495
+Cancer,Prostate cancer,H3K9,,,,,1,42129130
+Cancer,Prostate cancer,H3K14,,,,,1,42129130
+Cancer,Prostate cancer,H4K8,,,,,1,42129130
+Cancer,Prostate cancer,H4K12,,,,,1,42129130
+Cancer,Prostate cancer,H4K16,,,,,1,42129130
+Cancer,Prostate cancer,,human,Q6NXG1,ESRP1,43,1,41760734
+Cancer,Prostate cancer,,human,Q14872,MTF1,218,1,42579622
+Cancer,Ovarian cancer,H3K9,,,,,2,43141097;40083924
+Cancer,Ovarian cancer,H3K18,,,,,2,43141097;41946672
+Cancer,Ovarian cancer,H4K5,,,,,1,43141097
+Cancer,Ovarian cancer,H4K8,,,,,1,43141097
+Cancer,Ovarian cancer,H4K12,,,,,1,43141097
+Cancer,Ovarian cancer,,human,O60885,BRD4,552,1,43178157
+Cancer,Ovarian cancer,,human,O60885,BRD4,561,1,43178157
+Cancer,Ovarian cancer,,human,O60885,BRD4,562,1,43178157
+Cancer,Ovarian cancer,,human,P16220,CREB1,122,1,42212318
+Cancer,Ovarian cancer,,human,Q9UBW7,ZMYM2,529,1,42278240
+Cancer,Cervical cancer,H3K9,,,,,2,38670996;42865485
+Cancer,Cervical cancer,H3K18,,,,,2,42865485;42082464
+Cancer,Cervical cancer,H3K23,,,,,1,42865485
+Cancer,Cervical cancer,H4K5,,,,,1,42865485
+Cancer,Cervical cancer,H4K8,,,,,1,42865485
+Cancer,Cervical cancer,H4K12,,,,,1,42865485
+Cancer,Cervical cancer,H4K16,,,,,1,42865485
+Cancer,Cervical cancer,,human,Q8N8Z6,DCBLD1,167,1,38291438
+Cancer,Cervical cancer,,human,Q8N8Z6,DCBLD1,172,1,38291438
+Cancer,Cervical cancer,,human,Q8N8Z6,DCBLD1,486,1,38291438
+Cancer,Cervical cancer,,human,Q8N8Z6,DCBLD1,497,1,38291438
+Cancer,Cervical cancer,,human,Q00839,HNRNPU,181,1,42201673
+Cancer,Cervical cancer,,human,Q00839,HNRNPU,247,1,42201673
+Cancer,Endometrial cancer,H3K18,,,,,3,41617670;42065070;38459014
+Cancer,Endometrial cancer,H3K9,,,,,1,38459014
+Cancer,Endometrial cancer,H3K14,,,,,1,38459014
+Cancer,Endometrial cancer,H3K27,,,,,1,38459014
+Cancer,Endometrial cancer,H3K56,,,,,1,38459014
+Cancer,Endometrial cancer,,human,O00425,IGF2BP3,280,1,42775431
+Cancer,Endometrial cancer,,human,P08237,PFKM,678,1,39897127
+Cancer,Endometrial cancer,,human,P08047,SP1,19,1,41847349
+Cancer,Head and neck cancer,H3K18,,,,,2,41857010;42774366
+Cancer,Head and neck cancer,,human,P00338,LDHA,81,1,42910212
+Cancer,Head and neck cancer,,human,P00338,LDHA,318,1,42910212
+Cancer,Thyroid cancer,H3K18,,,,,3,41208879;42045183;39920772
+Cancer,Thyroid cancer,H3K9,,,,,1,41208879
+Cancer,Thyroid cancer,H3K14,,,,,1,41208879
+Cancer,Thyroid cancer,H3K27,,,,,1,41208879
+Cancer,Thyroid cancer,H4K12,,,,,1,41208879
+Cancer,Thyroid cancer,,human,P13010,XRCC5,265,1,42397052
+Cancer,Melanoma,H3K18,,,,,7,39990209;40670430;40692663;41053006;38118002;36613471;33726814
+Cancer,Melanoma,H3K9,,,,,1,39990209
+Cancer,Melanoma,H3K14,,,,,1,39990209
+Cancer,Melanoma,H3K27,,,,,1,39990209
+Cancer,Melanoma,H4K5,,,,,1,39990209
+Cancer,Melanoma,H4K8,,,,,1,39990209
+Cancer,Melanoma,H4K16,,,,,1,39990209
+Cancer,"Leukemia, lymphoma or myeloma",H3K18,,,,,4,37777506;42864554;40193528;38118002
+Cancer,"Leukemia, lymphoma or myeloma",H4K5,,,,,1,37777506
+Cancer,"Leukemia, lymphoma or myeloma",H4K8,,,,,1,37777506
+Cancer,"Leukemia, lymphoma or myeloma",H4K12,,,,,1,37777506
+Cancer,Other or unnamed cancer,H3K18,,,,,9,41310104;38918851;35672301;42439407;42196594;42750190;43119944;40765834;37760477
+Cancer,Other or unnamed cancer,H3K9,,,,,4,41310104;38918851;42439407;42750190
+Cancer,Other or unnamed cancer,H3K14,,,,,4,41310104;38918851;35672301;42750190
+Cancer,Other or unnamed cancer,H4K12,,,,,4,41310104;38918851;35672301;42439407
+Cancer,Other or unnamed cancer,H3K27,,,,,2,41310104;42750190
+Cancer,Other or unnamed cancer,H4K8,,,,,2,41310104;35672301
+Cancer,Other or unnamed cancer,H3K23,,,,,1,42750190
+Cancer,Other or unnamed cancer,H3K56,,,,,1,42750190
+Cancer,Other or unnamed cancer,H4K5,,,,,1,38918851
+Cancer,Other or unnamed cancer,,human,Q99873,PRMT1,134,1,40884268
+Cancer,Other or unnamed cancer,,human,Q99873,PRMT1,145,1,40884268
+Cancer,Other or unnamed cancer,,human,P25490,YY1,183,1,40021626
+Infection and sepsis,Sepsis,H3K18,,,,,13,38767134;40825908;42444621;41398160;41599696;42606030;39721014;41799201;42627899;42875879;43138267;41078093;35069560
+Infection and sepsis,Sepsis,H3K9,,,,,4,38767134;41398160;41599696;42606030
+Infection and sepsis,Sepsis,H3K14,,,,,4,41398160;41599696;42606030;39822760
+Infection and sepsis,Sepsis,H3K23,,,,,3,40825908;41599696;42606030
+Infection and sepsis,Sepsis,H4K5,,,,,3,40825908;41398160;41599696
+Infection and sepsis,Sepsis,H3K27,,,,,2,41599696;42606030
+Infection and sepsis,Sepsis,H4K8,,,,,2,40825908;41398160
+Infection and sepsis,Sepsis,H4K12,,,,,2,41398160;41599696
+Infection and sepsis,Sepsis,H4K16,,,,,2,41398160;41599696
+Infection and sepsis,Sepsis,H3K56,,,,,1,41599696
+Infection and sepsis,Sepsis,,rat,P48037,Anxa6,299,1,42670451
+Infection and sepsis,Sepsis,,rat,O88656,Arpc1b,308,1,42670451
+Infection and sepsis,Sepsis,,rat,Q62736,Cald1,524,1,42670451
+Infection and sepsis,Sepsis,,rat,Q66HL2,Cttn,255,1,42670451
+Infection and sepsis,Sepsis,,mouse,P08046,Egr1,364,1,39721014
+Infection and sepsis,Sepsis,,mouse,P08046,Egr1,402,1,39721014
+Infection and sepsis,Sepsis,,human,P06733,ENO1,64,1,41532698
+Infection and sepsis,Sepsis,,human,P06733,ENO1,71,1,41532698
+Infection and sepsis,Sepsis,,human,P06733,ENO1,239,1,41532698
+Infection and sepsis,Sepsis,,mouse,P26040,Ezr,3,1,38767134
+Infection and sepsis,Sepsis,,mouse,P26040,Ezr,143,1,38767134
+Infection and sepsis,Sepsis,,mouse,P26040,Ezr,162,1,38767134
+Infection and sepsis,Sepsis,,mouse,P26040,Ezr,263,1,38767134
+Infection and sepsis,Sepsis,,mouse,P26040,Ezr,450,1,38767134
+Infection and sepsis,Sepsis,,mouse,P26040,Ezr,523,1,38767134
+Infection and sepsis,Sepsis,,human,Q9Y3D6,FIS1,20,1,37479690
+Infection and sepsis,Sepsis,,mouse,Q9CQ92,Fis1,20,1,37479690
+Infection and sepsis,Sepsis,,human,Q16665,HIF1A,172,1,42444621
+Infection and sepsis,Sepsis,,mouse,Q61221,Hif1a,11,1,42444621
+Infection and sepsis,Sepsis,,mouse,Q61221,Hif1a,12,1,42444621
+Infection and sepsis,Sepsis,,mouse,Q61221,Hif1a,172,1,42444621
+Infection and sepsis,Sepsis,,mouse,P63017,Hspa8,561,1,42977568
+Infection and sepsis,Sepsis,,human,Q7L5N7,LPCAT2,375,1,41057687
+Infection and sepsis,Sepsis,,mouse,Q8BYI6,Lpcat2,375,1,41057687
+Infection and sepsis,Sepsis,,human,Q92982,NINJ1,111,1,42606030
+Infection and sepsis,Sepsis,,human,Q92982,NINJ1,114,1,42606030
+Infection and sepsis,Sepsis,,rat,Q9JJM9,Septin5,10,1,42670451
+Infection and sepsis,Sepsis,,rat,Q9QZR6,Septin9,154,1,42670451
+Infection and sepsis,Infection,H3K18,,,,,4,43105407;40075093;42212328;41384837
+Infection and sepsis,Infection,H4K12,,,,,4,36216028;41417877;40075093;42212328
+Infection and sepsis,Infection,H4K5,,,,,2,43105407;40075093
+Infection and sepsis,Infection,,Toxoplasma gondii,O00834,MIC1,157,2,36216028;35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,Q2PAY2,ROP18,202,2,36216028;35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YH30,CDPK1,341,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F5F3,CDPK2A,165,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F5F3,CDPK2A,729,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F5F3,CDPK2A,777,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YFH6,CDPK9,5,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,P13404,GRA2,52,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,P13404,GRA2,88,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,P13404,GRA2,99,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,P13404,GRA2,116,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,B6KEU8,GRA3,114,1,35610722
+Infection and sepsis,Infection,,human,Q16666,IFI16,90,1,39772686
+Infection and sepsis,Infection,,human,Q16666,IFI16,128,1,39772686
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YWC9,LDH1,43,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YWC9,LDH1,94,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YWC9,LDH1,211,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YWC9,LDH1,218,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A125YWC9,LDH1,322,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F9G8,MIC2,630,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A7J6KDB0,MIC3,83,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A7J6KDB0,MIC3,156,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A7J6KDB0,MIC3,293,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,A0A7J6KDB0,MIC3,356,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,Q9XZH7,MIC4,74,1,35610722
+Infection and sepsis,Infection,,Toxoplasma gondii,Q9XZH7,MIC4,211,1,35610722
+Infection and sepsis,Infection,,human,Q9H0A0,NAT10,290,1,38879723
+Infection and sepsis,Infection,,human,O60934,NBN,388,1,39772686
+Infection and sepsis,Infection,,human,P00558,PGK1,361,1,41603270
+Infection and sepsis,Infection,,human,P14618,PKM,62,1,39772686
+Infection and sepsis,Infection,,human,Q96PK6,RBM14,600,1,39772686
+Infection and sepsis,Infection,,Toxoplasma gondii,S8GK12,RON6,1170,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F3X8,ROP9,79,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F3X8,ROP9,138,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F3X8,ROP9,144,1,36216028
+Infection and sepsis,Infection,,Toxoplasma gondii,S8F3X8,ROP9,347,1,36216028
+Infection and sepsis,Infection,,Trypanosoma brucei brucei,Q38B42,Tb10.70.1370,240,1,34722503
+Infection and sepsis,Infection,,Trypanosoma brucei brucei,Q385L6,Tb11.02.3210,217,1,34722503
+Infection and sepsis,Infection,,human,Q15007,WTAP,134,1,41384837
+Infection and sepsis,Infection,,human,Q9BYJ9,YTHDF1,517,1,39496835
+Infection and sepsis,Infection,,human,Q9BYJ9,YTHDF1,521,1,39496835
+Heart and vessels,Myocardial infarction or ischemia,H3K18,,,,,4,40452820;41507543;42769776;38421727
+Heart and vessels,Myocardial infarction or ischemia,H3K9,,,,,2,40452820;38421727
+Heart and vessels,Myocardial infarction or ischemia,H3K14,,,,,2,40452820;38421727
+Heart and vessels,Myocardial infarction or ischemia,H3K56,,,,,1,38421727
+Heart and vessels,Myocardial infarction or ischemia,H4K5,,,,,1,40452820
+Heart and vessels,Myocardial infarction or ischemia,H4K8,,,,,1,40452820
+Heart and vessels,Myocardial infarction or ischemia,H4K12,,,,,1,40452820
+Heart and vessels,Myocardial infarction or ischemia,H4K16,,,,,1,40452820
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q9CZU6,Cs,57,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q61656,Ddx5,33,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,rat,P04636,Mdh2,241,1,39467114
+Heart and vessels,Myocardial infarction or ischemia,,mouse,P08249,Mdh2,241,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q02566,Myh6,83,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q02566,Myh6,503,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q02566,Myh6,659,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q02566,Myh6,1318,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q02566,Myh6,1653,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q02566,Myh6,1897,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,human,Q01813,PFKP,688,1,41919225
+Heart and vessels,Myocardial infarction or ischemia,,mouse,P31725,S100a9,26,1,41066195
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q8K2B3,Sdha,250,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q9CQA3,Sdhb,125,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q9WUM5,Suclg1,192,1,41089239
+Heart and vessels,Myocardial infarction or ischemia,,mouse,Q9Z2I8,Suclg2,109,1,41089239
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H3K18,,,,,5,41143277;41398160;39205384;38486199;42957636
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H4K12,,,,,4,41143277;41398160;39205384;38486199
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H3K9,,,,,3,41398160;39205384;42168655
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H4K5,,,,,3,41143277;41398160;39205384
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H3K14,,,,,2,41398160;39205384
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H4K8,,,,,2,41143277;41398160
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H3K23,,,,,1,41143277
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H3K27,,,,,1,42957636
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",H4K16,,,,,1,41398160
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1249,2,42505874;37443257
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1533,2,42505874;37443257
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1897,2,42505874;37443257
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8BWT1,Acaa2,214,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8K370,Acad10,1056,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P45952,Acadm,179,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P45952,Acadm,212,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50544,Acadvl,277,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99KI0,Aco2,31,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99KI0,Aco2,409,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O55137,Acot1,42,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O55137,Acot1,304,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9R0Y5,Ak1,27,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9R0Y5,Ak1,100,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,rat,P02770,Alb,588,1,43213844
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P07724,Alb,212,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P07724,Alb,223,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P07724,Alb,376,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P07724,Alb,588,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O55143,Atp2a2,502,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q03265,Atp5f1a,239,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q03265,Atp5f1a,427,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q03265,Atp5f1a,503,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q03265,Atp5f1a,531,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P56480,Atp5f1b,522,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q91VR2,Atp5f1c,83,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q91VR2,Atp5f1c,138,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P56135,Atp5mf,8,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CQQ7,Atp5pb,249,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P97450,Atp5pf,79,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9JLZ3,Auh,75,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8CEI1,Bola3,76,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P19783,Cox4i1,60,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q62425,Coxfa4,10,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P23927,Cryab,174,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CZU6,Cs,103,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CZU6,Cs,321,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CZU6,Cs,366,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CZU6,Cs,370,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CZU6,Cs,450,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50462,Csrp3,9,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50462,Csrp3,109,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50462,Csrp3,113,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50462,Csrp3,119,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CQ62,Decr1,106,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CQ62,Decr1,260,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P31001,Des,298,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O08749,Dld,159,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9D2G2,Dlst,155,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O35459,Ech1,230,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8BH95,Echs1,101,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P42125,Eci1,76,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P21550,Eno3,80,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99LC5,Etfa,62,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99LC5,Etfa,69,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99LC5,Etfa,331,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P11404,Fabp3,15,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P97807,Fh,169,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P97807,Fh,170,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9D172,Gatd3,155,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9D172,Gatd3,231,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P05202,Got2,82,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P05202,Got2,396,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P05202,Got2,404,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q61425,Hadh,81,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q61425,Hadh,212,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8BMS1,Hadha,262,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8BMS1,Hadha,625,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99JY0,Hadhb,189,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99JY0,Hadhb,292,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P01942,Hba,8,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P01942,Hba,57,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P02088,Hbb-b1,67,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P38647,Hspa9,345,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P63038,Hspd1,292,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P54071,Idh2,133,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P54071,Idh2,280,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P54071,Idh2,384,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9D6R2,Idh3a,223,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8CAQ8,Immt,102,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8CAQ8,Immt,450,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9JKS4,Ldb3,218,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9JKS4,Ldb3,507,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9Z2I0,Letm1,458,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P04247,Mb,51,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P04247,Mb,57,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P04247,Mb,97,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q99MR8,Mccc1,233,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P08249,Mdh2,157,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P08249,Mdh2,335,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9DB15,Mrpl12,145,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O70468,Mybpc3,193,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,human,P13533,MYH6,1897,1,37443257
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,58,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,72,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,566,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,867,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,878,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,912,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,914,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,922,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1056,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1175,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1264,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1307,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1326,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1446,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1581,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1643,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1773,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1786,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1793,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1840,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q02566,Myh6,1921,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q91Z83,Myh7,942,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2AQP0,Myh7b,958,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2AQP0,Myh7b,959,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P51667,Myl2,62,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P51667,Myl2,91,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P09542,Myl3,19,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P09542,Myl3,109,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CQZ6,Ndufb3,40,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9DCT2,Ndufs3,258,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8K3J1,Ndufs8,42,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8K3J1,Ndufs8,51,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9D6J6,Ndufv2,158,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9DC07,Nebl,148,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,O55126,Nipsnap2,53,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q60597,Ogdh,534,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9D0K2,Oxct1,446,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P35486,Pdha1,83,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P35486,Pdha1,313,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P47857,Pfkm,678,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q80U76,Rrs1,36,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8K2B3,Sdha,485,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8K2B3,Sdha,498,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q8K2B3,Sdha,517,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P48962,Slc25a4,63,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P51881,Slc25a5,166,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CR62,Slc25a11,256,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9Z2I9,Sucla2,139,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9Z2I9,Sucla2,143,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9WUM5,Suclg1,48,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9WUM5,Suclg1,90,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9WUM5,Suclg1,94,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9WUM5,Suclg1,308,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9Z2I8,Suclg2,74,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P48787,Tnni3,107,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50752,Tnnt2,137,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P50752,Tnnt2,230,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P58771,Tpm1,48,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P58771,Tpm1,65,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P58771,Tpm1,77,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P58771,Tpm1,152,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P58771,Tpm1,161,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,P58771,Tpm1,168,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q1XH17,Trim72,398,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,477,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,698,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,928,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,2029,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,2502,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,13401,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,13499,1,42029413
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,A2ASS6,Ttn,22412,1,42505874
+Heart and vessels,"Heart failure, hypertrophy or cardiomyopathy",,mouse,Q9CR68,Uqcrfs1,101,1,42505874
+Heart and vessels,Atherosclerosis,H3K18,,,,,2,42653395;42032694
+Heart and vessels,Atherosclerosis,H3K9,,,,,1,42653395
+Heart and vessels,Atherosclerosis,H3K14,,,,,1,42653395
+Heart and vessels,Atherosclerosis,H4K5,,,,,1,42653395
+Heart and vessels,Atherosclerosis,H4K8,,,,,1,42653395
+Heart and vessels,Atherosclerosis,H4K12,,,,,1,42653395
+Heart and vessels,Atherosclerosis,H4K16,,,,,1,42653395
+Heart and vessels,Atherosclerosis,,human,P51608,MECP2,271,1,39113793
+Heart and vessels,Atherosclerosis,,mouse,Q9Z2D6,Mecp2,271,1,39113793
+Heart and vessels,Pulmonary hypertension,H3K18,,,,,1,41243803
+Heart and vessels,Pulmonary hypertension,H4K12,,,,,1,42929872
+Heart and vessels,"Aneurysm, valve and other vascular disease",H3K9,,,,,2,42990878;40556754
+Heart and vessels,"Aneurysm, valve and other vascular disease",H3K18,,,,,2,43078769;41213933
+Heart and vessels,"Aneurysm, valve and other vascular disease",H3K14,,,,,1,42990878
+Heart and vessels,"Aneurysm, valve and other vascular disease",,human,P25705,ATP5F1A,531,1,40800583
+Heart and vessels,"Aneurysm, valve and other vascular disease",,human,P04406,GAPDH,194,1,40860435
+Heart and vessels,"Aneurysm, valve and other vascular disease",,human,P04406,GAPDH,215,1,40860435
+Heart and vessels,"Aneurysm, valve and other vascular disease",,human,P04406,GAPDH,263,1,40860435
+Nervous system,Stroke or cerebral ischemia,H3K9,,,,,6,41608584;43207934;41968454;42046804;42389269;43046041
+Nervous system,Stroke or cerebral ischemia,H3K14,,,,,4,41608584;43207934;41968454;40701963
+Nervous system,Stroke or cerebral ischemia,H3K18,,,,,4,41608584;43207934;41968454;42389269
+Nervous system,Stroke or cerebral ischemia,H4K8,,,,,4,41608584;43207934;41968454;40701963
+Nervous system,Stroke or cerebral ischemia,H4K5,,,,,3,41608584;43207934;40701963
+Nervous system,Stroke or cerebral ischemia,H4K12,,,,,3,41608584;43207934;41968454
+Nervous system,Stroke or cerebral ischemia,H4K16,,,,,2,41608584;43207934
+Nervous system,Stroke or cerebral ischemia,H2BK16,,,,,1,43207934
+Nervous system,Stroke or cerebral ischemia,H3K23,,,,,1,41968454
+Nervous system,Stroke or cerebral ischemia,H3K27,,,,,1,41968454
+Nervous system,Stroke or cerebral ischemia,H3K56,,,,,1,41968454
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,210,2,40271828;41429663
+Nervous system,Stroke or cerebral ischemia,,mouse,P05063,Aldoc,230,1,39113798
+Nervous system,Stroke or cerebral ischemia,,mouse,Q6PIE5,Atp1a2,210,1,39113798
+Nervous system,Stroke or cerebral ischemia,,mouse,Q04447,Ckb,11,1,42468513
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,200,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,249,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,256,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,266,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,271,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,Q9Z2D6,Mecp2,447,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,Q61937,Npm1,221,1,40271828
+Nervous system,Stroke or cerebral ischemia,,mouse,P17225,Ptbp1,258,1,42209452
+Nervous system,Stroke or cerebral ischemia,,mouse,P17225,Ptbp1,452,1,42209452
+Nervous system,Stroke or cerebral ischemia,,mouse,O55042,Snca,96,1,40271828
+Nervous system,Dementia,H4K12,,,,,6,38679634;43047614;37697347;41799935;39809738;41186995
+Nervous system,Dementia,H3K18,,,,,5,38679634;43047614;37697347;41186995;37978517
+Nervous system,Dementia,H4K8,,,,,3,38679634;43047614;37697347
+Nervous system,Dementia,H3K14,,,,,2,37697347;41799935
+Nervous system,Dementia,H3K9,,,,,1,43047614
+Nervous system,Dementia,H3K23,,,,,1,41186995
+Nervous system,Dementia,,rat,P17764,Acat1,171,1,40963935
+Nervous system,Dementia,,rat,P17764,Acat1,302,1,40963935
+Nervous system,Dementia,,rat,P02770,Alb,212,1,40963935
+Nervous system,Dementia,,rat,P02770,Alb,305,1,40963935
+Nervous system,Dementia,,human,P05067,APP,429,1,39744941
+Nervous system,Dementia,,human,P05067,APP,438,1,39744941
+Nervous system,Dementia,,human,P05067,APP,687,1,39744941
+Nervous system,Dementia,,rat,A0A8I6A304,Basp1,25,1,40963935
+Nervous system,Dementia,,rat,O35303,Dnm1l,75,1,40963935
+Nervous system,Dementia,,rat,O35303,Dnm1l,627,1,40963935
+Nervous system,Dementia,,rat,P10824,Gnai1,46,1,40963935
+Nervous system,Dementia,,rat,P10824,Gnai1,132,1,40963935
+Nervous system,Dementia,,rat,P26817,Grk2,545,1,40963935
+Nervous system,Dementia,,rat,A0A0A0MP82,Hba-a3,17,1,40963935
+Nervous system,Dementia,,rat,P82995,Hsp90aa1,58,1,40963935
+Nervous system,Dementia,,rat,P34058,Hsp90ab1,107,1,40963935
+Nervous system,Dementia,,rat,P34058,Hsp90ab1,186,1,40963935
+Nervous system,Dementia,,rat,P34058,Hsp90ab1,347,1,40963935
+Nervous system,Dementia,,human,P42704,LRPPRC,224,1,41942754
+Nervous system,Dementia,,mouse,Q6PB66,Lrpprc,223,1,41942754
+Nervous system,Dementia,,rat,P63086,Mapk1,201,1,40963935
+Nervous system,Dementia,,rat,P63086,Mapk1,342,1,40963935
+Nervous system,Dementia,,rat,A0A8J8XUY4,Mapt,265,1,40963935
+Nervous system,Dementia,,rat,A0A8J8XUY4,Mapt,271,1,40963935
+Nervous system,Dementia,,rat,A0A8I6APA7,Nefh,264,1,40963935
+Nervous system,Dementia,,rat,A0A8I6APA7,Nefh,994,1,40963935
+Nervous system,Dementia,,rat,Q5XI78,Ogdh,401,1,40963935
+Nervous system,Dementia,,rat,Q5XI78,Ogdh,564,1,40963935
+Nervous system,Dementia,,rat,Q5XI78,Ogdh,577,1,40963935
+Nervous system,Dementia,,rat,Q5XI78,Ogdh,897,1,40963935
+Nervous system,Dementia,,rat,Q5XI78,Ogdh,1000,1,40963935
+Nervous system,Dementia,,rat,Q9Z0W5,Pacsin1,51,1,40963935
+Nervous system,Dementia,,rat,Q9Z0W5,Pacsin1,165,1,40963935
+Nervous system,Dementia,,rat,P10687,Plcb1,1011,1,40963935
+Nervous system,Dementia,,rat,P62260,Ywhae,12,1,40963935
+Nervous system,Dementia,,rat,P62260,Ywhae,106,1,40963935
+Nervous system,Dementia,,rat,P62260,Ywhae,118,1,40963935
+Nervous system,Parkinson's disease,H3K9,,,,,1,42850734
+Nervous system,Parkinson's disease,H3K14,,,,,1,42850734
+Nervous system,Parkinson's disease,H3K18,,,,,1,42850734
+Nervous system,Parkinson's disease,H3K23,,,,,1,42850734
+Nervous system,Parkinson's disease,H4K12,,,,,1,42850734
+Nervous system,"Spinal cord, brain or nerve injury",H4K12,,,,,3,42553307;42806831;39939834
+Nervous system,"Spinal cord, brain or nerve injury",H3K18,,,,,1,42898715
+Nervous system,"Spinal cord, brain or nerve injury",H4K8,,,,,1,42819705
+Nervous system,"Spinal cord, brain or nerve injury",,mouse,P97807,Fh,112,1,42801604
+Nervous system,Other nervous or mental disorder,H3K18,,,,,6,42210782;43047614;39457683;42625572;42875879;37978517
+Nervous system,Other nervous or mental disorder,H3K9,,,,,3,42210782;43047614;39457683
+Nervous system,Other nervous or mental disorder,H4K8,,,,,2,43047614;39457683
+Nervous system,Other nervous or mental disorder,H4K12,,,,,2,42210782;43047614
+Nervous system,Other nervous or mental disorder,H4K16,,,,,2,42210782;39457683
+Nervous system,Other nervous or mental disorder,H3K14,,,,,1,42210782
+Nervous system,Other nervous or mental disorder,H3K27,,,,,1,39457683
+Nervous system,Other nervous or mental disorder,H3K56,,,,,1,39457683
+Nervous system,Other nervous or mental disorder,H4K5,,,,,1,42210782
+Nervous system,Other nervous or mental disorder,,mouse,P97807,Fh,112,1,42801604
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,33,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,44,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,50,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,52,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,73,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,98,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,463,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8VHR5,Gatad2b,499,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,O09106,Hdac1,438,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,O09106,Hdac1,473,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q9Z2D6,Mecp2,210,1,41429663
+Nervous system,Other nervous or mental disorder,,mouse,Q8K4B0,Mta1,462,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8K4B0,Mta1,477,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8K4B0,Mta1,626,1,39054523
+Nervous system,Other nervous or mental disorder,,mouse,Q8K4B0,Mta1,631,1,39054523
+Metabolism,Diabetic complications,H3K18,,,,,10,40987895;41186995;38486199;41169201;41624903;41769385;42286157;42807847;40959205;38297099
+Metabolism,Diabetic complications,H4K12,,,,,3,41694585;41186995;38486199
+Metabolism,Diabetic complications,H3K9,,,,,1,42286157
+Metabolism,Diabetic complications,H3K23,,,,,1,41186995
+Metabolism,Diabetic complications,H3K27,,,,,1,42286157
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,141,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,379,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,387,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,396,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,572,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,615,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,621,1,42575439
+Metabolism,Diabetic complications,,mouse,P28271,Aco1,639,1,42575439
+Metabolism,Diabetic complications,,mouse,Q9R0Y5,Ak1,100,1,42029413
+Metabolism,Diabetic complications,,mouse,O35459,Ech1,230,1,42029413
+Metabolism,Diabetic complications,,mouse,P29391,Ftl1,144,1,42575439
+Metabolism,Diabetic complications,,mouse,P97494,Gclc,492,1,42575439
+Metabolism,Diabetic complications,,mouse,P05202,Got2,82,1,42029413
+Metabolism,Diabetic complications,,mouse,O70325,Gpx4,47,1,42575439
+Metabolism,Diabetic complications,,mouse,P47791,Gsr,278,1,42575439
+Metabolism,Diabetic complications,,mouse,P47791,Gsr,318,1,42575439
+Metabolism,Diabetic complications,,mouse,P47791,Gsr,324,1,42575439
+Metabolism,Diabetic complications,,mouse,P47791,Gsr,379,1,42575439
+Metabolism,Diabetic complications,,mouse,P47791,Gsr,448,1,42575439
+Metabolism,Diabetic complications,,mouse,P51855,Gss,178,1,42575439
+Metabolism,Diabetic complications,,mouse,P51855,Gss,186,1,42575439
+Metabolism,Diabetic complications,,mouse,Q61425,Hadh,212,1,42029413
+Metabolism,Diabetic complications,,human,P42704,LRPPRC,224,1,41942754
+Metabolism,Diabetic complications,,mouse,Q6PB66,Lrpprc,223,1,41942754
+Metabolism,Diabetic complications,,rat,D4A986,Mbd2,186,1,42834249
+Metabolism,Diabetic complications,,mouse,Q80U76,Rrs1,36,1,42029413
+Metabolism,Diabetic complications,,mouse,Q8K2B3,Sdha,498,1,42029413
+Metabolism,Diabetic complications,,mouse,Q8K2B3,Sdha,517,1,42029413
+Metabolism,Diabetic complications,,mouse,P10852,Slc3a2,42,1,42575439
+Metabolism,Diabetic complications,,human,P42224,STAT1,193,1,40987895
+Metabolism,Diabetic complications,,mouse,Q921I1,Tf,315,1,42575439
+Metabolism,Diabetic complications,,human,P02786,TFRC,374,1,42575439
+Metabolism,Diabetic complications,,mouse,Q62351,Tfrc,376,1,42575439
+Metabolism,Diabetic complications,,mouse,A2ASS6,Ttn,928,1,42029413
+Metabolism,Diabetic complications,,mouse,A2ASS6,Ttn,13499,1,42029413
+Metabolism,Diabetes or obesity,H3K18,,,,,4,41417635;36430853;41980199;39591911
+Metabolism,Diabetes or obesity,H4K12,,,,,2,41417635;36430853
+Metabolism,Diabetes or obesity,H3K9,,,,,1,41417635
+Metabolism,Diabetes or obesity,H3K14,,,,,1,41417635
+Metabolism,Diabetes or obesity,H4K8,,,,,1,41417635
+Metabolism,Diabetes or obesity,,human,P60174,TPI1,142,1,43199422
+Metabolism,Diabetes or obesity,,human,P60174,TPI1,188,1,43199422
+Metabolism,Diabetes or obesity,,mouse,P17751,Tpi1,142,1,43199422
+Metabolism,Diabetes or obesity,,mouse,P17751,Tpi1,188,1,43199422
+Liver and gut,Fatty liver disease,H3K18,,,,,2,41384837;42104013
+Liver and gut,Fatty liver disease,H3K9,,,,,1,42104013
+Liver and gut,Fatty liver disease,H3K14,,,,,1,42104013
+Liver and gut,Fatty liver disease,H3K27,,,,,1,42104013
+Liver and gut,Fatty liver disease,,mouse,P56198,Cidec,124,1,43005462
+Liver and gut,Fatty liver disease,,human,Q15007,WTAP,134,1,41384837
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,58,1,41298230
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,72,1,41298230
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,82,1,41298230
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,96,1,41298230
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,127,1,41298230
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,132,1,41298230
+Liver and gut,Fatty liver disease,,human,Q96MU7,YTHDC1,565,1,41298230
+Liver and gut,Liver fibrosis or injury,H3K18,,,,,4,42088421;42536664;38202819;38443347
+Liver and gut,Liver fibrosis or injury,H3K9,,,,,1,42088421
+Liver and gut,Liver fibrosis or injury,H3K14,,,,,1,42536664
+Liver and gut,Liver fibrosis or injury,,human,P52789,HK2,346,1,41608618
+Liver and gut,Liver fibrosis or injury,,human,P00338,LDHA,222,1,37886975
+Liver and gut,Liver fibrosis or injury,,human,Q16822,PCK2,100,1,39853940
+Liver and gut,Liver fibrosis or injury,,human,Q16822,PCK2,308,1,39853940
+Liver and gut,Liver fibrosis or injury,,human,Q16822,PCK2,522,1,39853940
+Liver and gut,Liver fibrosis or injury,,mouse,Q8BH04,Pck2,100,1,39853940
+Liver and gut,Liver fibrosis or injury,,human,P00558,PGK1,353,1,41783047
+Liver and gut,Liver fibrosis or injury,,mouse,P09411,Pgk1,353,1,41783047
+Liver and gut,Liver fibrosis or injury,,human,P30405,PPIF,190,1,43194777
+Liver and gut,Liver fibrosis or injury,,mouse,Q99KR7,Ppif,189,1,43194777
+Liver and gut,Inflammatory bowel disease,H3K18,,,,,2,43105407;34899735
+Liver and gut,Inflammatory bowel disease,H4K5,,,,,2,41945859;43105407
+Liver and gut,Inflammatory bowel disease,H4K12,,,,,1,41945859
+Kidney,Kidney injury or fibrosis,H3K18,,,,,11,38767134;39903812;42606030;40987895;41799201;41169201;42286157;42635891;42807847;40765834;39217289
+Kidney,Kidney injury or fibrosis,H3K9,,,,,4,38767134;39903812;42606030;42286157
+Kidney,Kidney injury or fibrosis,H4K12,,,,,3,39903812;40830246;41694585
+Kidney,Kidney injury or fibrosis,H3K14,,,,,2,39903812;42606030
+Kidney,Kidney injury or fibrosis,H3K27,,,,,2,42606030;42286157
+Kidney,Kidney injury or fibrosis,H3K23,,,,,1,42606030
+Kidney,Kidney injury or fibrosis,H3K56,,,,,1,39903812
+Kidney,Kidney injury or fibrosis,H4K5,,,,,1,39903812
+Kidney,Kidney injury or fibrosis,H4K8,,,,,1,39903812
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,141,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,379,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,387,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,396,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,572,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,615,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,621,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P28271,Aco1,639,1,42575439
+Kidney,Kidney injury or fibrosis,,human,P05091,ALDH2,52,1,39737891
+Kidney,Kidney injury or fibrosis,,mouse,P47738,Aldh2,54,1,39737891
+Kidney,Kidney injury or fibrosis,,human,Q9NVP1,DDX18,116,1,42593860
+Kidney,Kidney injury or fibrosis,,mouse,P26040,Ezr,3,1,38767134
+Kidney,Kidney injury or fibrosis,,mouse,P26040,Ezr,143,1,38767134
+Kidney,Kidney injury or fibrosis,,mouse,P26040,Ezr,162,1,38767134
+Kidney,Kidney injury or fibrosis,,mouse,P26040,Ezr,263,1,38767134
+Kidney,Kidney injury or fibrosis,,mouse,P26040,Ezr,450,1,38767134
+Kidney,Kidney injury or fibrosis,,mouse,P26040,Ezr,523,1,38767134
+Kidney,Kidney injury or fibrosis,,human,Q9Y3D6,FIS1,20,1,37479690
+Kidney,Kidney injury or fibrosis,,mouse,Q9CQ92,Fis1,20,1,37479690
+Kidney,Kidney injury or fibrosis,,mouse,P29391,Ftl1,144,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P97494,Gclc,492,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,O70325,Gpx4,47,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P47791,Gsr,278,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P47791,Gsr,318,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P47791,Gsr,324,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P47791,Gsr,379,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P47791,Gsr,448,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P51855,Gss,178,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,P51855,Gss,186,1,42575439
+Kidney,Kidney injury or fibrosis,,human,Q92982,NINJ1,111,1,42606030
+Kidney,Kidney injury or fibrosis,,human,Q92982,NINJ1,114,1,42606030
+Kidney,Kidney injury or fibrosis,,human,P40424,PBX1,40,1,40299657
+Kidney,Kidney injury or fibrosis,,mouse,P10852,Slc3a2,42,1,42575439
+Kidney,Kidney injury or fibrosis,,human,P42224,STAT1,193,1,40987895
+Kidney,Kidney injury or fibrosis,,mouse,Q921I1,Tf,315,1,42575439
+Kidney,Kidney injury or fibrosis,,human,P02786,TFRC,374,1,42575439
+Kidney,Kidney injury or fibrosis,,mouse,Q62351,Tfrc,376,1,42575439
+Lung,Lung injury or fibrosis,H3K18,,,,,7,42444621;41135106;42606030;39721014;42199428;42635958;41028978
+Lung,Lung injury or fibrosis,H3K9,,,,,5,42606030;42964013;42635958;40221424;41028978
+Lung,Lung injury or fibrosis,H3K14,,,,,4,42606030;42635958;39822760;41028978
+Lung,Lung injury or fibrosis,H3K27,,,,,2,42606030;41028978
+Lung,Lung injury or fibrosis,H4K12,,,,,2,41135106;42964013
+Lung,Lung injury or fibrosis,H3K23,,,,,1,42606030
+Lung,Lung injury or fibrosis,H4K16,,,,,1,42964013
+Lung,Lung injury or fibrosis,,human,P21281,ATP6V1B2,108,1,41637881
+Lung,Lung injury or fibrosis,,human,P21281,ATP6V1B2,109,1,41637881
+Lung,Lung injury or fibrosis,,mouse,P08046,Egr1,364,1,39721014
+Lung,Lung injury or fibrosis,,mouse,P08046,Egr1,402,1,39721014
+Lung,Lung injury or fibrosis,,human,P06733,ENO1,193,1,40895187
+Lung,Lung injury or fibrosis,,mouse,P17182,Eno1,193,1,40895187
+Lung,Lung injury or fibrosis,,human,Q16665,HIF1A,172,1,42444621
+Lung,Lung injury or fibrosis,,mouse,Q61221,Hif1a,11,1,42444621
+Lung,Lung injury or fibrosis,,mouse,Q61221,Hif1a,12,1,42444621
+Lung,Lung injury or fibrosis,,mouse,Q61221,Hif1a,172,1,42444621
+Lung,Lung injury or fibrosis,,human,P11142,HSPA8,601,1,41637881
+Lung,Lung injury or fibrosis,,human,Q7L5N7,LPCAT2,375,1,41057687
+Lung,Lung injury or fibrosis,,mouse,Q8BYI6,Lpcat2,375,1,41057687
+Lung,Lung injury or fibrosis,,human,Q92982,NINJ1,111,1,42606030
+Lung,Lung injury or fibrosis,,human,Q92982,NINJ1,114,1,42606030
+Lung,Lung injury or fibrosis,,human,O60828,PQBP1,223,1,42327952
+Lung,Lung injury or fibrosis,,mouse,O89090,Sp1,694,1,42801550
+Bone and joint,Osteoarthritis,H3K9,,,,,2,41943829;42509303
+Bone and joint,Osteoarthritis,H3K14,,,,,2,41943829;42509303
+Bone and joint,Osteoarthritis,H3K18,,,,,2,41293926;42509303
+Bone and joint,Osteoarthritis,H4K8,,,,,1,41943829
+Bone and joint,Osteoarthritis,H4K12,,,,,1,41943829
+Bone and joint,Osteoarthritis,H4K16,,,,,1,41943829
+Bone and joint,Osteoarthritis,,human,O60701,UGDH,6,1,40150862
+Bone and joint,Osteoarthritis,,human,O60701,UGDH,399,1,40150862
+Bone and joint,Rheumatoid arthritis,H3K18,,,,,4,43022491;40213683;43004626;41230092
+Bone and joint,Rheumatoid arthritis,H3K9,,,,,3,43022491;40213683;43004626
+Bone and joint,Rheumatoid arthritis,H3K14,,,,,2,40213683;43004626
+Bone and joint,Rheumatoid arthritis,H3K23,,,,,2,40213683;43004626
+Bone and joint,Rheumatoid arthritis,H3K27,,,,,2,40213683;41230092
+Bone and joint,Rheumatoid arthritis,H4K8,,,,,2,43022491;40213683
+Bone and joint,Rheumatoid arthritis,H4K12,,,,,2,43022491;40213683
+Bone and joint,Rheumatoid arthritis,H3K56,,,,,1,40213683
+Bone and joint,Rheumatoid arthritis,H4K5,,,,,1,40213683
+Bone and joint,Rheumatoid arthritis,H4K16,,,,,1,40213683
+Bone and joint,Rheumatoid arthritis,,human,P50238,CRIP1,9,1,42258744
+Bone and joint,Rheumatoid arthritis,,human,P50238,CRIP1,22,1,42258744
+Bone and joint,Rheumatoid arthritis,,human,P50238,CRIP1,30,1,42258744
+Bone and joint,Rheumatoid arthritis,,human,P50238,CRIP1,49,1,42258744
+Bone and joint,Rheumatoid arthritis,,human,P50238,CRIP1,77,1,42258744
+Bone and joint,"Osteoporosis, disc and other bone disease",H3K18,,,,,9,40171826;41417635;42236482;37752768;43009446;41199783;41881952;42801639;40133819
+Bone and joint,"Osteoporosis, disc and other bone disease",H4K12,,,,,5,40171826;41417635;37752768;43009446;41199783
+Bone and joint,"Osteoporosis, disc and other bone disease",H3K9,,,,,3,41417635;43009446;41199783
+Bone and joint,"Osteoporosis, disc and other bone disease",H3K14,,,,,3,41417635;43009446;41199783
+Bone and joint,"Osteoporosis, disc and other bone disease",H4K5,,,,,2,42236482;37752768
+Bone and joint,"Osteoporosis, disc and other bone disease",H4K8,,,,,2,40171826;41417635
+Bone and joint,"Osteoporosis, disc and other bone disease",H2BK15,,,,,1,43009446
+Bone and joint,"Osteoporosis, disc and other bone disease",H3K4,,,,,1,37752768
+Bone and joint,"Osteoporosis, disc and other bone disease",,human,O60488,ACSL4,412,1,40171826
+Reproduction,Endometriosis,H3K18,,,,,5,42023145;43121307;40492577;38744310;37945340
+Reproduction,Endometriosis,H3K9,,,,,3,42023145;43121307;38744310
+Reproduction,Endometriosis,H3K14,,,,,3,42023145;43121307;38744310
+Reproduction,Pre-eclampsia and other pregnancy disorders,,human,P14618,PKM,305,1,40251569
+Reproduction,Pre-eclampsia and other pregnancy disorders,,human,O95721,SNAP29,169,1,41975562
+Reproduction,Ovarian or fertility disorder,H3K18,,,,,2,41565656;41253762
+Reproduction,Ovarian or fertility disorder,H3K9,,,,,1,41253762
+Reproduction,Ovarian or fertility disorder,H3K27,,,,,1,41253762
+Reproduction,Ovarian or fertility disorder,H4K8,,,,,1,41574437
+Reproduction,Ovarian or fertility disorder,H4K12,,,,,1,41565656
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,51,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,62,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,173,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,213,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,309,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,327,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,369,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,396,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,400,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,410,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,425,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,447,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,455,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,608,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,O75969,AKAP3,616,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,40,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,92,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,137,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,139,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,234,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,245,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,258,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,269,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,299,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,323,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,353,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,359,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,368,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,376,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,408,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,428,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,439,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,442,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,452,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,471,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,488,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,495,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,502,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,511,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,532,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,542,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,550,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,594,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,599,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,623,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,662,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,803,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,810,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,Q5JQC9,AKAP4,814,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P23786,CPT2,457,1,40301335
+Reproduction,Ovarian or fertility disorder,,human,P23786,CPT2,458,1,40301335
+Reproduction,Ovarian or fertility disorder,,mouse,P17156,Hspa2,127,1,41574437
+Reproduction,Ovarian or fertility disorder,,mouse,P17156,Hspa2,129,1,41574437
+Reproduction,Ovarian or fertility disorder,,mouse,P17156,Hspa2,576,1,41574437
+Reproduction,Ovarian or fertility disorder,,mouse,Q5PSV9,Mdc1,53,1,41574437
+Reproduction,Ovarian or fertility disorder,,human,P08559,PDHA1,336,1,40301335
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,30,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,48,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,75,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,97,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,106,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,141,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,216,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,353,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,361,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P07205,PGK2,365,1,42416903
+Reproduction,Ovarian or fertility disorder,,mouse,Q5SV06,Spata22,25,1,41574437
+Reproduction,Ovarian or fertility disorder,,mouse,Q9D495,Syce1,43,1,41574437
+Reproduction,Ovarian or fertility disorder,,mouse,Q62209,Sycp1,734,1,41574437
+Reproduction,Ovarian or fertility disorder,,mouse,P70281,Sycp3,167,1,41574437
+Reproduction,Ovarian or fertility disorder,,human,Q9BXF9,TEKT3,239,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,58,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,122,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,216,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,252,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,297,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,324,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,350,1,42416903
+Reproduction,Ovarian or fertility disorder,,human,P68371,TUBB4B,362,1,42416903
+Eye,Retinal disease,H3K18,,,,,4,42707676;38918851;40959205;38297099
+Eye,Retinal disease,H3K14,,,,,2,42707676;38918851
+Eye,Retinal disease,H4K5,,,,,2,42707676;38918851
+Eye,Retinal disease,H4K12,,,,,2,42707676;38918851
+Eye,Retinal disease,H3K9,,,,,1,38918851
+Eye,Retinal disease,H4K8,,,,,1,42707676
+Eye,Retinal disease,,mouse,Q03267,Ikzf1,164,1,37851814
+Eye,Retinal disease,,mouse,Q03267,Ikzf1,373,1,37851814
+Eye,Retinal disease,,rat,D4A986,Mbd2,186,1,42834249
+Eye,Retinal disease,,human,P25490,YY1,183,1,38493498
+Eye,Retinal disease,,mouse,Q00899,Yy1,183,1,38493498
+Skin,Skin disease or wound,H3K18,,,,,3,41680147;41624903;41769385
+Skin,Skin disease or wound,H3K9,,,,,1,41680147
+Skin,Skin disease or wound,H3K14,,,,,1,41680147
+Skin,Skin disease or wound,H3K23,,,,,1,41680147
+Skin,Skin disease or wound,H3K27,,,,,1,41680147
+Skin,Skin disease or wound,H4K5,,,,,1,41680147
+Skin,Skin disease or wound,H4K12,,,,,1,41680147
+Skin,Skin disease or wound,,human,Q15672,TWIST1,73,1,39474980
+Skin,Skin disease or wound,,human,Q15672,TWIST1,76,1,39474980
+Skin,Skin disease or wound,,human,Q15672,TWIST1,150,1,39474980

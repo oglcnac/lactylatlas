@@ -1,0 +1,1 @@
+var e=e=>window.lactylFile?.(e)??e;export{e as t};
