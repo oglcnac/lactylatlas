@@ -61,7 +61,7 @@ function display(rows){
  }
  const distinct=i=>[...new Set(rows.map(r=>r[i]).filter(Boolean))].sort().map(x=>[x,x])
  root.innerHTML=(acc?'<div class="flex"><h2>Site details</h2><a id="more">Open quantitative search →</a></div>':'<h1>Quantitative evidence</h1>')+
- '<p>'+(acc?'Inspect individual measurements and their source rows.':'Explore '+fmt(counts.ratios)+' log₂ ratios and '+fmt(counts.pOnly)+' additional rows with P values only. These include '+fmt(counts.markRatios)+' ratios and '+fmt(counts.markPOnly)+' P-only rows from known marks mapped to a single lysine.')+'</p>'+
+ '<p>'+(acc?'Inspect individual measurements and their source rows.':'Explore '+fmt(counts.ratios)+' log₂ ratios and '+fmt(counts.pOnly)+' additional rows with P values only. These include '+fmt(counts.markRatios)+' ratios and '+fmt(counts.markPOnly)+' P-only rows from known marks mapped to a single lysine. Counts are observations, including reciprocal contrasts and repeated measurements.')+'</p>'+
  `<form class="study-filters">${acc?'<label>Site<select id="site"></select></label>':'<label>Site or keyword<input id="q" placeholder="PFKP K688" type="search"></label><label>Species<select id="species"><option value="">All species</option></select></label><label>Method<select id="method"><option value="">All methods</option></select></label>'}
  <label>Evidence group<select id="scope"><option value="">All mapped</option><option value="Placed">Site table</option><option value="Known mark">Known marks</option></select></label>
  <label>Table label<select id="flag"><option value="">Any label</option><option value="plain">Unflagged</option><option value="flag">Flagged only</option></select></label>
@@ -78,8 +78,8 @@ function display(rows){
  <p>Adjusted P values are available only for matched records from <a href="/papers/41919225/">PMID 41919225</a>. Use the source table to verify statistical methods.</p>`
  if(acc)options('site',keys.split(',').map(x=>[x,gene+' K'+x]),state.get('site')||location.hash.match(/^#K(\d+)$/)?.[1]||keys.split(',')[0])
  else{options('species',distinct(4));options('method',distinct(13));el('q').value=state.get('q')||state.get('acc')||'';state.delete('acc')}
- const studies=distinct(5).map(([x])=>[x,'PMID '+x])
- if(/^\d+$/.test(state.get('pmid')||'')&&!studies.some(([x])=>x===state.get('pmid')))studies.push([state.get('pmid'),'PMID '+state.get('pmid')+' · no rows'])
+ const studies=distinct(5).map(([x])=>[x,x.startsWith('PMC')?x:'PMID '+x])
+ if(/^(?:PMC)?\d+$/.test(state.get('pmid')||'')&&!studies.some(([x])=>x===state.get('pmid')))studies.push([state.get('pmid'),'PMID '+state.get('pmid')+' · no rows'])
  options('pmid',studies)
  const form=root.querySelector('form')
  const advanced=el('advanced')
