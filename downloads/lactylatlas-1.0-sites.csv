@@ -75,7 +75,7 @@ Glycine max,A0A0R0KTK4,A0A0R0KTK4_SOYBN,,thioredoxin-dependent peroxiredoxin (EC
 human,A0A1W2PNV4,A0A1W2PNV4_HUMAN,,Actin-related protein 2/3 complex subunit 1A,414,,NAYVWTLKGRTWKPT,1,43238211,MS,D,1,reviewed
 human,A0A1W2PNV4,A0A1W2PNV4_HUMAN,,Actin-related protein 2/3 complex subunit 1A,621,,GGRLDVPKQSSQRGL,1,43238211,MS,D,1,reviewed
 human,A0A2R8YE82,A0A2R8YE82_HUMAN,,Uncharacterized protein,25,,YLLQLPGKQVRTKLS,1,43238211,MS,D,1,reviewed
-human,A0A3B3IRZ1,A0A3B3IRZ1_HUMAN,,Peroxisomal biogenesis factor 19,32,,QDLGHPPKELAGEMR,1,39853940,MS,D,2,reviewed
+human,A0A3B3IRZ1,A0A3B3IRZ1_HUMAN,,Peroxisomal biogenesis factor 19,32,,QDLGHPPKELAGEMR,1,39853940,MS,D,1,reviewed
 Triticum aestivum,A0A3B5XY18,A0A3B5XY18_WHEAT,,Malate dehydrogenase,51,,AEALKGVKMELIDAA,1,38003390,MS,D,1,reviewed
 Triticum aestivum,A0A3B5XY18,A0A3B5XY18_WHEAT,,Malate dehydrogenase,147,,FAPSIPEKNISCLTR,1,38003390,MS,D,1,reviewed
 Triticum aestivum,A0A3B5Y6R3,A0A3B5Y6R3_WHEAT,,Uncharacterized protein,16,,EGHKVAEKLPVPETR,1,38003390,MS,D,1,reviewed
@@ -167,7 +167,7 @@ pig,A0A4X1SY47,A0A4X1SY47_PIG,,High mobility group protein B3,170,,KGKFDGAKGPAKV
 pig,A0A4X1UV19,A0A4X1UV19_PIG,,Large ribosomal subunit protein uL11 C-terminal domain-containing protein,40,,GPLGLSPKKIKVAPS,1,42477537,MS,D,1,reviewed
 pig,A0A4X1W843,A0A4X1W843_PIG,,EGF-like domain-containing protein,43,,DQITCISKGWRCDGE,1,40781717,MS,D,1,reviewed
 human,A0A5C2FV18,A0A5C2FV18_HUMAN,,IGL c729_light_IGLV1-40_IGLJ2,117,,VVFGGGTKLTVL___,1,41813817,MS,D,1,reviewed
-human,A0A5C2FZD4,A0A5C2FZD4_HUMAN,,IGL c2259_light_IGLV3-21_IGLJ2,30,,GGNNIVSKSVHWYQQ,1,39853940,MS,D,2,reviewed
+human,A0A5C2FZD4,A0A5C2FZD4_HUMAN,,IGL c2259_light_IGLV3-21_IGLJ2,30,,GGNNIVSKSVHWYQQ,1,39853940,MS,D,1,reviewed
 human,A0A5C2G5A1,A0A5C2G5A1_HUMAN,,IGL c3606_light_IGKV1-12_IGKJ4,39,,WLAWYQQKPGKAPKL,1,41813817,MS,D,1,reviewed
 human,A0A5C2G5A1,A0A5C2G5A1_HUMAN,,IGL c3606_light_IGKV1-12_IGKJ4,42,,WYQQKPGKAPKLLIY,1,41813817,MS,D,1,reviewed
 human,A0A5C2G6A2,A0A5C2G6A2_HUMAN,,IGL c3896_light_IGKV3-20_IGKJ2,40,,FLAWYQHKPGQPPRL,1,41813817,MS,D,1,reviewed
@@ -540,7 +540,7 @@ Oryctolagus cuniculus,A0A5S8I4G7,A0A5S8I4G7_RABIT,,"ADP/ATP translocase (ADP,ATP
 Oryctolagus cuniculus,A0A5S8I4G7,A0A5S8I4G7_RABIT,,"ADP/ATP translocase (ADP,ATP carrier protein)",235,,MMMQSGRKGADIMYT,1,41924730,MS,D,1,reviewed
 Oryctolagus cuniculus,A0A5S8I4G7,A0A5S8I4G7_RABIT,,"ADP/ATP translocase (ADP,ATP carrier protein)",258,,IAKDEGAKAFFKGAW,1,41924730,MS,D,1,reviewed
 human,A0A7S5BZ98,A0A7S5BZ98_HUMAN,,IGH c214_heavy_IGHV4-39_IGHD5-12_IGHJ2,66,,TFYNPSLKRRVTMSL,1,42416903,MS,D,1,reviewed
-human,A0A7S5BZL2,A0A7S5BZL2_HUMAN,,IGH c1301_heavy_IGHV4-4_IGHD3-16_IGHJ4,75,,TMAVDTSKKLFSLKL,1,39853940,MS,D,2,reviewed
+human,A0A7S5BZL2,A0A7S5BZL2_HUMAN,,IGH c1301_heavy_IGHV4-4_IGHD3-16_IGHJ4,75,,TMAVDTSKKLFSLKL,1,39853940,MS,D,1,reviewed
 human,A0A7S5C1J1,A0A7S5C1J1_HUMAN,,IGH c2137_heavy_IGHV4-34_IGHD1-14_IGHJ4,81,,SKNQFSLKLSSVTAA,1,41813817,MS,D,1,reviewed
 human,A0A7S5C1J1,A0A7S5C1J1_HUMAN,,IGH c2137_heavy_IGHV4-34_IGHD1-14_IGHJ4,101,,YCARPTLKDRPGHPV,1,41813817,MS,D,1,reviewed
 human,A0A7S5C2Y3,A0A7S5C2Y3_HUMAN,,IGH c3238_heavy_IGHV4-34_IGHD3-22_IGHJ5,64,,TNYNPSLKSRVTMSV,1,41813817,MS,D,1,reviewed
@@ -751,7 +751,7 @@ human,A8K2T5,A8K2T5_HUMAN,,"cDNA FLJ77047, highly similar to Homo sapiens zinc f
 human,A8K4Y7,A8K4Y7_HUMAN,,Histone H3,80,H3K79,REIAQDFKTDLRFQS,1,42416903,MS,D,1,reviewed
 human,A8K4Y7,A8K4Y7_HUMAN,,Histone H3,123,H3K122,KRVTIMPKDIQLARR,1,42416903,MS,D,1,reviewed
 human,A8K5K0,A8K5K0_HUMAN,,"cDNA FLJ78309, highly similar to Homo sapiens heterogeneous nuclear ribonucleoprotein U-like 1",360,,GIAFRIQKEALGGQA,1,42416903,MS,D,1,reviewed
-human,A8K6D4,A8K6D4_HUMAN,,NAD kinase,7,,_MEMEQEKMTMNKEL,1,39853940,MS,D,2,reviewed
+human,A8K6D4,A8K6D4_HUMAN,,NAD kinase,7,,_MEMEQEKMTMNKEL,1,39853940,MS,D,1,reviewed
 human,A8K7F7,A8K7F7_HUMAN,,F-box only protein 7,289,,ESFICKEKLGENVAN,1,42416903,MS,D,1,reviewed
 human,A8K7M0,A8K7M0_HUMAN,,Solute carrier family 25 member 43,327,,QELRELKKFFKTRKP,1,41813817,MS,D,1,reviewed
 human,A8K7M0,A8K7M0_HUMAN,,Solute carrier family 25 member 43,330,,RELKKFFKTRKPKPK,1,41813817,MS,D,1,reviewed
@@ -1229,7 +1229,7 @@ human,P45844,ABCG1_HUMAN,ABCG1,ATP-binding cassette sub-family G member 1 (EC 7.
 human,Q9UNQ0,ABCG2_HUMAN,ABCG2,Broad substrate specificity ATP-binding cassette transporter ABCG2 (EC 7.6.2.-) (EC 7.6.2.2) (ATP-binding cassette sub-family G member 2) (Breast cancer resistance protein) (CDw338) (Mitoxantrone resistance-associated protein) (Placenta-specific ATP-binding cassette transporter) (Urate exporter) (CD antigen CD338),314,,LNREEDFKATEIIEP,1,41057295,MS,D,1,reviewed
 human,Q9H221,ABCG8_HUMAN,ABCG8,ATP-binding cassette sub-family G member 8,126,,TGRGHGGKIKSGQIW,1,40849487,MS,D,1,reviewed
 human,J3KMW0,J3KMW0_HUMAN,ABHD4,"Abhydrolase domain containing 4, N-acyl phospholipase B",126,,RAPPAWVKAVASVLG,1,41813817,MS,D,1,reviewed
-human,A0A6B9MC78,A0A6B9MC78_HUMAN,ABHD5,Abhydrolase domain containing protein 5,6,,__GETAFKNMTIPYR,1,39853940,MS,D,2,reviewed
+human,A0A6B9MC78,A0A6B9MC78_HUMAN,ABHD5,Abhydrolase domain containing protein 5,6,,__GETAFKNMTIPYR,1,39853940,MS,D,1,reviewed
 human,C9JBM3,C9JBM3_HUMAN,ABHD5,1-acylglycerol-3-phosphate O-acyltransferase ABHD5 (EC 2.3.1.51) (Abhydrolase domain-containing protein 5),21,,VRISNGNKIWTLKFS,1,41813817,MS,D,1,reviewed
 human,C9JBM3,C9JBM3_HUMAN,ABHD5,1-acylglycerol-3-phosphate O-acyltransferase ABHD5 (EC 2.3.1.51) (Abhydrolase domain-containing protein 5),26,,GNKIWTLKFSHNISN,1,41813817,MS,D,1,reviewed
 human,Q9BV23,ABHD6_HUMAN,ABHD6,Monoacylglycerol lipase ABHD6,71,,FRGRPGHKPSILMLH,1,39025375,MS,D,1,reviewed
@@ -1310,7 +1310,7 @@ human,Q9P1F3,ABRAL_HUMAN,ABRACL,Costars family protein ABRACL,25,,GSKNADGKLSVKFG
 pig,F1S6Z3,F1S6Z3_PIG,ABRACL,Costars family protein ABRACL (ABRA C-terminal-like protein),25,,GSKNADGKLSVKFGV,1,40781717,MS,D,1,reviewed
 mouse,Q8BPZ8,ABRX1_MOUSE,Abraxas1,BRCA1-A complex subunit Abraxas 1 (Coiled-coil domain-containing protein 98) (Protein FAM175A),346,,TAQLRKRKALDTHDQ,1,41772647,MS,D,1,reviewed
 mouse,Q8BPZ8,ABRX1_MOUSE,Abraxas1,BRCA1-A complex subunit Abraxas 1 (Coiled-coil domain-containing protein 98) (Protein FAM175A),357,,THDQGSVKRPRLLET,1,41772647,MS,D,1,reviewed
-human,A0A087WWJ9,A0A087WWJ9_HUMAN,ABRAXAS1,BRCA1-A complex subunit Abraxas 1,2,,______MKTSSPKEN,1,39853940,MS,D,2,reviewed
+human,A0A087WWJ9,A0A087WWJ9_HUMAN,ABRAXAS1,BRCA1-A complex subunit Abraxas 1,2,,______MKTSSPKEN,1,39853940,MS,D,1,reviewed
 human,Q6UWZ7,ABRX1_HUMAN,ABRAXAS1,BRCA1-A complex subunit Abraxas 1 (Coiled-coil domain-containing protein 98) (Protein FAM175A),347,,TPQIIKHKALDLDDR,13,39018247;42736281;39351192;40900785;41848315;40702467;40251569;42327952;41350284;40634292;41776188;40849487;42258760,MS,D,14,reviewed
 human,Q6UWZ7,ABRX1_HUMAN,ABRAXAS1,BRCA1-A complex subunit Abraxas 1 (Coiled-coil domain-containing protein 98) (Protein FAM175A),368,,RLLDTQDKRSKADTG,7,39772686;39018247;39351192;40503938;40849487;38653238;42806865,MS,D,7,reviewed
 human,Q6UWZ7,ABRX1_HUMAN,ABRAXAS1,BRCA1-A complex subunit Abraxas 1 (Coiled-coil domain-containing protein 98) (Protein FAM175A),371,,DTQDKRSKADTGSSN,1,39772686,MS,D,1,reviewed
@@ -8249,8 +8249,8 @@ human,O00203,AP3B1_HUMAN,AP3B1,AP-3 complex subunit beta-1 (Adaptor protein comp
 human,O00203,AP3B1_HUMAN,AP3B1,AP-3 complex subunit beta-1 (Adaptor protein complex AP-3 subunit beta-1) (Adaptor-related protein complex 3 subunit beta-1) (Beta-3A-adaptin) (Clathrin assembly protein complex 3 beta-1 large chain),806,,KEKEKKTKQDRTPLT,2,40251569;42593860,MS,D,2,reviewed
 human,O00203,AP3B1_HUMAN,AP3B1,AP-3 complex subunit beta-1 (Adaptor protein complex AP-3 subunit beta-1) (Adaptor-related protein complex 3 subunit beta-1) (Beta-3A-adaptin) (Clathrin assembly protein complex 3 beta-1 large chain),923,,NIHIGEKKLPIGMKM,1,39772686,MS,D,1,reviewed
 pig,A0A287AUH6,A0A287AUH6_PIG,AP3B1,AP-3 complex subunit beta,337,,SEVGIISKPLVRLLR,1,40781717,MS,D,1,reviewed
-human,F5GWU4,F5GWU4_HUMAN,AP3B2,Adaptor related protein complex 3 subunit beta 2,6,,__MLDTNKDSLKLEA,1,39853940,MS,D,2,reviewed
-human,F5GWU4,F5GWU4_HUMAN,AP3B2,Adaptor related protein complex 3 subunit beta 2,10,,DTNKDSLKLEAMKRI,1,39853940,MS,D,2,reviewed
+human,F5GWU4,F5GWU4_HUMAN,AP3B2,Adaptor related protein complex 3 subunit beta 2,6,,__MLDTNKDSLKLEA,1,39853940,MS,D,1,reviewed
+human,F5GWU4,F5GWU4_HUMAN,AP3B2,Adaptor related protein complex 3 subunit beta 2,10,,DTNKDSLKLEAMKRI,1,39853940,MS,D,1,reviewed
 mouse,O54774,AP3D1_MOUSE,Ap3d1,AP-3 complex subunit delta-1 (AP-3 complex subunit delta) (Adaptor-related protein complex 3 subunit delta-1) (Delta-adaptin) (mBLVR1),7,,_MALKMVKGSIDRMF,1,39533309,MS,D,1,reviewed
 human,O14617,AP3D1_HUMAN,AP3D1,AP-3 complex subunit delta-1 (AP-3 complex subunit delta) (Adaptor-related protein complex 3 subunit delta-1) (Delta-adaptin),7,,_MALKMVKGSIDRMF,13,39772686;42736281;40900785;41848315;40702467;42327952;40634292;41776188;41580599;40849487;40084702;36625413;41566505,MS,D,10,reviewed
 human,O14617,AP3D1_HUMAN,AP3D1,AP-3 complex subunit delta-1 (AP-3 complex subunit delta) (Adaptor-related protein complex 3 subunit delta-1) (Delta-adaptin),16,,SIDRMFDKNLQDLVR,1,39772686,MS,D,1,reviewed
@@ -11592,7 +11592,7 @@ rat,P70705,ATP7A_RAT,Atp7a,Copper-transporting ATPase 1 (EC 7.2.2.8) (Copper pum
 human,P35670,ATP7B_HUMAN,ATP7B,Copper-transporting ATPase 2,21,,ASRKILSKLSLPTRA,2,40251569;40634292,MS,D,2,reviewed
 human,Q9Y2Q0,AT8A1_HUMAN,ATP8A1,Phospholipid-transporting ATPase IA (EC 7.6.2.1) (ATPase class I type 8A member 1) (Chromaffin granule ATPase II) (P4-ATPase flippase complex alpha subunit ATP8A1),132,,KADNAVNKKQTQVLR,1,42593860,MS,D,1,reviewed
 human,Q9Y2Q0,AT8A1_HUMAN,ATP8A1,Phospholipid-transporting ATPase IA (EC 7.6.2.1) (ATPase class I type 8A member 1) (Chromaffin granule ATPase II) (P4-ATPase flippase complex alpha subunit ATP8A1),704,,HSCKLLKKNMGMIVI,2,38359291;41896623,MS,D,2,reviewed
-human,Q9Y2Q0,AT8A1_HUMAN,ATP8A1,Phospholipid-transporting ATPase IA (EC 7.6.2.1) (ATPase class I type 8A member 1) (Chromaffin granule ATPase II) (P4-ATPase flippase complex alpha subunit ATP8A1),747,,FALIIDGKTLKYALT,1,39853940,MS,D,2,reviewed
+human,Q9Y2Q0,AT8A1_HUMAN,ATP8A1,Phospholipid-transporting ATPase IA (EC 7.6.2.1) (ATPase class I type 8A member 1) (Chromaffin granule ATPase II) (P4-ATPase flippase complex alpha subunit ATP8A1),747,,FALIIDGKTLKYALT,1,39853940,MS,D,1,reviewed
 human,P98198,AT8B2_HUMAN,ATP8B2,Phospholipid-transporting ATPase ID,54,,QYASNCIKTSKYNIL,1,37159428,MS,D,1,reviewed
 human,O60423,AT8B3_HUMAN,ATP8B3,Phospholipid-transporting ATPase IK (EC 7.6.2.1) (ATPase class I type 8B member 3),326,,CLEWNDKKYSLDIGN,2,42710626;42416903,MS,D,2,reviewed
 human,O75110,ATP9A_HUMAN,ATP9A,Probable phospholipid-transporting ATPase IIA,367,,WVIRRDSKIPGTVVR,1,39772686,MS,D,1,reviewed
@@ -11799,7 +11799,7 @@ human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-int
 human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),32,,GTGHPPSKRARGFSA,22,42736281;39351192;40900785;41848315;40702467;40503938;40251569;42327952;41350284;40634292;41776188;41888123;41580599;40849487;38653238;42258760;40084702;35800753;38359291;38750680;39569522;39322678,MS,D,21,reviewed
 human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),86,,RDVSSDHKVHRLLDG,2,41848315;43149774,MS;site-specific antibody;site-directed mutagenesis,D,7,reviewed
 human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),96,,RLLDGMSKNPSGKNR,15,42736281;39351192;40900785;41848315;40702467;40503938;40251569;42327952;40634292;41776188;41888123;38653238;40680721;42258760;38359291,MS,D,14,reviewed
-human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),138,,MEEEVLIKNGEIKIL,1,39853940,MS,D,2,reviewed
+human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),138,,MEEEVLIKNGEIKIL,1,39853940,MS,D,1,reviewed
 human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),214,,QTSERANKLAAPSVS,2,40900785;40503938,MS,D,2,reviewed
 human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),227,,VSHVSPRKNPSVVIK,2,40900785;40503938,MS,D,2,reviewed
 human,Q8WXE1,ATRIP_HUMAN,ATRIP,ATR-interacting protein (ATM and Rad3-related-interacting protein),234,,KNPSVVIKPEACSPQ,1,40900785,MS,D,1,reviewed
@@ -12088,15 +12088,15 @@ human,B3KQ57,B3KQ57_HUMAN,,"cDNA FLJ32912 fis, clone TESTI2006238",123,,QAHYTCPK
 human,B3KQ62,B3KQ62_HUMAN,,"cDNA FLJ32946 fis, clone TESTI2007872, weakly similar to INTRACELLULAR PROTEIN TRANSPORT PROTEIN USO1",8,,MDSHKETKDKLKETT,1,41813817,MS,D,1,reviewed
 human,B3KQ62,B3KQ62_HUMAN,,"cDNA FLJ32946 fis, clone TESTI2007872, weakly similar to INTRACELLULAR PROTEIN TRANSPORT PROTEIN USO1",10,,SHKETKDKLKETTTK,1,41813817,MS,D,1,reviewed
 human,B3KQW5,B3KQW5_HUMAN,,"Alpha-1,3-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase (GNT-I) (GlcNAc-T I) (EC 2.4.1.101) (N-glycosyl-oligosaccharide-glycoprotein N-acetylglucosaminyltransferase I)",160,,LGVMDDLKSGVPRAG,1,41813817,MS,D,1,reviewed
-human,B3KRE8,B3KRE8_HUMAN,,"cDNA FLJ34113 fis, clone FCBBF3008938, highly similar to Protein phosphatase Slingshot homolog 2",255,,PNPCHTPKKNSIHEL,1,39853940,MS,D,2,reviewed
-human,B3KRE8,B3KRE8_HUMAN,,"cDNA FLJ34113 fis, clone FCBBF3008938, highly similar to Protein phosphatase Slingshot homolog 2",256,,NPCHTPKKNSIHELL,1,39853940,MS,D,2,reviewed
+human,B3KRE8,B3KRE8_HUMAN,,"cDNA FLJ34113 fis, clone FCBBF3008938, highly similar to Protein phosphatase Slingshot homolog 2",255,,PNPCHTPKKNSIHEL,1,39853940,MS,D,1,reviewed
+human,B3KRE8,B3KRE8_HUMAN,,"cDNA FLJ34113 fis, clone FCBBF3008938, highly similar to Protein phosphatase Slingshot homolog 2",256,,NPCHTPKKNSIHELL,1,39853940,MS,D,1,reviewed
 human,B3KS33,B3KS33_HUMAN,,"cDNA FLJ35366 fis, clone SKMUS2001215, highly similar to MITOCHONDRIAL UNCOUPLING PROTEIN 3",74,,AQPTDVVKVRFQASI,1,41813817,MS,D,1,reviewed
 human,B3KS36,B3KS36_HUMAN,,Large ribosomal subunit protein uL3,237,,EINKKIYKIGQGYLI,1,42416903,MS,D,1,reviewed
 human,B3KS36,B3KS36_HUMAN,,Large ribosomal subunit protein uL3,245,,IGQGYLIKDGKLIKN,1,42416903,MS,D,1,reviewed
 human,B3KS36,B3KS36_HUMAN,,Large ribosomal subunit protein uL3,248,,GYLIKDGKLIKNNAS,1,42416903,MS,D,1,reviewed
 human,B3KSP9,B3KSP9_HUMAN,,Alanyl-tRNA editing protein Aarsd1,389,,ERSHGTEKALTALLK,1,42416903,MS,D,1,reviewed
 human,B3KSP9,B3KSP9_HUMAN,,Alanyl-tRNA editing protein Aarsd1,418,,NSTKILQKNNLNLLR,1,42416903,MS,D,1,reviewed
-human,B3KT94,B3KT94_HUMAN,,"cDNA FLJ37877 fis, clone BRSTN1000097, highly similar to Zinc finger protein 222",248,,IDRLDLHKHQMIHMG,1,39853940,MS,D,2,reviewed
+human,B3KT94,B3KT94_HUMAN,,"cDNA FLJ37877 fis, clone BRSTN1000097, highly similar to Zinc finger protein 222",248,,IDRLDLHKHQMIHMG,1,39853940,MS,D,1,reviewed
 human,B3KTF3,B3KTF3_HUMAN,,"cDNA FLJ38156 fis, clone DFNES2000153, highly similar to Homo sapiens ataxin 7-like 4",17,,SPEAFLGKPWSSWID,1,42416903,MS,D,1,reviewed
 human,B3KTT6,B3KTT6_HUMAN,,"Hydroxyacyl-coenzyme A dehydrogenase, mitochondrial",206,,ESLVDFSKALGKHPV,1,42416903,MS,D,1,reviewed
 human,B3KUJ4,B3KUJ4_HUMAN,,"cDNA FLJ40030 fis, clone STOMA2009250, highly similar to Klotho",128,,AKYMYYLKKFIMETL,1,41813817,MS,D,1,reviewed
@@ -12111,12 +12111,12 @@ human,B4DDI4,B4DDI4_HUMAN,,"cDNA FLJ58052, weakly similar to Class B basic helix
 human,B4DET6,B4DET6_HUMAN,,"cDNA FLJ59314, highly similar to UV radiation resistance-associated gene protein",288,,LRYPIIHKGSRSTIK,1,41813817,MS,D,1,reviewed
 human,B4DET6,B4DET6_HUMAN,,"cDNA FLJ59314, highly similar to UV radiation resistance-associated gene protein",295,,KGSRSTIKDNINDKL,1,41813817,MS,D,1,reviewed
 human,B4DFC8,B4DFC8_HUMAN,,"cDNA FLJ58795, highly similar to Zinc finger protein 606",523,,RERSALTKHEIIHSG,1,41813817,MS,D,1,reviewed
-human,B4DGQ2,B4DGQ2_HUMAN,,"cDNA FLJ51835, highly similar to DNA-repair protein complementing XP-G cells",966,,SDSQNSVKEAPVKNG,1,39853940,MS,D,2,reviewed
+human,B4DGQ2,B4DGQ2_HUMAN,,"cDNA FLJ51835, highly similar to DNA-repair protein complementing XP-G cells",966,,SDSQNSVKEAPVKNG,1,39853940,MS,D,1,reviewed
 human,B4DH08,B4DH08_HUMAN,,Cyclin-dependent kinase-like 2 (EC 2.7.11.22),484,,KNLFWASKKRREYSR,1,41813817,MS,D,1,reviewed
 human,B4DH08,B4DH08_HUMAN,,Cyclin-dependent kinase-like 2 (EC 2.7.11.22),485,,NLFWASKKRREYSRT,1,41813817,MS,D,1,reviewed
 human,B4DH82,B4DH82_HUMAN,,"cDNA FLJ54437, highly similar to RRP5 protein homolog",981,,QGVSLTLKTTEPGVT,1,41813817,MS,D,1,reviewed
-human,B4DHX2,B4DHX2_HUMAN,,"cDNA FLJ58181, highly similar to Homo sapiens ATP/GTP binding protein 1",115,,KGILQSLKSVTNIKL,1,39853940,MS,D,2,reviewed
-human,B4DHX2,B4DHX2_HUMAN,,"cDNA FLJ58181, highly similar to Homo sapiens ATP/GTP binding protein 1",121,,LKSVTNIKLGRKAFI,1,39853940,MS,D,2,reviewed
+human,B4DHX2,B4DHX2_HUMAN,,"cDNA FLJ58181, highly similar to Homo sapiens ATP/GTP binding protein 1",115,,KGILQSLKSVTNIKL,1,39853940,MS,D,1,reviewed
+human,B4DHX2,B4DHX2_HUMAN,,"cDNA FLJ58181, highly similar to Homo sapiens ATP/GTP binding protein 1",121,,LKSVTNIKLGRKAFI,1,39853940,MS,D,1,reviewed
 human,B4DI54,B4DI54_HUMAN,,Heat shock 70 kDa protein 1-like,194,,SMVLTKLKETAEAFL,1,42416903,MS,D,1,reviewed
 human,B4DI54,B4DI54_HUMAN,,Heat shock 70 kDa protein 1-like,312,,SHFVEEFKRKHKKDI,1,42416903,MS,D,1,reviewed
 human,B4DII4,B4DII4_HUMAN,,Cas scaffolding protein family member 4,588,,EHSSELLKKNRANIC,1,41813817,MS,D,1,reviewed
@@ -12126,8 +12126,8 @@ human,B4DJ87,B4DJ87_HUMAN,,type I protein arginine methyltransferase,121,,VVTIIK
 human,B4DKL7,B4DKL7_HUMAN,,cDNA FLJ51226,22,,YVFVRVVKPNKIAML,1,41813817,MS,D,1,reviewed
 human,B4DKL7,B4DKL7_HUMAN,,cDNA FLJ51226,25,,VRVVKPNKIAMLFIM,1,41813817,MS,D,1,reviewed
 human,B4DKZ9,B4DKZ9_HUMAN,,threonine--tRNA ligase,383,,NLSTRPEKFLGDIEV,1,42416903,MS,D,1,reviewed
-human,B4DM78,B4DM78_HUMAN,,"cDNA FLJ58199, highly similar to Fragile X mental retardation syndrome-related protein 1",506,,RETLAKNKKEMAKDV,1,39853940,MS,D,2,reviewed
-human,B4DM78,B4DM78_HUMAN,,"cDNA FLJ58199, highly similar to Fragile X mental retardation syndrome-related protein 1",507,,ETLAKNKKEMAKDVI,1,39853940,MS,D,2,reviewed
+human,B4DM78,B4DM78_HUMAN,,"cDNA FLJ58199, highly similar to Fragile X mental retardation syndrome-related protein 1",506,,RETLAKNKKEMAKDV,1,39853940,MS,D,1,reviewed
+human,B4DM78,B4DM78_HUMAN,,"cDNA FLJ58199, highly similar to Fragile X mental retardation syndrome-related protein 1",507,,ETLAKNKKEMAKDVI,1,39853940,MS,D,1,reviewed
 human,B4DMJ1,B4DMJ1_HUMAN,,"cDNA FLJ52993, highly similar to Heterogeneous nuclear ribonucleoprotein C",29,,NLNTLVVKKSDVEAI,1,42416903,MS,D,1,reviewed
 human,B4DMJ2,B4DMJ2_HUMAN,,Large ribosomal subunit protein uL4,128,,VSKLNILKLAPGGHV,1,42416903,MS,D,1,reviewed
 human,B4DND5,B4DND5_HUMAN,,"cDNA FLJ52572, highly similar to LIM domain-binding protein 3",9,,THLEAQNKIKSASYN,1,41813817,MS,D,1,reviewed
@@ -12146,7 +12146,7 @@ human,B4DSS8,B4DSS8_HUMAN,,Polypyrimidine tract-binding protein 2,427,,IIRVTLSKH
 human,B4DSU5,B4DSU5_HUMAN,,Polypyrimidine tract-binding protein 2,419,,IIRVTLSKHQTVQLP,1,42416903,MS,D,1,reviewed
 human,B4DSU7,B4DSU7_HUMAN,,"cDNA FLJ60866, highly similar to Protein FAM13C1",223,,KIRKFEEKFEQEKKY,1,41813817,MS,D,1,reviewed
 human,B4DSU7,B4DSU7_HUMAN,,"cDNA FLJ60866, highly similar to Protein FAM13C1",228,,EEKFEQEKKYRPSHG,1,41813817,MS,D,1,reviewed
-human,B4DT39,B4DT39_HUMAN,,"cDNA FLJ54878, highly similar to Serine/threonine-protein kinase SMG1",554,,SKEKIDMKKLLRNM_,1,39853940,MS,D,2,reviewed
+human,B4DT39,B4DT39_HUMAN,,"cDNA FLJ54878, highly similar to Serine/threonine-protein kinase SMG1",554,,SKEKIDMKKLLRNM_,1,39853940,MS,D,1,reviewed
 human,B4DTE1,B4DTE1_HUMAN,,"cDNA FLJ54879, highly similar to Homo sapiens AT rich interactive domain 5A (MRF1-like) (ARID5A), transcript variant 1, mRNA",6,,__MAAPVKGNRKQST,1,41813817,MS,D,1,reviewed
 human,B4DTE1,B4DTE1_HUMAN,,"cDNA FLJ54879, highly similar to Homo sapiens AT rich interactive domain 5A (MRF1-like) (ARID5A), transcript variant 1, mRNA",467,,RAVSPFLKEADAKKC,1,41813817,MS,D,1,reviewed
 human,B4DVW0,B4DVW0_HUMAN,,T-cell surface glycoprotein CD3 epsilon chain,136,,LFREDHSKGHSQ___,1,41813817,MS,D,1,reviewed
@@ -12154,7 +12154,7 @@ human,B4DWN9,B4DWN9_HUMAN,,Pleckstrin homology domain-containing family F member
 human,B4DXC4,B4DXC4_HUMAN,,"cDNA FLJ58636, moderately similar to Atlastin",373,,EEKHCEFKQLALDHF,1,42416903,MS,D,1,reviewed
 human,B4DY51,B4DY51_HUMAN,,"cDNA FLJ55546, highly similar to Protein GPR89A",312,,GLLITLTKFFYAISS,1,41813817,MS,D,1,reviewed
 human,B4DY69,B4DY69_HUMAN,,"cDNA FLJ56587, highly similar to Protein SSX8",74,,LPPFMCNKQATDFQG,1,41813817,MS,D,1,reviewed
-human,B4DY83,B4DY83_HUMAN,,"cDNA FLJ59579, weakly similar to Homo sapiens golgi autoantigen, golgin subfamily a-like, mRNA",352,,EKMHEQEKIREQEEK,1,39853940,MS,D,2,reviewed
+human,B4DY83,B4DY83_HUMAN,,"cDNA FLJ59579, weakly similar to Homo sapiens golgi autoantigen, golgin subfamily a-like, mRNA",352,,EKMHEQEKIREQEEK,1,39853940,MS,D,1,reviewed
 human,B4DYC6,B4DYC6_HUMAN,,"cDNA FLJ60958, highly similar to Homo sapiens SGT1, suppressor of G2 allele of SKP1",148,,IPEQSTFKVLSTKIE,1,42416903,MS,D,1,reviewed
 human,B4DYY6,B4DYY6_HUMAN,,GPI inositol-deacylase (EC 3.1.-.-),117,,KTILKLYKGQEFAPK,1,41813817,MS,D,1,reviewed
 human,B4DZ29,B4DZ29_HUMAN,,"cDNA FLJ59271, highly similar to Component of gems 4",36,,KALAELTKSDWERVG,1,41813817,MS,D,1,reviewed
@@ -12163,7 +12163,7 @@ human,B4DZ37,B4DZ37_HUMAN,,"cDNA FLJ50303, weakly similar to Mus musculus solute
 human,B4DZ37,B4DZ37_HUMAN,,"cDNA FLJ50303, weakly similar to Mus musculus solute carrier family 9, isoform 10 (Slc9a10), mRNA",76,,LKTIGVSKIYIDLIR,1,41813817,MS,D,1,reviewed
 human,B4DZB5,B4DZB5_HUMAN,,glycine hydroxymethyltransferase (EC 2.1.2.1) (Glycine hydroxymethyltransferase) (Serine methylase),157,,THGFMTDKKKISATS,1,41813817,MS,D,1,reviewed
 human,B4DZB5,B4DZB5_HUMAN,,glycine hydroxymethyltransferase (EC 2.1.2.1) (Glycine hydroxymethyltransferase) (Serine methylase),158,,HGFMTDKKKISATSI,1,41813817,MS,D,1,reviewed
-human,B4DZC5,B4DZC5_HUMAN,,"cDNA FLJ52811, highly similar to Homo sapiens spermatogenesis associated 20",50,,VPMPAGGKGSHPSST,1,39853940,MS,D,2,reviewed
+human,B4DZC5,B4DZC5_HUMAN,,"cDNA FLJ52811, highly similar to Homo sapiens spermatogenesis associated 20",50,,VPMPAGGKGSHPSST,1,39853940,MS,D,1,reviewed
 human,B4DZQ3,B4DZQ3_HUMAN,,Thioredoxin domain-containing protein 2,93,,SAKPIQPKLGNIPKT,1,42416903,MS,D,1,reviewed
 human,B4DZR0,B4DZR0_HUMAN,,Heat shock 70 kDa protein 4L (Heat shock 70-related protein APG-1) (Osmotic stress protein 94),786,,SKMNAQNKLSLTQDP,1,41813817,MS,D,1,reviewed
 human,B4E0X1,B4E0X1_HUMAN,,Beta-2-microglobulin,68,,KNGERIEKVEHSDLS,1,42416903,MS,D,1,reviewed
@@ -13291,8 +13291,8 @@ human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,176,,RLLNEPQKRDCG
 human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,528,,RPGRRSKKIWLVPID,5,39351192;40900785;41848315;40503938;40251569,MS,D,5,reviewed
 human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,593,,FTHENLRKQYNCSGS,5,42736281;40900785;40503938;40251569;42258760,MS,D,5,reviewed
 human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,659,,RSYQQQRKVHVPGPE,4,42736281;40503938;41696360;41776188,MS,D,4,reviewed
-human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,769,,NHSGACNKKQLDPTR,1,39853940,MS,D,2,reviewed
-human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,770,,HSGACNKKQLDPTRL,1,39853940,MS,D,2,reviewed
+human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,769,,NHSGACNKKQLDPTR,1,39853940,MS,D,1,reviewed
+human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,770,,HSGACNKKQLDPTRL,1,39853940,MS,D,1,reviewed
 human,Q5T5X7,BEND3_HUMAN,BEND3,BEN domain-containing protein 3,816,,CRRPNRKKCDILKKA,2,41350284;40634292,MS,D,2,reviewed
 human,Q7L4P6,BEND5_HUMAN,BEND5,BEN domain-containing protein 5,94,,QKKIKIPKLSLNHVE,1,40702467,MS,D,1,reviewed
 human,Q7L4P6,BEND5_HUMAN,BEND5,BEN domain-containing protein 5,133,,KPSEVAHKSIEAVVA,1,40702467,MS,D,1,reviewed
@@ -21460,8 +21460,8 @@ human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1
 human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),43,,EKSQFSDKPVQDRGL,1,39772686,MS,D,1,reviewed
 human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),71,,HRSYCSAKARDRHFA,2,42710626;41580599,MS,D,2,reviewed
 human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),288,,CVQVLDPKSKWRSKI,1,42710626,MS,D,1,reviewed
-human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),294,,PKSKWRSKILLGLNF,1,39853940,MS,D,2,reviewed
-human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),310,,GMDYATSKDAREPVV,1,39853940,MS,D,2,reviewed
+human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),294,,PKSKWRSKILLGLNF,1,39853940,MS,D,1,reviewed
+human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),310,,GMDYATSKDAREPVV,1,39853940,MS,D,1,reviewed
 human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),326,,ARYIQTLKDHRPRMV,2,42710626;41580599,MS,D,2,reviewed
 human,Q9BWS9,CHID1_HUMAN,CHID1,Chitinase domain-containing protein 1 (Stabilin-1-interacting chitinase-like protein) (SI-CLP),361,,VVFYPTLKSLQVRLE,1,42710626,MS,D,1,reviewed
 pig,A0A5G2R142,A0A5G2R142_PIG,CHID1,Chitinase domain-containing protein 1,71,,HRSYCSAKALRKHFA,1,40781717,MS,D,1,reviewed
@@ -22941,8 +22941,8 @@ Cavia porcellus,H0VGK4,H0VGK4_CAVPO,Cmtr1,Cap-specific mRNA (nucleoside-2'-O-)-m
 human,Q8IYT2,CMTR2_HUMAN,CMTR2,Cap-specific mRNA,442,,GQRNKYFKTYNERKM,1,39772686,MS,D,1,reviewed
 pig,A0A286ZYS8,A0A286ZYS8_PIG,CMYA5,Cardiomyopathy-associated protein 5 (Myospryn),3567,,FLEDLQEKSLRIEAF,1,42263367,MS,D,1,reviewed
 Candida albicans,A0A1D8PP58,A0A1D8PP58_CANAL,CNB1,Calcineurin regulatory subunit B,93,,GKSDNLNKLRFAFNI,1,41025657,MS,D,1,reviewed
-human,Q96M20,CNBD2_HUMAN,CNBD2,Cyclic nucleotide-binding domain-containing protein 2,251,,FASWSDEKLWQLVAM,1,39853940,MS,D,2,reviewed
-human,Q96M20,CNBD2_HUMAN,CNBD2,Cyclic nucleotide-binding domain-containing protein 2,260,,WQLVAMAKIERFSYG,1,39853940,MS,D,2,reviewed
+human,Q96M20,CNBD2_HUMAN,CNBD2,Cyclic nucleotide-binding domain-containing protein 2,251,,FASWSDEKLWQLVAM,1,39853940,MS,D,1,reviewed
+human,Q96M20,CNBD2_HUMAN,CNBD2,Cyclic nucleotide-binding domain-containing protein 2,260,,WQLVAMAKIERFSYG,1,39853940,MS,D,1,reviewed
 mouse,P53996,CNBP_MOUSE,Cnbp,CCHC-type zinc finger nucleic acid binding protein (Cellular nucleic acid-binding protein) (CNBP) (Zinc finger protein 9),8,,MSSNECFKCGRSGHW,4,41772647;39533309;38479452;37851814,MS,D,4,reviewed
 mouse,P53996,CNBP_MOUSE,Cnbp,CCHC-type zinc finger nucleic acid binding protein (Cellular nucleic acid-binding protein) (CNBP) (Zinc finger protein 9),104,,QCCYNCGKPGHLARD,1,37851814,MS,D,1,reviewed
 human,P62633,CNBP_HUMAN,CNBP,CCHC-type zinc finger nucleic acid binding protein (Cellular nucleic acid-binding protein) (CNBP) (Zinc finger protein 9),8,,MSSNECFKCGRSGHW,20,39772686;39018247;42736281;39351192;40900785;41848315;42928233;40702467;40503938;42327952;40634292;41776188;41888123;41580599;40849487;42258760;42305479;40084702;39407253;35800753,MS,D,17,reviewed
@@ -27861,7 +27861,7 @@ human,Q9GZR7,DDX24_HUMAN,DDX24,ATP-dependent RNA helicase DDX24 (EC 3.6.4.13) (D
 human,Q9GZR7,DDX24_HUMAN,DDX24,ATP-dependent RNA helicase DDX24 (EC 3.6.4.13) (DEAD box protein 24),845,,KKKTKKPKEPQPEQP,2,39772686;40900785,MS,D,2,reviewed
 pig,F1SCG7,F1SCG7_PIG,DDX24,ATP-dependent RNA helicase (EC 3.6.4.13),527,,VETLTETKIHCETDE,1,40781717,MS,D,1,reviewed
 mouse,Q921N6,DDX27_MOUSE,Ddx27,Probable ATP-dependent RNA helicase DDX27 (EC 3.6.4.13) (DEAD box protein 27),722,,EELTNTSKKALKQYR,1,41772647,MS,D,1,reviewed
-human,Q96GQ7,DDX27_HUMAN,DDX27,Probable ATP-dependent RNA helicase DDX27 (EC 3.6.4.13) (DEAD box protein 27),208,,AITAMGFKQPTPIQK,1,39853940,MS,D,2,reviewed
+human,Q96GQ7,DDX27_HUMAN,DDX27,Probable ATP-dependent RNA helicase DDX27 (EC 3.6.4.13) (DEAD box protein 27),208,,AITAMGFKQPTPIQK,1,39853940,MS,D,1,reviewed
 human,Q96GQ7,DDX27_HUMAN,DDX27,Probable ATP-dependent RNA helicase DDX27 (EC 3.6.4.13) (DEAD box protein 27),714,,KKQKQGKKSVFDEEL,1,42736281,MS,D,1,reviewed
 human,Q96GQ7,DDX27_HUMAN,DDX27,Probable ATP-dependent RNA helicase DDX27 (EC 3.6.4.13) (DEAD box protein 27),726,,EELTNTSKKALKQYR,2,42736281;42327952,MS,D,2,reviewed
 human,Q96GQ7,DDX27_HUMAN,DDX27,Probable ATP-dependent RNA helicase DDX27 (EC 3.6.4.13) (DEAD box protein 27),758,,RGGNFKSKSRYKRRK,1,38653238,MS,D,1,reviewed
@@ -28375,8 +28375,8 @@ human,Q13574,DGKZ_HUMAN,DGKZ,Diacylglycerol kinase zeta (DAG kinase zeta) (EC 2.
 mouse,Q8BH86,GLUCM_MOUSE,Dglucy,"D-glutamate cyclase, mitochondrial (EC 4.2.1.48)",91,,TICPQLQKYKFGTCT,4,38676722;39856050;41089239;40114965,MS,D,4,reviewed
 mouse,Q8BH86,GLUCM_MOUSE,Dglucy,"D-glutamate cyclase, mitochondrial (EC 4.2.1.48)",93,,CPQLQKYKFGTCTGI,2,38676722;41089239,MS,D,2,reviewed
 human,Q7Z3D6,GLUCM_HUMAN,DGLUCY,"D-glutamate cyclase, mitochondrial",385,,RAWNLHQKIVEDAVE,1,39610256,MS,D,1,reviewed
-human,Q7Z3D6,GLUCM_HUMAN,DGLUCY,"D-glutamate cyclase, mitochondrial",570,,PSVIKEEKMLGILVQ,1,39853940,MS,D,2,reviewed
-human,Q7Z3D6,GLUCM_HUMAN,DGLUCY,"D-glutamate cyclase, mitochondrial",579,,LGILVQHKVRSGVSG,1,39853940,MS,D,2,reviewed
+human,Q7Z3D6,GLUCM_HUMAN,DGLUCY,"D-glutamate cyclase, mitochondrial",570,,PSVIKEEKMLGILVQ,1,39853940,MS,D,1,reviewed
+human,Q7Z3D6,GLUCM_HUMAN,DGLUCY,"D-glutamate cyclase, mitochondrial",579,,LGILVQHKVRSGVSG,1,39853940,MS,D,1,reviewed
 mouse,Q9QX60,DGUOK_MOUSE,Dguok,"Deoxyguanosine kinase, mitochondrial (EC 2.7.1.113) (Deoxyadenosine kinase, mitochondrial) (EC 2.7.1.76)",135,,GRLLQAEKSVRVFER,4,38676722;41089239;41844160;40114965,MS,D,4,reviewed
 human,Q16854,DGUOK_HUMAN,DGUOK,"Deoxyguanosine kinase, mitochondrial (EC 2.7.1.113) (Deoxyadenosine kinase, mitochondrial) (EC 2.7.1.76)",51,,EGNIAVGKSTFVKLL,1,42710626,MS,D,1,reviewed
 human,Q16854,DGUOK_HUMAN,DGUOK,"Deoxyguanosine kinase, mitochondrial (EC 2.7.1.113) (Deoxyadenosine kinase, mitochondrial) (EC 2.7.1.76)",56,,VGKSTFVKLLTKTYP,1,42710626,MS,D,1,reviewed
@@ -28893,7 +28893,7 @@ human,Q9NSY5,Q9NSY5_HUMAN,DKFZp434L1613,Uncharacterized protein DKFZp434L1613,11
 human,Q5JPF7,Q5JPF7_HUMAN,DKFZp667E1824,Uncharacterized protein DKFZp667E1824,309,,ELHDVSEKLSQRLSE,1,41813817,MS,D,1,reviewed
 human,Q6MZT2,Q6MZT2_HUMAN,DKFZp686D1354,"Discoidin domain-containing receptor 2 (EC 2.7.10.1) (CD167 antigen-like family member B) (Neurotrophic tyrosine kinase, receptor-related 3) (Receptor protein-tyrosine kinase TKT) (Tyrosine-protein kinase TYRO10)",720,,TRNCLVGKNYTIKIA,1,41813817,MS,D,1,reviewed
 human,Q6MZT2,Q6MZT2_HUMAN,DKFZp686D1354,"Discoidin domain-containing receptor 2 (EC 2.7.10.1) (CD167 antigen-like family member B) (Neurotrophic tyrosine kinase, receptor-related 3) (Receptor protein-tyrosine kinase TKT) (Tyrosine-protein kinase TYRO10)",725,,VGKNYTIKIADFGMS,1,41813817,MS,D,1,reviewed
-human,Q6AWA7,Q6AWA7_HUMAN,DKFZp686J1525,Leucine-rich repeat protein 1,72,,YIEQFFTKFVDEGKA,1,39853940,MS,D,2,reviewed
+human,Q6AWA7,Q6AWA7_HUMAN,DKFZp686J1525,Leucine-rich repeat protein 1,72,,YIEQFFTKFVDEGKA,1,39853940,MS,D,1,reviewed
 human,Q68DP0,Q68DP0_HUMAN,DKFZp686J1831,Uncharacterized protein DKFZp686J1831,9,,RALLPHEKDLIQVRH,1,41813817,MS,D,1,reviewed
 human,Q8N3Q6,Q8N3Q6_HUMAN,DKFZp761G0818,Uncharacterized protein DKFZp761G0818,70,,RGPTTKAKLDQVSIA,1,41813817,MS,D,1,reviewed
 human,Q69YS5,Q69YS5_HUMAN,DKFZp761O1618,Uncharacterized protein DKFZp761O1618,3,,_____MEKPAGRKKK,1,41813817,MS,D,1,reviewed
@@ -29120,10 +29120,10 @@ human,Q9UGM3,DMBT1_HUMAN,DMBT1,Scavenger receptor cysteine-rich domain-containin
 mouse,P11531,DMD_MOUSE,Dmd,Dystrophin,1155,,YTRKEALKAGLDKTV,1,41089239,MS,,1,reviewed
 mouse,P11531,DMD_MOUSE,Dmd,Dystrophin,1723,,EDILKRLKAEMNDMR,1,41089239,MS,,1,reviewed
 mouse,P11531,DMD_MOUSE,Dmd,Dystrophin,1924,,IDRELQKKKEELNAV,3,39856050;41089239;39935788,MS,D,3,reviewed
-human,A0A804HKZ5,A0A804HKZ5_HUMAN,DMD,Dystrophin,2,,______MKNIMAGLQ,1,39853940,MS,D,2,reviewed
+human,A0A804HKZ5,A0A804HKZ5_HUMAN,DMD,Dystrophin,2,,______MKNIMAGLQ,1,39853940,MS,D,1,reviewed
 human,P11532,DMD_HUMAN,DMD,Dystrophin,31,,WVNAQFSKFGKQHIE,1,41813817,MS,D,1,reviewed
 human,P11532,DMD_HUMAN,DMD,Dystrophin,34,,AQFSKFGKQHIENLF,1,41813817,MS,D,1,reviewed
-human,P11532,DMD_HUMAN,DMD,Dystrophin,138,,LQQTNSEKILLSWVR,1,39853940,MS,D,2,reviewed
+human,P11532,DMD_HUMAN,DMD,Dystrophin,138,,LQQTNSEKILLSWVR,1,39853940,MS,D,1,reviewed
 human,P11532,DMD_HUMAN,DMD,Dystrophin,632,,QDLLSTLKNKSVTQK,1,41813817,MS,D,1,reviewed
 human,P11532,DMD_HUMAN,DMD,Dystrophin,1017,,APSEISRKYQSEFEE,1,42928233,MS,D,1,reviewed
 human,P11532,DMD_HUMAN,DMD,Dystrophin,1061,,QNHIQTLKKWMAEVD,1,42928233,MS,D,1,reviewed
@@ -29296,7 +29296,7 @@ human,Q96JB1,DYH8_HUMAN,DNAH8,Dynein axonemal heavy chain 8 (Axonemal beta dynei
 human,Q96JB1,DYH8_HUMAN,DNAH8,Dynein axonemal heavy chain 8 (Axonemal beta dynein heavy chain 8) (Ciliary dynein heavy chain 8),4369,,QEVTRAHKGWALDTV,1,42710626,MS,D,1,reviewed
 human,Q96JB1,DYH8_HUMAN,DNAH8,Dynein axonemal heavy chain 8 (Axonemal beta dynein heavy chain 8) (Ciliary dynein heavy chain 8),4454,,LYVCPIYKKPRRTDL,1,42710626,MS,D,1,reviewed
 human,Q96JB1,DYH8_HUMAN,DNAH8,Dynein axonemal heavy chain 8 (Axonemal beta dynein heavy chain 8) (Ciliary dynein heavy chain 8),4455,,YVCPIYKKPRRTDLT,1,42710626,MS,D,1,reviewed
-human,Q9NYC9,DYH9_HUMAN,DNAH9,Dynein axonemal heavy chain 9 (Axonemal beta dynein heavy chain 9) (Ciliary dynein heavy chain 9),716,,YLEPREMKHMPETAA,1,39853940,MS,D,2,reviewed
+human,Q9NYC9,DYH9_HUMAN,DNAH9,Dynein axonemal heavy chain 9 (Axonemal beta dynein heavy chain 9) (Ciliary dynein heavy chain 9),716,,YLEPREMKHMPETAA,1,39853940,MS,D,1,reviewed
 human,Q9NYC9,DYH9_HUMAN,DNAH9,Dynein axonemal heavy chain 9 (Axonemal beta dynein heavy chain 9) (Ciliary dynein heavy chain 9),1597,,LAEYLDTKRLAFPRF,1,42710626,MS,D,1,reviewed
 human,Q9NYC9,DYH9_HUMAN,DNAH9,Dynein axonemal heavy chain 9 (Axonemal beta dynein heavy chain 9) (Ciliary dynein heavy chain 9),3307,,QEKLAAIKAKIAHLN,1,39772686,MS,D,1,reviewed
 human,Q9NYC9,DYH9_HUMAN,DNAH9,Dynein axonemal heavy chain 9 (Axonemal beta dynein heavy chain 9) (Ciliary dynein heavy chain 9),3537,,IKKGRFIKIGDKECE,1,39772686,MS,D,1,reviewed
@@ -29315,8 +29315,8 @@ human,Q6ZR08,DYH12_HUMAN,DNAH12,Dynein axonemal heavy chain 12 (Axonemal beta dy
 human,Q6ZR08,DYH12_HUMAN,DNAH12,Dynein axonemal heavy chain 12 (Axonemal beta dynein heavy chain 12) (Axonemal dynein heavy chain 12-like protein) (Axonemal dynein heavy chain 7-like protein) (Ciliary dynein heavy chain 12) (Dynein axonemal heavy chain 7-like) (Dynein heavy chain domain-containing protein 2),1431,,DYGMRAVKAVLVAAG,1,42710626,MS,D,1,reviewed
 human,Q6ZR08,DYH12_HUMAN,DNAH12,Dynein axonemal heavy chain 12 (Axonemal beta dynein heavy chain 12) (Axonemal dynein heavy chain 12-like protein) (Axonemal dynein heavy chain 7-like protein) (Ciliary dynein heavy chain 12) (Dynein axonemal heavy chain 7-like) (Dynein heavy chain domain-containing protein 2),1953,,VFGPPMGKKCIIFID,1,42710626,MS,D,1,reviewed
 human,Q6ZR08,DYH12_HUMAN,DNAH12,Dynein axonemal heavy chain 12 (Axonemal beta dynein heavy chain 12) (Axonemal dynein heavy chain 12-like protein) (Axonemal dynein heavy chain 7-like protein) (Ciliary dynein heavy chain 12) (Dynein axonemal heavy chain 7-like) (Dynein heavy chain domain-containing protein 2),2247,,SRICRVLKQSGGNAL,1,42710626,MS,D,1,reviewed
-human,A0A804HLD3,A0A804HLD3_HUMAN,DNAH14,Dynein axonemal heavy chain 14,1254,,MWKKIMSKIQNKQNA,1,39853940,MS,D,2,reviewed
-human,A0A804HLD3,A0A804HLD3_HUMAN,DNAH14,Dynein axonemal heavy chain 14,1258,,IMSKIQNKQNALQIT,1,39853940,MS,D,2,reviewed
+human,A0A804HLD3,A0A804HLD3_HUMAN,DNAH14,Dynein axonemal heavy chain 14,1254,,MWKKIMSKIQNKQNA,1,39853940,MS,D,1,reviewed
+human,A0A804HLD3,A0A804HLD3_HUMAN,DNAH14,Dynein axonemal heavy chain 14,1258,,IMSKIQNKQNALQIT,1,39853940,MS,D,1,reviewed
 human,Q0VDD8,DYH14_HUMAN,DNAH14,Dynein axonemal heavy chain 14 (Axonemal beta dynein heavy chain 14) (Ciliary dynein heavy chain 14),834,,NKDTAITKFRDNLEA,1,41813817,MS,D,1,reviewed
 human,Q9UFH2,DYH17_HUMAN,DNAH17,Dynein axonemal heavy chain 17 (Axonemal beta dynein heavy chain 17) (Axonemal dynein heavy chain-like protein 1) (Ciliary dynein heavy chain 17) (Ciliary dynein heavy chain-like protein 1) (Dynein axonemal light chain 2),75,,FPQSLKSKGVYFIKT,1,42710626,MS,D,1,reviewed
 human,Q9UFH2,DYH17_HUMAN,DNAH17,Dynein axonemal heavy chain 17 (Axonemal beta dynein heavy chain 17) (Axonemal dynein heavy chain-like protein 1) (Ciliary dynein heavy chain 17) (Ciliary dynein heavy chain-like protein 1) (Dynein axonemal light chain 2),89,,TKSENINKDNYRARL,1,42710626,MS,D,1,reviewed
@@ -30367,8 +30367,8 @@ human,Q14919,NC2A_HUMAN,DRAP1,Dr1-associated corepressor (Dr1-associated protein
 human,Q14919,NC2A_HUMAN,DRAP1,Dr1-associated corepressor (Dr1-associated protein 1) (Negative cofactor 2-alpha) (NC2-alpha),63,,VTQSRNAKTMTTSHL,5,39772686;41848315;42928233;40503938;40680721,MS,D,5,reviewed
 human,Q14919,NC2A_HUMAN,DRAP1,Dr1-associated corepressor (Dr1-associated protein 1) (Negative cofactor 2-alpha) (NC2-alpha),106,,DNHMDGDKGARRGRK,1,39025375,MS,D,1,reviewed
 pig,A0A5G2QBZ0,A0A5G2QBZ0_PIG,DRAP1,Dr1-associated corepressor (Dr1-associated protein 1) (Negative cofactor 2-alpha),49,,FLESLLKKACQVTQS,1,40781717,MS,D,1,reviewed
-human,A0A3B3IT12,A0A3B3IT12_HUMAN,DRC1,Dynein regulatory complex subunit 1,208,,ERMEEQVKNVMKTFR,1,39853940,MS,D,2,reviewed
-human,A0A3B3IT12,A0A3B3IT12_HUMAN,DRC1,Dynein regulatory complex subunit 1,212,,EQVKNVMKTFREELY,1,39853940,MS,D,2,reviewed
+human,A0A3B3IT12,A0A3B3IT12_HUMAN,DRC1,Dynein regulatory complex subunit 1,208,,ERMEEQVKNVMKTFR,1,39853940,MS,D,1,reviewed
+human,A0A3B3IT12,A0A3B3IT12_HUMAN,DRC1,Dynein regulatory complex subunit 1,212,,EQVKNVMKTFREELY,1,39853940,MS,D,1,reviewed
 human,Q8IXS2,DRC2_HUMAN,DRC2,Dynein regulatory complex subunit 2 (Coiled-coil domain-containing protein 65) (Testis development protein NYD-SP28),208,,KNMNLEEKHFLRLHL,2,42710626;41192556,MS,D,2,reviewed
 human,Q9H069,DRC3_HUMAN,DRC3,Dynein regulatory complex subunit 3 (Leucine-rich repeat-containing protein 48),123,,LFNNRISKIDSLDAL,1,42710626,MS,D,1,reviewed
 mouse,Q60779,DRC4_MOUSE,Drc4,Dynein regulatory complex subunit 4 (Growth arrest-specific protein 11) (GAS-11) (Growth arrest-specific protein 8) (GAS-8),370,,KNLLLERKLQALNAA,1,39113798,MS,D,1,reviewed
@@ -34030,8 +34030,8 @@ pig,A0A287AHD3,A0A287AHD3_PIG,EML4,Echinoderm microtubule-associated protein-lik
 pig,A0A287AHD3,A0A287AHD3_PIG,EML4,Echinoderm microtubule-associated protein-like 4,504,,TVEPTPGKGPKGVYQ,1,42477537,MS,D,1,reviewed
 pig,A0A287AHD3,A0A287AHD3_PIG,EML4,Echinoderm microtubule-associated protein-like 4,514,,KGVYQISKQIKAHDG,1,40781717,MS,D,1,reviewed
 pig,A0A287AHD3,A0A287AHD3_PIG,EML4,Echinoderm microtubule-associated protein-like 4,766,,WDIKENCKLIRNRSH,1,40781717,MS,D,1,reviewed
-human,A0A669KBD4,A0A669KBD4_HUMAN,EML6,EMAP like 6,73,,SLALHPDKTLVATGQ,1,39853940,MS,D,2,reviewed
-human,A0A669KBD4,A0A669KBD4_HUMAN,EML6,EMAP like 6,83,,VATGQVGKEPYICIW,1,39853940,MS,D,2,reviewed
+human,A0A669KBD4,A0A669KBD4_HUMAN,EML6,EMAP like 6,73,,SLALHPDKTLVATGQ,1,39853940,MS,D,1,reviewed
+human,A0A669KBD4,A0A669KBD4_HUMAN,EML6,EMAP like 6,83,,VATGQVGKEPYICIW,1,39853940,MS,D,1,reviewed
 human,P54851,EMP2_HUMAN,EMP2,Epithelial membrane protein 2 (EMP-2) (Protein XMP),126,,RREDIHDKNAKFYPV,1,36625413,MS,D,1,reviewed
 human,P54851,EMP2_HUMAN,EMP2,Epithelial membrane protein 2 (EMP-2) (Protein XMP),129,,DIHDKNAKFYPVTRE,3,42928233;42305479;38981044,MS,D,3,reviewed
 Candida albicans,Q59V63,Q59V63_CANAL,EMP24,Emp24p,75,,QGQTVLKKTGLDHGD,1,41025657,MS,D,1,reviewed
@@ -34711,7 +34711,7 @@ pig,F1SUT8,F1SUT8_PIG,EPHA2,Ephrin type-A receptor 2 (EC 2.7.10.1),638,,TLKASGKK
 human,P54764,EPHA4_HUMAN,EPHA4,Ephrin type-A receptor 4 (EC 2.7.10.1) (EPH-like kinase 8) (EK8) (hEK8) (Tyrosine-protein kinase TYRO1) (Tyrosine-protein kinase receptor SEK),653,,REICVAIKTLKAGYT,1,41813817,MS,D,1,reviewed
 human,P54764,EPHA4_HUMAN,EPHA4,Ephrin type-A receptor 4 (EC 2.7.10.1) (EPH-like kinase 8) (EK8) (hEK8) (Tyrosine-protein kinase TYRO1) (Tyrosine-protein kinase receptor SEK),656,,CVAIKTLKAGYTDKQ,1,41813817,MS,D,1,reviewed
 human,P29322,EPHA8_HUMAN,EPHA8,Ephrin type-A receptor 8 (EC 2.7.10.1) (EPH- and ELK-related kinase) (EPH-like kinase 3) (EK3) (hEK3) (Tyrosine-protein kinase receptor EEK),102,,RRVYAEIKFTLRDCN,1,41813817,MS,D,1,reviewed
-human,P29323,EPHB2_HUMAN,EPHB2,Ephrin type-B receptor 2 (EC 2.7.10.1) (Developmentally-regulated Eph-related tyrosine kinase) (ELK-related tyrosine kinase) (EPH tyrosine kinase 3) (EPH-like kinase 5) (EK5) (hEK5) (Renal carcinoma antigen NY-REN-47) (Tyrosine-protein kinase TYRO5) (Tyrosine-protein kinase receptor EPH-3) [Cleaved into: EphB2/CTF1; EphB2/CTF2],499,,TVTVQGLKAGAIYVF,1,39853940,MS,D,2,reviewed
+human,P29323,EPHB2_HUMAN,EPHB2,Ephrin type-B receptor 2 (EC 2.7.10.1) (Developmentally-regulated Eph-related tyrosine kinase) (ELK-related tyrosine kinase) (EPH tyrosine kinase 3) (EPH-like kinase 5) (EK5) (hEK5) (Renal carcinoma antigen NY-REN-47) (Tyrosine-protein kinase TYRO5) (Tyrosine-protein kinase receptor EPH-3) [Cleaved into: EphB2/CTF1; EphB2/CTF2],499,,TVTVQGLKAGAIYVF,1,39853940,MS,D,1,reviewed
 human,P29323,EPHB2_HUMAN,EPHB2,Ephrin type-B receptor 2 (EC 2.7.10.1) (Developmentally-regulated Eph-related tyrosine kinase) (ELK-related tyrosine kinase) (EPH tyrosine kinase 3) (EPH-like kinase 5) (EK5) (hEK5) (Renal carcinoma antigen NY-REN-47) (Tyrosine-protein kinase TYRO5) (Tyrosine-protein kinase receptor EPH-3) [Cleaved into: EphB2/CTF1; EphB2/CTF2],580,,ADSEYTDKLQHYTSG,1,41057295,MS,D,1,reviewed
 human,P29323,EPHB2_HUMAN,EPHB2,Ephrin type-B receptor 2 (EC 2.7.10.1) (Developmentally-regulated Eph-related tyrosine kinase) (ELK-related tyrosine kinase) (EPH tyrosine kinase 3) (EPH-like kinase 5) (EK5) (hEK5) (Renal carcinoma antigen NY-REN-47) (Tyrosine-protein kinase TYRO5) (Tyrosine-protein kinase receptor EPH-3) [Cleaved into: EphB2/CTF1; EphB2/CTF2],656,,FVAIKTLKSGYTEKQ,1,43238211,MS,D,1,reviewed
 human,P07099,HYEP_HUMAN,EPHX1,Epoxide hydrolase 1 (EC 3.3.2.9) (Epoxide hydratase) (Microsomal epoxide hydrolase) (mEH),52,,DDSIRPFKVETSDEE,2,36593272;41057295,MS,D,2,reviewed
@@ -38231,7 +38231,7 @@ human,Q14254,FLOT2_HUMAN,FLOT2,Flotillin-2 (Epidermal surface antigen) (ESA) (Me
 human,Q14254,FLOT2_HUMAN,FLOT2,Flotillin-2 (Epidermal surface antigen) (ESA) (Membrane component chromosome 17 surface marker 1),350,,LKAEAYQKYGDAAKM,4,39772686;39018247;36593272;42928233,MS,D,4,reviewed
 rat,Q9Z2S9,FLOT2_RAT,Flot2,Flotillin-2,307,,IAEGEKVKQVLLAQA,2,40963935;39524337,MS,D,2,reviewed
 rat,Q9Z2S9,FLOT2_RAT,Flot2,Flotillin-2,350,,LKAEAYQKYGDAAKM,2,40963935;39524337,MS,D,2,reviewed
-human,A0A804HKH2,A0A804HKH2_HUMAN,FLRT2,Fibronectin leucine rich transmembrane protein 2,32,,GLYSQVSKLLACPSV,1,39853940,MS,D,2,reviewed
+human,A0A804HKH2,A0A804HKH2_HUMAN,FLRT2,Fibronectin leucine rich transmembrane protein 2,32,,GLYSQVSKLLACPSV,1,39853940,MS,D,1,reviewed
 pig,F1SBJ0,F1SBJ0_PIG,FLRT3,Leucine-rich repeat transmembrane protein FLRT3,84,,SDLKNLLKVERIYLY,1,40781717,MS,D,1,reviewed
 mouse,Q60515,Q60515_MOUSE,Flt3,receptor protein-tyrosine kinase (EC 2.7.10.1),108,,KLTQSGFKMEQPFYA,1,41844160,MS,D,1,reviewed
 human,Q9Y5Y0,FLVC1_HUMAN,FLVCR1,Choline/ethanolamine transporter FLVCR1 (Feline leukemia virus subgroup C receptor-related protein 1) (Feline leukemia virus subgroup C receptor) (hFLVCR) (Heme transporter FLVCR1) (Solute carrier family 49 member 1) (SLC49A1),530,,GITNVDVKAIPADSP,1,41057295,MS,D,1,reviewed
@@ -41139,8 +41139,8 @@ human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-termi
 human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),80,,IEGFTNVKELYGKIA,1,39772686,MS,D,1,reviewed
 human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),85,,NVKELYGKIAEAFRL,1,39772686,MS,D,1,reviewed
 human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),199,,YEVARLLKELPRGRT,1,39772686,MS,D,1,reviewed
-human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),292,,ATMVELGKDKRNPDE,1,39853940,MS,D,2,reviewed
-human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),294,,MVELGKDKRNPDELA,1,39853940,MS,D,2,reviewed
+human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),292,,ATMVELGKDKRNPDE,1,39853940,MS,D,1,reviewed
+human,O14908,GIPC1_HUMAN,GIPC1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin) (Tax interaction protein 2) (TIP-2),294,,MVELGKDKRNPDELA,1,39853940,MS,D,1,reviewed
 pig,A0A8D1TFE5,A0A8D1TFE5_PIG,GIPC1,GIPC PDZ domain containing family member 1,10,,LGLGRRKKAPPLVEN,1,40781717,MS,D,1,reviewed
 pig,A0A8D1TFE5,A0A8D1TFE5_PIG,GIPC1,GIPC PDZ domain containing family member 1,199,,YEVARLLKELPRGRT,1,40781717,MS,D,1,reviewed
 rat,Q9Z254,GIPC1_RAT,Gipc1,PDZ domain-containing protein GIPC1 (GAIP C-terminus-interacting protein) (GLUT1 C-terminal-binding protein) (GLUT1CBP) (RGS-GAIP-interacting protein) (RGS19-interacting protein 1) (Synectin),10,,LGLGRRKKAPPLVEN,3,40963935;39524337;41764208,MS,D,3,reviewed
@@ -41857,7 +41857,7 @@ mouse,Q91XE0,GLYAT_MOUSE,Glyat,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA
 mouse,Q91XE0,GLYAT_MOUSE,Glyat,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71),167,,PKAIDQDKFKLSSLD,1,38676722,MS,D,1,reviewed
 mouse,Q91XE0,GLYAT_MOUSE,Glyat,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71),256,,SQDQIMTKRGYPVYS,1,38676722,MS,D,1,reviewed
 mouse,Q91XE0,GLYAT_MOUSE,Glyat,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71),267,,PVYSHTEKSNIAMQK,1,38676722,MS,D,1,reviewed
-human,Q6IB77,GLYAT_HUMAN,GLYAT,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71) (HRP-1(CLP)),16,,QMLQMLEKSLRKSLP,2,36593272;39853940,MS,D,3,reviewed
+human,Q6IB77,GLYAT_HUMAN,GLYAT,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71) (HRP-1(CLP)),16,,QMLQMLEKSLRKSLP,2,36593272;39853940,MS,D,2,reviewed
 human,Q6IB77,GLYAT_HUMAN,GLYAT,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71) (HRP-1(CLP)),20,,MLEKSLRKSLPASLK,6,39018247;36593272;42537908;37886975;36625413;39732660,MS,D,6,reviewed
 human,Q6IB77,GLYAT_HUMAN,GLYAT,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71) (HRP-1(CLP)),161,,SPNGGKPKAINQEMF,4,39018247;36593272;42537908;39732660,MS,D,4,reviewed
 human,Q6IB77,GLYAT_HUMAN,GLYAT,Glycine N-acyltransferase (EC 2.3.1.13) (Acyl-CoA:glycine N-acyltransferase) (AAc) (Aralkyl acyl-CoA N-acyltransferase) (Aralkyl acyl-CoA:amino acid N-acyltransferase) (Benzoyl-coenzyme A:glycine N-acyltransferase) (Glycine N-benzoyltransferase) (EC 2.3.1.71) (HRP-1(CLP)),169,,AINQEMFKLSSMDVT,1,36593272,MS,D,1,reviewed
@@ -47706,8 +47706,8 @@ human,Q9UGU5,HMGX4_HUMAN,HMGXB4,HMG domain-containing protein 4 (HMG box-contain
 mouse,Q00547,HMMR_MOUSE,Hmmr,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),40,,KGPVSFQKSQRFKNQ,1,39533309,MS,D,1,reviewed
 human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),5,,___MSFPKAPLKRFN,1,41813817,MS,D,1,reviewed
 human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),9,,SFPKAPLKRFNDPSG,1,41813817,MS,D,1,reviewed
-human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),85,,QKNDKDLKILEKEIR,1,39853940,MS,D,2,reviewed
-human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),89,,KDLKILEKEIRVLLQ,1,39853940,MS,D,2,reviewed
+human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),85,,QKNDKDLKILEKEIR,1,39853940,MS,D,1,reviewed
+human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),89,,KDLKILEKEIRVLLQ,1,39853940,MS,D,1,reviewed
 human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),208,,SLEESQGKIAQLEGK,1,39772686,MS,D,1,reviewed
 human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),702,,SKENFALKTPLKEGN,1,41813817,MS,D,1,reviewed
 human,O75330,HMMR_HUMAN,HMMR,Hyaluronan mediated motility receptor (Intracellular hyaluronic acid-binding protein) (Receptor for hyaluronan-mediated motility) (CD antigen CD168),706,,FALKTPLKEGNTNCY,1,41813817,MS,D,1,reviewed
@@ -53613,7 +53613,7 @@ rat,D4A5J1,D4A5J1_RAT,Kbtbd11,Kelch repeat and BTB domain containing 11,161,,GRR
 human,Q9P0J7,KCMF1_HUMAN,KCMF1,E3 ubiquitin-protein ligase KCMF1,300,,LTRLNDPKMSETERQ,1,39772686,MS,D,1,reviewed
 human,P22001,KCNA3_HUMAN,KCNA3,Potassium voltage-gated channel subfamily A member 3 (HGK5) (HLK3) (HPCN3) (Voltage-gated K(+) channel HuKIII) (Voltage-gated potassium channel subunit Kv1.3),526,,RSNSTLSKSEYMVIE,1,41813817,MS,D,1,reviewed
 human,Q13303,KCAB2_HUMAN,KCNAB2,Voltage-gated potassium channel subunit beta-2 (EC 1.1.1.-) (K(+) channel subunit beta-2) (Kv-beta-2) (hKvbeta2),134,,TERGLSRKHIIEGLK,1,42928233,MS,D,1,reviewed
-human,Q14721,KCNB1_HUMAN,KCNB1,Potassium voltage-gated channel subfamily B member 1,7,,_MPAGMTKHGSRSTS,1,39853940,MS,D,2,reviewed
+human,Q14721,KCNB1_HUMAN,KCNB1,Potassium voltage-gated channel subfamily B member 1,7,,_MPAGMTKHGSRSTS,1,39853940,MS,D,1,reviewed
 human,O95259,KCNH1_HUMAN,KCNH1,Voltage-gated delayed rectifier potassium channel KCNH1,561,,KVLQICPKDMRADIC,1,38155775,MS,D,1,reviewed
 human,Q96L42,KCNH8_HUMAN,KCNH8,Voltage-gated delayed rectifier potassium channel KCNH8 (ELK1) (hElk-1) (Ether-a-go-go-like potassium channel 3) (ELK channel 3) (ELK3) (Potassium voltage-gated channel subfamily H member 8) (Voltage-gated potassium channel subunit Kv12.1),448,,SANTDAEKIFSICTM,1,41057295,MS,D,1,reviewed
 mouse,Q9QXT8,CSEN_MOUSE,Kcnip3,Calsenilin (A-type potassium channel modulatory protein 3) (DRE-antagonist modulator) (DREAM) (Kv channel-interacting protein 3) (KChIP3),5,,___MQRTKEAVKASD,1,39333081,MS,D,1,reviewed
@@ -54073,8 +54073,8 @@ human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),169,
 human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),260,,VVMVHEPKQKVDLTR,1,39772686,MS,D,1,reviewed
 human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),330,,MGGDFSGKNQDCSKG,1,39610256,MS,D,1,reviewed
 human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),336,,GKNQDCSKGIYALAA,1,39772686,MS,D,1,reviewed
-human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),357,,LKKPNYKKLELQVYA,1,39853940,MS,D,2,reviewed
-human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),373,,FFEIYSGKVFDLLNR,1,39853940,MS,D,2,reviewed
+human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),357,,LKKPNYKKLELQVYA,1,39853940,MS,D,1,reviewed
+human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),373,,FFEIYSGKVFDLLNR,1,39853940,MS,D,1,reviewed
 human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),483,,LEGAEINKSLLALKE,1,39772686,MS,D,1,reviewed
 human,O00139,KIF2A_HUMAN,KIF2A,Kinesin-like protein KIF2A (Kinesin-2) (hK2),696,,QEEEQASKQINPKRP,1,39772686,MS,D,1,reviewed
 pig,A0A286ZJI6,A0A286ZJI6_PIG,KIF2A,Kinesin-like protein,102,,RRTVASVKNDPPPRD,1,40781717,MS,D,1,reviewed
@@ -55130,8 +55130,8 @@ human,Q9C075,K1C23_HUMAN,KRT23,"Keratin, type I cytoskeletal 23 (Cytokeratin-23)
 pig,A0A287ART4,A0A287ART4_PIG,KRT31,Keratin 31,89,,RLASYLEKVRQLERD,1,40781717,MS,D,1,reviewed
 pig,A0A5G2QHN3,A0A5G2QHN3_PIG,KRT33A,IF rod domain-containing protein,72,,RLASYLEKVRQLERD,1,40781717,MS,D,1,reviewed
 pig,F1S0K4,F1S0K4_PIG,KRT34,IF rod domain-containing protein,73,,RLASYLEKVRQLERD,1,40781717,MS,D,1,reviewed
-human,Q92764,KRT35_HUMAN,KRT35,"Keratin, type I cuticular Ha5",4,,____MASKCLKAGFS,1,39853940,MS,D,2,reviewed
-human,Q92764,KRT35_HUMAN,KRT35,"Keratin, type I cuticular Ha5",7,,_MASKCLKAGFSSGS,1,39853940,MS,D,2,reviewed
+human,Q92764,KRT35_HUMAN,KRT35,"Keratin, type I cuticular Ha5",4,,____MASKCLKAGFS,1,39853940,MS,D,1,reviewed
+human,Q92764,KRT35_HUMAN,KRT35,"Keratin, type I cuticular Ha5",7,,_MASKCLKAGFSSGS,1,39853940,MS,D,1,reviewed
 pig,F1S0K7,F1S0K7_PIG,KRT35,Keratin 35,114,,RLASYLEKVRRLERE,1,40781717,MS,D,1,reviewed
 human,Q6A163,K1C39_HUMAN,KRT39,"Keratin, type I cytoskeletal 39 (Cytokeratin-39) (CK-39) (Keratin-39) (K39) (Type I hair keratin Ka35)",231,,KEELLCLKNNHKEEI,1,41350284,MS,D,1,reviewed
 human,Q3SY84,K2C71_HUMAN,KRT71,"Keratin, type II cytoskeletal 71 (Cytokeratin-71) (CK-71) (Keratin-71) (K71) (Type II inner root sheath-specific keratin-K6irs1) (Keratin 6 irs) (hK6irs) (hK6irs1) (Type-II keratin Kb34)",388,,QRGDNALKDARAKLD,1,41813817,MS,D,1,reviewed
@@ -55827,7 +55827,7 @@ Oryctolagus cuniculus,G1TRW8,G1TRW8_RABIT,LCN2,Lipocalin 2,177,,ERFTRFAKSLGLPDD,
 human,Q96JN0,LCOR_HUMAN,LCOR,Ligand-dependent corepressor (LCoR) (Mblk1-related protein 2),298,,KLRAILPKQSRKSML,1,42736281,MS,D,1,reviewed
 human,Q96JN0,LCOR_HUMAN,LCOR,Ligand-dependent corepressor (LCoR) (Mblk1-related protein 2),414,,EGPDVSVKIELDPQG,1,41057295,MS,D,1,reviewed
 human,Q8N3X6,LCORL_HUMAN,LCORL,Ligand-dependent nuclear receptor corepressor-like protein (LCoR-like protein),453,,LEGSALQKLKNILPK,5,39772686;39018247;42736281;40900785;41776188,MS,D,5,reviewed
-human,Q8N3X6,LCORL_HUMAN,LCORL,Ligand-dependent nuclear receptor corepressor-like protein (LCoR-like protein),541,,IAMVMSGKMSVSKAQ,1,39853940,MS,D,2,reviewed
+human,Q8N3X6,LCORL_HUMAN,LCORL,Ligand-dependent nuclear receptor corepressor-like protein (LCoR-like protein),541,,IAMVMSGKMSVSKAQ,1,39853940,MS,D,1,reviewed
 human,Q8N3X6,LCORL_HUMAN,LCORL,Ligand-dependent nuclear receptor corepressor-like protein (LCoR-like protein),570,,KERSGTLKTPPKKKL,1,41813817,MS,D,1,reviewed
 mouse,Q61233,PLSL_MOUSE,Lcp1,Plastin-2 (65 kDa macrophage protein) (L-plastin) (Lymphocyte cytosolic protein 1) (LCP-1) (pp65),82,,IKVFHGLKSTEVAKT,2,37851814;41066195,MS,D,2,reviewed
 mouse,Q61233,PLSL_MOUSE,Lcp1,Plastin-2 (65 kDa macrophage protein) (L-plastin) (Lymphocyte cytosolic protein 1) (LCP-1) (pp65),88,,LKSTEVAKTFRKAIN,2,37851814;39779673,MS,D,2,reviewed
@@ -62529,8 +62529,8 @@ human,O43318,M3K7_HUMAN,MAP3K7,Mitogen-activated protein kinase kinase kinase 7 
 human,O43318,M3K7_HUMAN,MAP3K7,Mitogen-activated protein kinase kinase kinase 7 (EC 2.7.11.25) (Transforming growth factor-beta-activated kinase 1) (TGF-beta-activated kinase 1),354,,RLESKLLKNQAKQQS,3,39772686;39351192;40680721,MS,D,3,reviewed
 human,O43318,M3K7_HUMAN,MAP3K7,Mitogen-activated protein kinase kinase kinase 7 (EC 2.7.11.25) (Transforming growth factor-beta-activated kinase 1) (TGF-beta-activated kinase 1),590,,TYYQQCKKQLEVIRS,1,39772686,MS,D,1,reviewed
 pig,A0A287A5U5,A0A287A5U5_PIG,MAP3K7,Mitogen-activated protein kinase kinase kinase 7 (EC 2.7.11.25),559,,TYYQQCKKQLEVIRS,1,40781717,MS,D,1,reviewed
-human,Q6FG25,Q6FG25_HUMAN,MAP3K8,Mitogen-activated protein kinase kinase kinase 8,255,,KVIHHDIKPSNIVFM,1,39853940,MS,D,2,reviewed
-human,Q6FG25,Q6FG25_HUMAN,MAP3K8,Mitogen-activated protein kinase kinase kinase 8,265,,NIVFMSTKAVLVDFG,1,39853940,MS,D,2,reviewed
+human,Q6FG25,Q6FG25_HUMAN,MAP3K8,Mitogen-activated protein kinase kinase kinase 8,255,,KVIHHDIKPSNIVFM,1,39853940,MS,D,1,reviewed
+human,Q6FG25,Q6FG25_HUMAN,MAP3K8,Mitogen-activated protein kinase kinase kinase 8,265,,NIVFMSTKAVLVDFG,1,39853940,MS,D,1,reviewed
 rat,D3ZG83,M3K10_RAT,Map3k10,Mitogen-activated protein kinase kinase kinase 10 (EC 2.7.11.25),394,,MFDDLRTKEKELRSR,1,41764208,MS,D,1,reviewed
 rat,D3ZG83,M3K10_RAT,Map3k10,Mitogen-activated protein kinase kinase kinase 10 (EC 2.7.11.25),396,,DDLRTKEKELRSREE,1,41764208,MS,D,1,reviewed
 human,Q12852,M3K12_HUMAN,MAP3K12,Mitogen-activated protein kinase kinase kinase 12 (EC 2.7.11.25) (Dual leucine zipper bearing kinase) (DLK) (Leucine-zipper protein kinase) (ZPK) (MAPK-upstream kinase) (MUK) (Mixed lineage kinase),473,,RRCPGLLKPHPSRGL,1,42593860,MS,D,1,reviewed
@@ -64364,7 +64364,7 @@ mouse,Q61846,MELK_MOUSE,Melk,Maternal embryonic leucine zipper kinase (EC 2.7.11
 mouse,Q61846,MELK_MOUSE,Melk,Maternal embryonic leucine zipper kinase (EC 2.7.11.1) (Protein kinase PK38) (mPK38) (Tyrosine-protein kinase MELK) (EC 2.7.10.2),442,,EPKIPVSKNQYKREI,1,41772647,MS,D,1,reviewed
 human,Q14680,MELK_HUMAN,MELK,Maternal embryonic leucine zipper kinase (hMELK) (EC 2.7.11.1) (Protein kinase Eg3) (pEg3 kinase) (Protein kinase PK38) (hPK38) (Tyrosine-protein kinase MELK) (EC 2.7.10.2),430,,KENVYTPKSAVKNEE,3,42736281;40900785;41776188,MS,D,3,reviewed
 rat,D4ADK7,D4ADK7_RAT,Meltf,Melanotransferrin (Membrane-bound transferrin-like protein p97),321,,SSKAYGQKNLLFKDS,1,41764208,MS,D,1,reviewed
-human,A0A1S5UZ25,A0A1S5UZ25_HUMAN,Memo1,Protein MEMO1,84,,KIYGELWKTGMFERM,1,39853940,MS,D,2,reviewed
+human,A0A1S5UZ25,A0A1S5UZ25_HUMAN,Memo1,Protein MEMO1,84,,KIYGELWKTGMFERM,1,39853940,MS,D,1,reviewed
 mouse,O88559,MEN1_MOUSE,Men1,Menin,517,,AGSGPPRKTSGTVPG,2,41772647;39533309,MS,D,2,reviewed
 human,O00255,MEN1_HUMAN,MEN1,Menin,497,,EEPPPPKKPALDKGL,4,42736281;40900785;42327952;42806865,MS,D,4,reviewed
 human,O00255,MEN1_HUMAN,MEN1,Menin,502,,PKKPALDKGLGTGQG,11,42736281;39351192;40900785;41848315;40503938;42327952;40634292;41776188;38653238;42593860;42806865,MS,D,11,reviewed
@@ -65698,7 +65698,7 @@ human,Q16653,MOG_HUMAN,MOG,Myelin-oligodendrocyte glycoprotein,102,,RGRTELLKDAIG
 human,Q16653,MOG_HUMAN,MOG,Myelin-oligodendrocyte glycoprotein,109,,KDAIGEGKVTLRIRN,1,39610256,MS,D,1,reviewed
 rat,Q63345,MOG_RAT,Mog,Myelin-oligodendrocyte glycoprotein,100,,RGRTELLKESIGEGK,1,40963935,MS,D,1,reviewed
 rat,Q63345,MOG_RAT,Mog,Myelin-oligodendrocyte glycoprotein,107,,KESIGEGKVALRIQN,1,40963935,MS,D,1,reviewed
-human,Q3SYC2,MOGT2_HUMAN,MOGAT2,2-acylglycerol O-acyltransferase 2,81,,IRCWTIWKYMKDYFP,1,39853940,MS,D,2,reviewed
+human,Q3SYC2,MOGT2_HUMAN,MOGAT2,2-acylglycerol O-acyltransferase 2,81,,IRCWTIWKYMKDYFP,1,39853940,MS,D,1,reviewed
 human,Q13724,MOGS_HUMAN,MOGS,Mannosyl-oligosaccharide glucosidase (EC 3.2.1.106) (Processing A-glucosidase I),174,,RLTTEFVKRPGGQHG,1,39772686,MS,D,1,reviewed
 human,Q13724,MOGS_HUMAN,MOGS,Mannosyl-oligosaccharide glucosidase (EC 3.2.1.106) (Processing A-glucosidase I),224,,LLPEVGAKGQLKFIS,1,39772686,MS,D,1,reviewed
 human,Q13724,MOGS_HUMAN,MOGS,Mannosyl-oligosaccharide glucosidase (EC 3.2.1.106) (Processing A-glucosidase I),374,,GFRERFEKTFQLKEK,1,39772686,MS,D,1,reviewed
@@ -65910,9 +65910,9 @@ pig,A0A5G2R7M5,A0A5G2R7M5_PIG,MPP1,"55 kDa erythrocyte membrane protein (Membran
 rat,D3ZAA9,MPP2_RAT,Mpp2,MAGUK p55 subfamily member 2,351,,RMPPFRRKTLVLIGA,1,40963935,MS,D,1,reviewed
 human,Q13368,MPP3_HUMAN,MPP3,MAGUK p55 subfamily member 3,510,,VKPAIQEKRKTPPMS,1,41533574,MS,D,1,reviewed
 rat,O88954,MPP3_RAT,Mpp3,MAGUK p55 subfamily member 3,144,,IVRLVKNKEPLGATI,1,40963935,MS,D,1,reviewed
-human,R4GN59,R4GN59_HUMAN,MPP4,MAGUK p55 scaffold protein 4,19,,GRMIQSDKGADPPDK,1,39853940,MS,D,2,reviewed
-human,R4GN59,R4GN59_HUMAN,MPP4,MAGUK p55 scaffold protein 4,26,,KGADPPDKKDMKLST,1,39853940,MS,D,2,reviewed
-human,R4GN59,R4GN59_HUMAN,MPP4,MAGUK p55 scaffold protein 4,27,,GADPPDKKDMKLSTA,1,39853940,MS,D,2,reviewed
+human,R4GN59,R4GN59_HUMAN,MPP4,MAGUK p55 scaffold protein 4,19,,GRMIQSDKGADPPDK,1,39853940,MS,D,1,reviewed
+human,R4GN59,R4GN59_HUMAN,MPP4,MAGUK p55 scaffold protein 4,26,,KGADPPDKKDMKLST,1,39853940,MS,D,1,reviewed
+human,R4GN59,R4GN59_HUMAN,MPP4,MAGUK p55 scaffold protein 4,27,,GADPPDKKDMKLSTA,1,39853940,MS,D,1,reviewed
 mouse,P97434,MPRIP_MOUSE,Mprip,Myosin phosphatase Rho-interacting protein (Rho-interacting protein 3) (RIP3) (p116Rip),161,,QNQKKKRKVEPPTPQ,1,41772647,MS,D,1,reviewed
 human,Q6WCQ1,MPRIP_HUMAN,MPRIP,Myosin phosphatase Rho-interacting protein (M-RIP) (Rho-interacting protein 3) (RIP3) (p116Rip),5,,___MSAAKENPCRKF,1,39772686,MS,D,1,reviewed
 human,Q6WCQ1,MPRIP_HUMAN,MPRIP,Myosin phosphatase Rho-interacting protein (M-RIP) (Rho-interacting protein 3) (RIP3) (p116Rip),161,,QNQKKKRKVEPPTPQ,16,39772686;42736281;39351192;40900785;41848315;40503938;42327952;40634292;41696360;41776188;41888123;42806865;42717486;40084702;40634431;41271679,MS,D,16,reviewed
@@ -66598,7 +66598,7 @@ Candida albicans,Q5APM7,MS116_CANAL,MSS116,"ATP-dependent RNA helicase MSS116, m
 Candida albicans,Q5APM7,MS116_CANAL,MSS116,"ATP-dependent RNA helicase MSS116, mitochondrial (EC 3.6.4.13)",221,,ATPGRLEKELQTDRK,1,41025657,MS,D,1,reviewed
 Candida albicans,Q5APM7,MS116_CANAL,MSS116,"ATP-dependent RNA helicase MSS116, mitochondrial (EC 3.6.4.13)",400,,RQRSAALKGFKVAKK,1,41025657,MS,D,1,reviewed
 Candida albicans,Q5APM7,MS116_CANAL,MSS116,"ATP-dependent RNA helicase MSS116, mitochondrial (EC 3.6.4.13)",472,,LPYVSLLKRKRKVKF,1,41025657,MS,D,1,reviewed
-human,Q7Z4C0,Q7Z4C0_HUMAN,MST153,MSTP153,18,,RMKIIMEKDKIIYQL,1,39853940,MS,D,2,reviewed
+human,Q7Z4C0,Q7Z4C0_HUMAN,MST153,MSTP153,18,,RMKIIMEKDKIIYQL,1,39853940,MS,D,1,reviewed
 mouse,Q2YDW2,MSTO1_MOUSE,Msto1,Protein misato homolog 1,134,,SDGAWRAKLIQNIQN,1,39533309,MS,D,1,reviewed
 Candida albicans,A0A1D8PI61,A0A1D8PI61_CANAL,MSU1,Msu1p,366,,KMGPMYRKLEELHRS,1,41025657,MS,D,1,reviewed
 Candida albicans,Q5AG80,Q5AG80_CANAL,MSW1,"Tryptophan--tRNA ligase, mitochondrial (EC 6.1.1.2) (Tryptophanyl-tRNA synthetase)",252,,KTLLTPAKKILSLKN,1,41025657,MS,D,1,reviewed
@@ -66951,7 +66951,7 @@ pig,A0A4X1W6D1,A0A4X1W6D1_PIG,MTHFD2,"Bifunctional methylenetetrahydrofolate deh
 pig,A0A4X1W6D1,A0A4X1W6D1_PIG,MTHFD2,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase, mitochondrial (EC 1.5.1.15) (EC 3.5.4.9)",50,,KKLAEQIKQEVRQEV,1,40781717,MS,D,1,reviewed
 pig,A0A4X1W6D1,A0A4X1W6D1_PIG,MTHFD2,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase, mitochondrial (EC 1.5.1.15) (EC 3.5.4.9)",152,,CNAVSPDKDVDGFHV,1,40781717,MS,D,1,reviewed
 pig,A0A4X1W6D1,A0A4X1W6D1_PIG,MTHFD2,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase, mitochondrial (EC 1.5.1.15) (EC 3.5.4.9)",194,,TGIPTLGKNVVVAGR,1,40781717,MS,D,1,reviewed
-human,Q9H903,MTD2L_HUMAN,MTHFD2L,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase 2, mitochondrial",280,,LITSDMVKEGAAVID,1,39853940,MS,D,2,reviewed
+human,Q9H903,MTD2L_HUMAN,MTHFD2L,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase 2, mitochondrial",280,,LITSDMVKEGAAVID,1,39853940,MS,D,1,reviewed
 human,Q9H903,MTD2L_HUMAN,MTHFD2L,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase 2, mitochondrial",343,,KNTLLAAKKIIY___,1,39772686,MS,D,1,reviewed
 pig,A0A5G2RJ28,A0A5G2RJ28_PIG,MTHFD2L,"Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase, mitochondrial (EC 1.5.1.15) (EC 3.5.4.9)",284,,KNTLLAAKKAIY___,1,40781717,MS,D,1,reviewed
 human,P49914,MTHFS_HUMAN,MTHFS,"5-formyltetrahydrofolate cyclo-ligase (EC 6.3.3.2) (5,10-methenyl-tetrahydrofolate synthetase) (MTHFS) (Methenyl-THF synthetase)",10,,AAAVSSAKRSLRGEL,3,39018247;36593272;39732660,MS,D,3,reviewed
@@ -69222,7 +69222,7 @@ mouse,P97479,MYO7A_MOUSE,Myo7a,Unconventional myosin-VIIa,1110,,KKTSVRHKLVHLTLK,
 human,Q13402,MYO7A_HUMAN,MYO7A,Unconventional myosin-VIIa,693,,RVLLPGVKPAYKQGD,1,39772686,MS,D,1,reviewed
 human,Q6PIF6,MYO7B_HUMAN,MYO7B,Unconventional myosin-VIIb,1385,,AKAPYTQKQVTPLAV,1,39018247,MS,D,1,reviewed
 rat,A0A0G2K3A7,A0A0G2K3A7_RAT,Myo7b,Unconventional myosin-VIIb,29,,VAIGGIVKETKLGKT,1,36030297,MS,D,1,reviewed
-human,H3BV44,H3BV44_HUMAN,MYO9A,Myosin IXA,949,,YTEGIYRKSGSTNKI,1,39853940,MS,D,2,reviewed
+human,H3BV44,H3BV44_HUMAN,MYO9A,Myosin IXA,949,,YTEGIYRKSGSTNKI,1,39853940,MS,D,1,reviewed
 mouse,Q9QY06,MYO9B_MOUSE,Myo9b,Unconventional myosin-IXb (Unconventional myosin-9b),1293,,VEIWRGKKLASAVLS,1,41772647,MS,D,1,reviewed
 mouse,Q9QY06,MYO9B_MOUSE,Myo9b,Unconventional myosin-IXb (Unconventional myosin-9b),1488,,VNDLRSQKTPIESLF,1,41772647,MS,D,1,reviewed
 human,Q13459,MYO9B_HUMAN,MYO9B,Unconventional myosin-IXb (Unconventional myosin-9b),4,,____MSVKEAGSSGR,1,39772686,MS,D,1,reviewed
@@ -71104,8 +71104,8 @@ rat,G3V644,G3V644_RAT,Ndufv3,NADH:ubiquinone oxidoreductase subunit V3,241,,RSKL
 Caenorhabditis elegans,Q20719,NDUV2_CAEEL,nduv-2,"Probable NADH dehydrogenase [ubiquinone] flavoprotein 2, mitochondrial (EC 7.1.1.2)",144,,ITETIEKKLGIHAGE,1,37847886,MS,D,1,reviewed
 mouse,A0A571BF46,A0A571BF46_MOUSE,Neb,Nebulin,6806,,VKNLSSQKKYKEDAE,1,41844160,MS,D,1,reviewed
 mouse,A0A571BF46,A0A571BF46_MOUSE,Neb,Nebulin,6807,,KNLSSQKKYKEDAEK,1,41844160,MS,D,1,reviewed
-human,P20929,NEBU_HUMAN,NEB,Nebulin,91,,PYIAHSQKMQDLFSP,1,39853940,MS,D,2,reviewed
-human,P20929,NEBU_HUMAN,NEB,Nebulin,100,,QDLFSPNKYKEKFEK,1,39853940,MS,D,2,reviewed
+human,P20929,NEBU_HUMAN,NEB,Nebulin,91,,PYIAHSQKMQDLFSP,1,39853940,MS,D,1,reviewed
+human,P20929,NEBU_HUMAN,NEB,Nebulin,100,,QDLFSPNKYKEKFEK,1,39853940,MS,D,1,reviewed
 human,P20929,NEBU_HUMAN,NEB,Nebulin,1498,,VLAQHNTKQLSDLNY,1,41813817,MS,D,1,reviewed
 human,P20929,NEBU_HUMAN,NEB,Nebulin,1506,,QLSDLNYKVEGEKLK,1,41813817,MS,D,1,reviewed
 human,P20929,NEBU_HUMAN,NEB,Nebulin,2330,,RSLQDDPKLVLSMNV,1,41896623,MS,D,1,reviewed
@@ -73637,9 +73637,9 @@ Candida albicans,Q5A368,NTE1_CANAL,NTE1,Lysophospholipase NTE1 (EC 3.1.1.5) (Int
 Candida albicans,Q5A368,NTE1_CANAL,NTE1,Lysophospholipase NTE1 (EC 3.1.1.5) (Intracellular phospholipase B) (Neuropathy target esterase homolog),1034,,AAKLSQNKAIKSTFE,1,41025657,MS,D,1,reviewed
 Candida albicans,A0A1D8PES3,A0A1D8PES3_CANAL,NTF2,Nuclear transport factor 2,53,,GARDIVEKLASLPFQ,1,41025657,MS,D,1,reviewed
 Candida albicans,A0A1D8PES3,A0A1D8PES3_CANAL,NTF2,Nuclear transport factor 2,61,,LASLPFQKVAHRIST,1,41025657,MS,D,1,reviewed
-human,P20783,NTF3_HUMAN,NTF3,Neurotrophin-3,47,,QADILKNKLSKQMVD,1,39853940,MS,D,2,reviewed
-human,P20783,NTF3_HUMAN,NTF3,Neurotrophin-3,50,,ILKNKLSKQMVDVKE,1,39853940,MS,D,2,reviewed
-human,P20783,NTF3_HUMAN,NTF3,Neurotrophin-3,56,,SKQMVDVKENYQSTL,1,39853940,MS,D,2,reviewed
+human,P20783,NTF3_HUMAN,NTF3,Neurotrophin-3,47,,QADILKNKLSKQMVD,1,39853940,MS,D,1,reviewed
+human,P20783,NTF3_HUMAN,NTF3,Neurotrophin-3,50,,ILKNKLSKQMVDVKE,1,39853940,MS,D,1,reviewed
+human,P20783,NTF3_HUMAN,NTF3,Neurotrophin-3,56,,SKQMVDVKENYQSTL,1,39853940,MS,D,1,reviewed
 human,Q9BV86,NTM1A_HUMAN,NTMT1,"N-terminal Xaa-Pro-Lys N-methyltransferase 1 (EC 2.1.1.244) (Alpha N-terminal protein methyltransferase 1A) (Methyltransferase-like protein 11A) (N-terminal RCC1 methyltransferase) (X-Pro-Lys N-terminal protein methyltransferase 1A) (NTM1A) [Cleaved into: N-terminal Xaa-Pro-Lys N-methyltransferase 1, N-terminally processed]",10,,SEVIEDEKQFYSKAK,1,39772686,MS,D,1,reviewed
 human,Q9BV86,NTM1A_HUMAN,NTMT1,"N-terminal Xaa-Pro-Lys N-methyltransferase 1 (EC 2.1.1.244) (Alpha N-terminal protein methyltransferase 1A) (Methyltransferase-like protein 11A) (N-terminal RCC1 methyltransferase) (X-Pro-Lys N-terminal protein methyltransferase 1A) (NTM1A) [Cleaved into: N-terminal Xaa-Pro-Lys N-methyltransferase 1, N-terminally processed]",15,,DEKQFYSKAKTYWKQ,2,39772686;41696360,MS,D,2,reviewed
 human,Q9BV86,NTM1A_HUMAN,NTMT1,"N-terminal Xaa-Pro-Lys N-methyltransferase 1 (EC 2.1.1.244) (Alpha N-terminal protein methyltransferase 1A) (Methyltransferase-like protein 11A) (N-terminal RCC1 methyltransferase) (X-Pro-Lys N-terminal protein methyltransferase 1A) (NTM1A) [Cleaved into: N-terminal Xaa-Pro-Lys N-methyltransferase 1, N-terminally processed]",109,,TYLGEEGKRVRNYFC,2,39772686;42710626,MS,D,2,reviewed
@@ -77186,7 +77186,7 @@ human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochon
 human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",108,,DVARVESKTVIVTPS,7,39772686;39018247;36593272;42537908;37886975;36625413;39732660,MS,D,7,reviewed
 human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",261,,GGNSLLGKKCFALRI,2,39772686;36593272,MS,D,2,reviewed
 human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",294,,GITSPAGKKRYVAAA,2,36593272;37886975,MS,D,2,reviewed
-human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",308,,AFPSACGKTNLAMMR,1,39853940,MS,D,3,reviewed
+human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",308,,AFPSACGKTNLAMMR,1,39853940,MS,D,2,reviewed
 human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",410,,SWLGKPWKPGDKEPC,3,39018247;36593272;42537908,MS,D,3,reviewed
 human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",414,,KPWKPGDKEPCAHPN,4,39018247;36593272;40503938;42537908,MS,D,4,reviewed
 human,Q16822,PCKGM_HUMAN,PCK2,"Phosphoenolpyruvate carboxykinase [GTP], mitochondrial (PEPCK-M) (EC 4.1.1.32) (Phosphoenolpyruvate carboxykinase 2, mitochondrial) (mtPCK2) (Serine/threonine-protein kinase PCK2) (EC 2.7.11.-)",457,,IFGGRRPKGVPLVYE,1,36593272,MS,D,1,reviewed
@@ -80860,8 +80860,8 @@ human,P42338,PK3CB_HUMAN,PIK3CB,"Phosphatidylinositol 4,5-bisphosphate 3-kinase 
 human,P42338,PK3CB_HUMAN,PIK3CB,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform (PI3-kinase subunit beta) (PI3K-beta) (PI3Kbeta) (PtdIns-3-kinase subunit beta) (EC 2.7.1.153) (Phosphatidylinositol 4,5-bisphosphate 3-kinase 110 kDa catalytic subunit beta) (PtdIns-3-kinase subunit p110-beta) (p110beta) (Serine/threonine protein kinase PIK3CB) (EC 2.7.11.1)",424,,TKTINPSKYQTIRKA,4,39018247;42736281;36593272;40849487,MS,D,4,reviewed
 human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),713,,PIIQIERKLVLLSVL,1,42537908,MS,D,1,reviewed
 human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),736,,FDYALRSKDITSLFR,1,39772686,MS,D,1,reviewed
-human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),791,,EDKLLALKDFMMKSN,1,39853940,MS,D,2,reviewed
-human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),796,,ALKDFMMKSNKAKAN,1,39853940,MS,D,2,reviewed
+human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),791,,EDKLLALKDFMMKSN,1,39853940,MS,D,1,reviewed
+human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),796,,ALKDFMMKSNKAKAN,1,39853940,MS,D,1,reviewed
 human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),1028,,NSQKMEGKTTTTRSI,2,39772686;43238211,MS,D,2,reviewed
 human,Q99570,PI3R4_HUMAN,PIK3R4,Phosphoinositide 3-kinase regulatory subunit 4 (PI3-kinase regulatory subunit 4) (EC 2.7.11.1) (PI3-kinase p150 subunit) (Phosphoinositide 3-kinase adaptor protein),1309,,QEIQNKQKVGPSDDT,4,39772686;39351192;40900785;42537908,MS,D,5,reviewed
 mouse,Q5SW28,PI3R5_MOUSE,Pik3r5,"Phosphoinositide 3-kinase regulatory subunit 5 (PI3-kinase regulatory subunit 5) (PI3-kinase p101 subunit) (Phosphatidylinositol 4,5-bisphosphate 3-kinase regulatory subunit) (PtdIns-3-kinase regulatory subunit) (PtdIns-3-kinase p101) (p101-PI3K)",523,,GSDRISGKVARAYSK,1,39533309,MS,D,1,reviewed
@@ -88001,8 +88001,8 @@ Oryctolagus cuniculus,Q08863,GSTA1_RABIT,,"Glutathione S-transferase alpha I (EC
 Oryctolagus cuniculus,Q08863,GSTA1_RABIT,,"Glutathione S-transferase alpha I (EC 2.5.1.18) (GST class-alpha) (GSTA1-1) (Lipid-hydroperoxide glutathione peroxidase A1) (EC 1.11.1.12) [Cleaved into: Glutathione S-transferase alpha I, N-terminally processed]",195,,ISSLPTVKKFLQPGS,1,41924730,MS,D,1,reviewed
 Oryctolagus cuniculus,Q08863,GSTA1_RABIT,,"Glutathione S-transferase alpha I (EC 2.5.1.18) (GST class-alpha) (GSTA1-1) (Lipid-hydroperoxide glutathione peroxidase A1) (EC 1.11.1.12) [Cleaved into: Glutathione S-transferase alpha I, N-terminally processed]",196,,SSLPTVKKFLQPGSQ,1,41924730,MS,D,1,reviewed
 human,Q14463,Q14463_HUMAN,,Histone H1 gene,49,,PVSELITKAVPASKE,1,41813817,MS,D,1,reviewed
-human,Q15371,Q15371_HUMAN,,Ribosomal protein L18a homologue,17,,HESLTLEKKSKLEKN,1,39853940,MS,D,2,reviewed
-human,Q15371,Q15371_HUMAN,,Ribosomal protein L18a homologue,18,,ESLTLEKKSKLEKNI,1,39853940,MS,D,2,reviewed
+human,Q15371,Q15371_HUMAN,,Ribosomal protein L18a homologue,17,,HESLTLEKKSKLEKN,1,39853940,MS,D,1,reviewed
+human,Q15371,Q15371_HUMAN,,Ribosomal protein L18a homologue,18,,ESLTLEKKSKLEKNI,1,39853940,MS,D,1,reviewed
 human,Q15657,Q15657_HUMAN,,Tropomyosin isoform,176,,ALMAAEDKYSQKEDR,1,41813817,MS,D,1,reviewed
 human,Q15657,Q15657_HUMAN,,Tropomyosin isoform,180,,AEDKYSQKEDRYEEE,1,41813817,MS,D,1,reviewed
 pig,Q29550,EST1_PIG,,Liver carboxylesterase (EC 3.1.1.1) (Proline-beta-naphthylamidase) (Retinyl ester hydrolase) (REH),266,,KDMKAAAKQIAVLAG,1,42477537,MS,D,1,reviewed
@@ -88183,8 +88183,8 @@ human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1466,,AKPSSSS
 human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1474,,TSDPLASKTTTTKAP,21,39772686;39018247;42736281;39351192;40900785;41848315;42928233;40702467;40503938;40251569;42327952;41350284;40634292;41776188;41888123;40849487;40680721;39025375;40019223;40084702;35800753,MS,D,21,reviewed
 human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1479,,ASKTTTTKAPSVKPK,16,39351192;40900785;41848315;42928233;40702467;40503938;40251569;41350284;40634292;41776188;38653238;40680721;39025375;42593860;35800753;38750680,MS,D,15,reviewed
 human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1484,,TTKAPSVKPKVKQPK,2,42736281;41888123,MS,D,2,reviewed
-human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1486,,KAPSVKPKVKQPKVK,8,42736281;39351192;41848315;40503938;42327952;41888123;38653238;39853940,MS,D,9,reviewed
-human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1488,,PSVKPKVKQPKVKAE,1,39853940,MS,D,2,reviewed
+human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1486,,KAPSVKPKVKQPKVK,8,42736281;39351192;41848315;40503938;42327952;41888123;38653238;39853940,MS,D,8,reviewed
+human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1488,,PSVKPKVKQPKVKAE,1,39853940,MS,D,1,reviewed
 human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1493,,KVKQPKVKAEPPPKK,5,39351192;41848315;41696360;41580599;35800753,MS,D,5,reviewed
 human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1625,,ITRDSKAKSGGTAIS,6,39772686;41848315;42327952;41888123;40849487;38653238,MS,D,6,reviewed
 human,Q2KHR3,QSER1_HUMAN,QSER1,Glutamine and serine-rich protein 1,1654,,RTSKTTTKSAQEFAV,25,39772686;39018247;42736281;39351192;40900785;41848315;42928233;40702467;40503938;40251569;42327952;41350284;40634292;41696360;41776188;41888123;40849487;38653238;40680721;42258760;39025375;42593860;40084702;38750680;39642882,MS,D,23,reviewed
@@ -89315,7 +89315,7 @@ human,O95294,RASL1_HUMAN,RASAL1,RasGAP-activating-like protein 1 (RAS protein ac
 human,O95294,RASL1_HUMAN,RASAL1,RasGAP-activating-like protein 1 (RAS protein activator like 1) (Ras GTPase-activating-like protein),576,,EGYLLKRKEEPAGLA,1,39610256,MS,D,1,reviewed
 rat,D3ZHY9,D3ZHY9_RAT,Rasal1,RAS protein activator like 1,398,,RSRRISFKGTPTEEQ,1,40963935,MS,D,1,reviewed
 rat,D3ZHY9,D3ZHY9_RAT,Rasal1,RAS protein activator like 1,576,,EGFLLKRKEEPASLA,1,40963935,MS,D,1,reviewed
-human,A0A8Q3SIZ5,A0A8Q3SIZ5_HUMAN,RASAL2,RAS protein activator like 2,2,,______MKWTLIVLC,1,39853940,MS,D,2,reviewed
+human,A0A8Q3SIZ5,A0A8Q3SIZ5_HUMAN,RASAL2,RAS protein activator like 2,2,,______MKWTLIVLC,1,39853940,MS,D,1,reviewed
 human,Q9UJF2,NGAP_HUMAN,RASAL2,Ras GTPase-activating protein nGAP (RAS protein activator-like 2),872,,TGQAQIRKVDQGGLG,2,39772686;42327952,MS,D,2,reviewed
 human,O14827,RGRF2_HUMAN,RASGRF2,Ras-specific guanine nucleotide-releasing factor 2,823,,KLKRSIQKAVLESAP,1,39772686,MS,D,1,reviewed
 rat,Q99JE4,RGRF2_RAT,Rasgrf2,Ras-specific guanine nucleotide-releasing factor 2,716,,REHLVDGKSPRLCRK,1,40963935,MS,D,2,reviewed
@@ -97296,8 +97296,8 @@ human,Q8N488,RYBP_HUMAN,RYBP,RING1 and YY1-binding protein (Apoptin-associating 
 human,Q8N488,RYBP_HUMAN,RYBP,RING1 and YY1-binding protein (Apoptin-associating protein 1) (APAP-1) (Death effector domain-associated factor) (DED-associated factor) (YY1 and E4TF1-associated factor 1),105,,ISPSVTKKNTNKKTK,2,41696360;38653238,MS,D,2,reviewed
 human,Q8N488,RYBP_HUMAN,RYBP,RING1 and YY1-binding protein (Apoptin-associating protein 1) (APAP-1) (Death effector domain-associated factor) (DED-associated factor) (YY1 and E4TF1-associated factor 1),119,,KPKSDILKDPPSEAN,1,38653238,MS,D,1,reviewed
 Cavia porcellus,A0A286XAX2,A0A286XAX2_CAVPO,Rybp,RING1 and YY1 binding protein,103,,EISPSVTKKNTNKKT,1,39246443,MS,D,1,reviewed
-human,D7UNU4,D7UNU4_HUMAN,RyR,Islet-type ryanodine receptor,28,,MLANTVEKSEGKFMM,1,39853940,MS,D,2,reviewed
-human,D7UNU4,D7UNU4_HUMAN,RyR,Islet-type ryanodine receptor,32,,TVEKSEGKFMMKTAQ,1,39853940,MS,D,2,reviewed
+human,D7UNU4,D7UNU4_HUMAN,RyR,Islet-type ryanodine receptor,28,,MLANTVEKSEGKFMM,1,39853940,MS,D,1,reviewed
+human,D7UNU4,D7UNU4_HUMAN,RyR,Islet-type ryanodine receptor,32,,TVEKSEGKFMMKTAQ,1,39853940,MS,D,1,reviewed
 mouse,E9PZQ0,RYR1_MOUSE,Ryr1,Ryanodine receptor 1 (RYR-1) (RyR1) (Skeletal muscle calcium release channel) (Skeletal muscle ryanodine receptor) (Skeletal muscle-type ryanodine receptor) (Type 1 ryanodine receptor),828,,RLHLQPIKEYRREGP,1,39935788,MS,D,1,reviewed
 mouse,E9PZQ0,RYR1_MOUSE,Ryr1,Ryanodine receptor 1 (RYR-1) (RyR1) (Skeletal muscle calcium release channel) (Skeletal muscle ryanodine receptor) (Skeletal muscle-type ryanodine receptor) (Type 1 ryanodine receptor),2361,,VVRLLIRKPECFGPA,1,39935788,MS,D,1,reviewed
 mouse,E9Q401,RYR2_MOUSE,Ryr2,Ryanodine receptor 2 (RYR-2) (RyR2) (Cardiac muscle ryanodine receptor) (Cardiac muscle ryanodine receptor-calcium release channel) (Type 2 ryanodine receptor),1801,,QMLTEAVKEGSLHAR,1,41089239,MS,,1,reviewed
@@ -101421,7 +101421,7 @@ mouse,P51881,ADT2_MOUSE,Slc25a5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 
 mouse,P51881,ADT2_MOUSE,Slc25a5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",245,,MMMQSGRKGTDIMYT,5,39496783;38676722;37851814;41089239;42695885,MS,D,5,reviewed
 mouse,P51881,ADT2_MOUSE,Slc25a5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",268,,IARDEGSKAFFKGAW,4,38676722;37851814;41844160;42695885,MS,D,4,reviewed
 mouse,P51881,ADT2_MOUSE,Slc25a5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",272,,EGSKAFFKGAWSNVL,3,38676722;38479452;42695885,MS,D,3,reviewed
-human,P05141,ADT2_HUMAN,SLC25A5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (ADP,ATP carrier protein, fibroblast isoform) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",10,,DAAVSFAKDFLAGGV,1,39853940,MS,D,2,reviewed
+human,P05141,ADT2_HUMAN,SLC25A5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (ADP,ATP carrier protein, fibroblast isoform) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",10,,DAAVSFAKDFLAGGV,1,39853940,MS,D,1,reviewed
 human,P05141,ADT2_HUMAN,SLC25A5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (ADP,ATP carrier protein, fibroblast isoform) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",23,,GVAAAISKTAVAPIE,16,39772686;39018247;42710626;36593272;39351192;40251569;43238211;40849487;39025375;39610256;37886975;36625413;41933727;42416903;39569522;38670996,MS,D,16,reviewed
 human,P05141,ADT2_HUMAN,SLC25A5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (ADP,ATP carrier protein, fibroblast isoform) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",33,,VAPIERVKLLLQVQH,26,39772686;39018247;42710626;36593272;39351192;42928233;40702467;40503938;40251569;41350284;40634292;41696360;41580599;40849487;40680721;42258760;42806865;42305479;40019223;40084702;35800753;38981044;41933727;39012622;39732660;41435694,MS,D,25,reviewed
 human,P05141,ADT2_HUMAN,SLC25A5,"ADP/ATP translocase 2 (ADP,ATP carrier protein 2) (ADP,ATP carrier protein, fibroblast isoform) (Adenine nucleotide translocator 2) (ANT 2) (Solute carrier family 25 member 5) [Cleaved into: ADP/ATP translocase 2, N-terminally processed]",43,,LQVQHASKQITADKQ,17,39018247;42736281;42710626;36593272;42928233;40503938;40251569;41350284;40634292;41888123;41580599;42258760;39025375;40019223;39610256;41933727;39012622,MS,D,15,reviewed
@@ -102047,7 +102047,7 @@ human,Q8WU79,SMAP2_HUMAN,SMAP2,Stromal membrane-associated protein 2,7,,_MTGKSVK
 pig,B2DCZ7,B2DCZ7_PIG,SMAP2,Stromal membrane-associated protein 1-like,34,,FCADCQSKGPRWASW,1,40781717,MS,D,1,reviewed
 human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),59,,KGEKKKEKNVSSFQL,20,39772686;39018247;42736281;36593272;40900785;41848315;40503938;42327952;41350284;40634292;41696360;41776188;40849487;38653238;40680721;42258760;40084702;40634431;41271679;39779673,MS,D,21,reviewed
 human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),67,,NVSSFQLKLAAKAPK,11,39772686;42736281;41848315;40503938;41350284;41696360;40849487;38653238;40680721;42258760;39569522,MS,D,12,reviewed
-human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),71,,FQLKLAAKAPKSEKE,2,41696360;39853940,MS,D,3,reviewed
+human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),71,,FQLKLAAKAPKSEKE,2,41696360;39853940,MS,D,2,reviewed
 human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),124,,PTSPLNMKLGRPRIK,4,42736281;41848315;40503938;42258760,MS,D,4,reviewed
 human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),135,,PRIKKDEKQSLISAG,1,42736281,MS,D,1,reviewed
 human,P28370,SMCA1_HUMAN,SMARCA1,SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 1 (SMARCA1) (SWI/SNF-related matrix-associated actin-dependent regulator of chromatin A1) (EC 3.6.4.-) (Global transcription activator SNF2L1) (Nucleosome-remodeling factor subunit SNF2L) (SNF2L) (SNF2 related chromatin remodeling ATPase 1),163,,ELLSESRKTSNVCIR,1,41580599,MS,D,1,reviewed
@@ -102437,8 +102437,8 @@ human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible h
 human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),905,,QGKNYNLKVTLPGLK,1,39772686,MS,D,1,reviewed
 human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1026,,KDVAPVEKTIKLLPS,1,39772686,MS,D,1,reviewed
 human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1223,,SISVRGIKFIPGPPG,1,39772686,MS,D,1,reviewed
-human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1318,,MPSNQQHKTDEKGRA,1,39853940,MS,D,2,reviewed
-human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1322,,QQHKTDEKGRANLGV,1,39853940,MS,D,2,reviewed
+human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1318,,MPSNQQHKTDEKGRA,1,39853940,MS,D,1,reviewed
+human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1322,,QQHKTDEKGRANLGV,1,39853940,MS,D,1,reviewed
 human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1344,,GEHTLQVKAIYNKSI,1,39772686,MS,D,1,reviewed
 human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1349,,QVKAIYNKSIIEGPI,6,39772686;42736281;39351192;40900785;40702467;43238211,MS,D,7,reviewed
 human,A6NHR9,SMHD1_HUMAN,SMCHD1,Structural maintenance of chromosomes flexible hinge domain-containing protein 1 (SMC hinge domain-containing protein 1) (EC 3.6.1.-),1802,,RNGKLYFKPIGDPVF,1,39772686,MS,D,1,reviewed
@@ -105835,7 +105835,7 @@ Candida albicans,Q5A397,Q5A397_CANAL,SSB1,Ribosome-associated molecular chaperon
 Candida albicans,Q5A397,Q5A397_CANAL,SSB1,Ribosome-associated molecular chaperone SSB1 (EC 3.6.4.10) (Heat shock protein SSB1) (Hsp70 chaperone Ssb),603,,RKAELALKRAVTKGM,1,41025657,MS,D,1,reviewed
 Candida albicans,Q5A397,Q5A397_CANAL,SSB1,Ribosome-associated molecular chaperone SSB1 (EC 3.6.4.10) (Heat shock protein SSB1) (Hsp70 chaperone Ssb),608,,ALKRAVTKGMATR__,1,41025657,MS,D,1,reviewed
 human,Q04837,SSBP_HUMAN,SSBP1,"Single-stranded DNA-binding protein, mitochondrial (Mt-SSB) (MtSSB) (PWP1-interacting protein 17)",51,,VLRQVEGKNPVTIFS,1,41057295,MS,D,1,reviewed
-human,Q04837,SSBP_HUMAN,SSBP1,"Single-stranded DNA-binding protein, mitochondrial (Mt-SSB) (MtSSB) (PWP1-interacting protein 17)",81,,QLGDVSQKTTWHRIS,5,42710626;43238211;39610256;42416903;39853940,MS,D,6,reviewed
+human,Q04837,SSBP_HUMAN,SSBP1,"Single-stranded DNA-binding protein, mitochondrial (Mt-SSB) (MtSSB) (PWP1-interacting protein 17)",81,,QLGDVSQKTTWHRIS,5,42710626;43238211;39610256;42416903;39853940,MS,D,5,reviewed
 human,Q04837,SSBP_HUMAN,SSBP1,"Single-stranded DNA-binding protein, mitochondrial (Mt-SSB) (MtSSB) (PWP1-interacting protein 17)",103,,DVAYQYVKKGSRIYL,10,39772686;39018247;42710626;36593272;42928233;40503938;41696360;43238211;40680721;39610256,MS,D,10,reviewed
 human,Q04837,SSBP_HUMAN,SSBP1,"Single-stranded DNA-binding protein, mitochondrial (Mt-SSB) (MtSSB) (PWP1-interacting protein 17)",104,,VAYQYVKKGSRIYLE,2,41696360;43238211,MS,D,2,reviewed
 human,Q04837,SSBP_HUMAN,SSBP1,"Single-stranded DNA-binding protein, mitochondrial (Mt-SSB) (MtSSB) (PWP1-interacting protein 17)",113,,SRIYLEGKIDYGEYM,1,42710626,MS,D,1,reviewed
@@ -107567,7 +107567,7 @@ mouse,Q9D5V6,SYAP1_MOUSE,Syap1,Synapse-associated protein 1 (BSD domain-containi
 human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),71,,FASAATKKITESVAE,16,39772686;39018247;42736281;36593272;39351192;40900785;41848315;42327952;41350284;40634292;41696360;41776188;40849487;38653238;40680721;40084702,MS,D,17,reviewed
 human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),91,,KKSVEEGKIDGIIDK,2,42736281;41776188,MS,D,2,reviewed
 human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),110,,DFQKEQKKFVEEQHT,9,39772686;39018247;42736281;39351192;40634292;41776188;40849487;40680721;42537908,MS,D,9,reviewed
-human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),183,,QEDELLSKMRFALVP,1,39853940,MS,D,2,reviewed
+human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),183,,QEDELLSKMRFALVP,1,39853940,MS,D,1,reviewed
 human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),191,,MRFALVPKLVKEEVF,7,39772686;42736281;41848315;40503938;41350284;40680721;40084702,MS,D,7,reviewed
 human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),194,,ALVPKLVKEEVFWRN,1,39772686,MS,D,1,reviewed
 human,Q96A49,SYAP1_HUMAN,SYAP1,Synapse-associated protein 1 (BSD domain-containing signal transducer and Akt interactor protein) (BSTA),254,,KTPPVVIKSQLKTQE,4,39772686;42736281;41848315;41776188,MS,D,4,reviewed
@@ -107601,9 +107601,9 @@ human,O95926,SYF2_HUMAN,SYF2,Pre-mRNA-splicing factor SYF2 (CCNDBP1-interactor) 
 human,O95926,SYF2_HUMAN,SYF2,Pre-mRNA-splicing factor SYF2 (CCNDBP1-interactor) (p29),228,,KAERFYGKYTAEIKQ,7,39018247;39351192;40702467;40251569;40849487;42258760;42593860,MS,D,7,reviewed
 human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),232,,KLSIPEGKKFDTLWQ,2,38359291;41896623,MS,D,2,reviewed
 human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),300,,IKSYSFPKPGHRKSS,4,39018247;40702467;41888123;42806865,MS,D,4,reviewed
-human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),375,,KLLTLEDKELGSGNF,1,39853940,MS,D,2,reviewed
-human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),386,,SGNFGTVKKGYYQMK,1,39853940,MS,D,2,reviewed
-human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),387,,GNFGTVKKGYYQMKK,1,39853940,MS,D,2,reviewed
+human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),375,,KLLTLEDKELGSGNF,1,39853940,MS,D,1,reviewed
+human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),386,,SGNFGTVKKGYYQMK,1,39853940,MS,D,1,reviewed
+human,P43405,KSYK_HUMAN,SYK,Tyrosine-protein kinase SYK (EC 2.7.10.2) (Spleen tyrosine kinase) (p72-Syk),387,,GNFGTVKKGYYQMKK,1,39853940,MS,D,1,reviewed
 mouse,Q80X82,SYMPK_MOUSE,Sympk,Symplekin,490,,KPESVLIKRRLSVQG,2,41772647;39533309,MS,D,2,reviewed
 mouse,Q80X82,SYMPK_MOUSE,Sympk,Symplekin,1161,,GLRLAQEKALKRQLE,1,39533309,MS,D,1,reviewed
 mouse,Q80X82,SYMPK_MOUSE,Sympk,Symplekin,1256,,AAVGSSSKDERSPQN,1,41772647,MS,D,1,reviewed
@@ -108722,7 +108722,7 @@ human,Q9BYX2,TBD2A_HUMAN,TBC1D2,TBC1 domain family member 2A (Armus) (Prostate a
 human,Q9BYX2,TBD2A_HUMAN,TBC1D2,TBC1 domain family member 2A (Armus) (Prostate antigen recognized and identified by SEREX 1) (PARIS-1),458,,QGKIEHLKDDMEAYR,1,43238211,MS,D,1,reviewed
 human,Q9UPU7,TBD2B_HUMAN,TBC1D2B,TBC1 domain family member 2B,305,,YKGKRPLKDIIGSYK,1,40634292,MS,D,1,reviewed
 human,Q9UPU7,TBD2B_HUMAN,TBC1D2B,TBC1 domain family member 2B,505,,TQNKFLNKEILELSA,1,42806865,MS,D,1,reviewed
-human,Q9UPU7,TBD2B_HUMAN,TBC1D2B,TBC1 domain family member 2B,541,,KLCQIESKYLILLQE,1,39853940,MS,D,2,reviewed
+human,Q9UPU7,TBD2B_HUMAN,TBC1D2B,TBC1 domain family member 2B,541,,KLCQIESKYLILLQE,1,39853940,MS,D,1,reviewed
 human,O60343,TBCD4_HUMAN,TBC1D4,TBC1 domain family member 4 (Akt substrate of 160 kDa) (AS160),68,,EIRRRSQKPEAGGCG,1,41580599,MS,D,1,reviewed
 human,O60343,TBCD4_HUMAN,TBC1D4,TBC1 domain family member 4 (Akt substrate of 160 kDa) (AS160),555,,ATSSGRFKLDILKNK,4,39351192;40251569;41696360;42258760,MS,D,4,reviewed
 human,O60343,TBCD4_HUMAN,TBC1D4,TBC1 domain family member 4 (Akt substrate of 160 kDa) (AS160),560,,RFKLDILKNKAKRSL,2,39772686;39351192,MS,D,2,reviewed
@@ -109308,7 +109308,7 @@ human,Q8WWU5,TCP11_HUMAN,TCP11,T-complex protein 11 homolog,236,,KFQELLNKQPSLLNH
 human,Q8WWU5,TCP11_HUMAN,TCP11,T-complex protein 11 homolog,417,,GQLQNIAKKENCVCS,1,42710626,MS,D,1,reviewed
 human,Q8WWU5,TCP11_HUMAN,TCP11,T-complex protein 11 homolog,418,,QLQNIAKKENCVCSV,1,42710626,MS,D,1,reviewed
 human,Q8WWU5,TCP11_HUMAN,TCP11,T-complex protein 11 homolog,499,,PAQALETKVESV___,1,42710626,MS,D,1,reviewed
-human,A0N4Y6,A0N4Y6_HUMAN,Tcr-alpha,HCG2039767,19,,QGTELSVKP______,1,39853940,MS,D,2,reviewed
+human,A0N4Y6,A0N4Y6_HUMAN,Tcr-alpha,HCG2039767,19,,QGTELSVKP______,1,39853940,MS,D,1,reviewed
 Caenorhabditis elegans,Q93573,TCTP_CAEEL,tct-1,Translationally-controlled tumor protein homolog (TCTP),31,,DDLVYEFKGKHVVRK,1,37847886,MS,D,1,reviewed
 Caenorhabditis elegans,Q93573,TCTP_CAEEL,tct-1,Translationally-controlled tumor protein homolog (TCTP),105,,NVIDHMEKNNRDKAD,1,37847886,MS,D,1,reviewed
 Caenorhabditis elegans,Q93573,TCTP_CAEEL,tct-1,Translationally-controlled tumor protein homolog (TCTP),117,,KADVDAFKKKIQGWV,1,37847886,MS,D,1,reviewed
@@ -109354,7 +109354,7 @@ human,Q9H7E2,TDRD3_HUMAN,TDRD3,Tudor domain-containing protein 3,457,,PDYFYDRKSQ
 human,Q9H7E2,TDRD3_HUMAN,TDRD3,Tudor domain-containing protein 3,473,,FSGIKIEKHFNVNTD,1,40900785,MS,D,1,reviewed
 human,Q8NHU6,TDRD7_HUMAN,TDRD7,Tudor domain-containing protein 7,315,,RSELDTEKVPLSPLP,1,39772686,MS,D,1,reviewed
 human,Q8NHU6,TDRD7_HUMAN,TDRD7,Tudor domain-containing protein 7,415,,LPTDKIQKDAGQAHG,1,39772686,MS,D,1,reviewed
-human,Q8NHU6,TDRD7_HUMAN,TDRD7,Tudor domain-containing protein 7,499,,ELMEDEMKEYYSKNP,1,39853940,MS,D,2,reviewed
+human,Q8NHU6,TDRD7_HUMAN,TDRD7,Tudor domain-containing protein 7,499,,ELMEDEMKEYYSKNP,1,39853940,MS,D,1,reviewed
 human,Q8NHU6,TDRD7_HUMAN,TDRD7,Tudor domain-containing protein 7,541,,VISTEENKIKVCYVD,1,39772686,MS,D,1,reviewed
 human,Q8NHU6,TDRD7_HUMAN,TDRD7,Tudor domain-containing protein 7,807,,DCSIKVTKVDETRGI,1,39772686,MS,D,1,reviewed
 human,B5MCY1,TDR15_HUMAN,TDRD15,Tudor domain-containing protein 15,262,,KFYCQLIKWTPELEN,1,41813817,MS,D,1,reviewed
@@ -113772,7 +113772,7 @@ pig,A0A287B0P4,A0A287B0P4_PIG,TPD52L2,TPD52 like 2,173,,MRNSATFKSFEDRVG,1,407817
 pig,A0A287B0P4,A0A287B0P4_PIG,TPD52L2,TPD52 like 2,185,,RVGTIKSKVVGGREN,1,40781717,MS,D,1,reviewed
 rat,Q6PCT3,TPD54_RAT,Tpd52l2,Tumor protein D54 (Tumor protein D52-like 2),112,,AYVKTSEKLGEWNEK,1,40963935,MS,D,1,reviewed
 rat,Q6PCT3,TPD54_RAT,Tpd52l2,Tumor protein D54 (Tumor protein D52-like 2),128,,TQSDLYKKTQETLSQ,1,39524337,MS,D,1,reviewed
-human,A0A087WZ07,A0A087WZ07_HUMAN,TPGS2,Tubulin polyglutamylase complex subunit 2,155,,LDPSKVFKSKNKIVI,1,39853940,MS,D,2,reviewed
+human,A0A087WZ07,A0A087WZ07_HUMAN,TPGS2,Tubulin polyglutamylase complex subunit 2,155,,LDPSKVFKSKNKIVI,1,39853940,MS,D,1,reviewed
 Oryza sativa,P48494,TPIS_ORYSJ,TPI,"Triosephosphate isomerase, cytosolic (TIM) (Triose-phosphate isomerase) (EC 5.3.1.1)",12,,FFVGGNWKCNGTTDQ,1,34264677,MS,D,1,reviewed
 mouse,P17751,TPIS_MOUSE,Tpi1,Triosephosphate isomerase (TIM) (EC 5.3.1.1) (Methylglyoxal synthase) (EC 4.2.3.3) (Triose-phosphate isomerase),6,,__MAPTRKFFVGGNW,5,41772647;39496783;38676722;38479452;39856050,MS,D,5,reviewed
 mouse,P17751,TPIS_MOUSE,Tpi1,Triosephosphate isomerase (TIM) (EC 5.3.1.1) (Methylglyoxal synthase) (EC 4.2.3.3) (Triose-phosphate isomerase),14,,FFVGGNWKMNGRKKC,1,39935788,MS,D,1,reviewed
@@ -114678,8 +114678,8 @@ human,Q9C040,TRIM2_HUMAN,TRIM2,Tripartite motif-containing protein 2 (EC 2.3.2.2
 human,Q9C040,TRIM2_HUMAN,TRIM2,Tripartite motif-containing protein 2 (EC 2.3.2.27) (E3 ubiquitin-protein ligase TRIM2) (RING finger protein 86) (RING-type E3 ubiquitin transferase TRIM2),464,,MYSTGKRKENPIEDD,3,39018247;42928233;39610256,MS,D,3,reviewed
 rat,D3ZQG6,TRIM2_RAT,Trim2,Tripartite motif-containing protein 2,483,,VGTKGRNKGEFTNLQ,1,40963935,MS,D,1,reviewed
 Cavia porcellus,H0V715,H0V715_CAVPO,Trim2,Tripartite motif-containing protein 2 (EC 2.3.2.27) (E3 ubiquitin-protein ligase TRIM2) (RING-type E3 ubiquitin transferase TRIM2),464,,MYSTGKRKENPIEDD,1,39246443,MS,D,1,reviewed
-human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,3,,_____MAKREDSPGP,1,39853940,MS,D,2,reviewed
-human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,17,,PEVQPMDKQFLVCSI,1,39853940,MS,D,2,reviewed
+human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,3,,_____MAKREDSPGP,1,39853940,MS,D,1,reviewed
+human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,17,,PEVQPMDKQFLVCSI,1,39853940,MS,D,1,reviewed
 human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,159,,RDVVEQHKAALQRQL,1,39772686,MS,D,1,reviewed
 human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,232,,TICGAKQKVLQSQLD,1,39772686,MS,D,1,reviewed
 human,O75382,TRIM3_HUMAN,TRIM3,Tripartite motif-containing protein 3,464,,YSTGGKRKDNPIEDE,2,39772686;39610256,MS,D,2,reviewed
@@ -114977,7 +114977,7 @@ Cavia porcellus,H0W524,H0W524_CAVPO,Trir,Telomerase RNA component interacting RN
 Cavia porcellus,H0W524,H0W524_CAVPO,Trir,Telomerase RNA component interacting RNase,145,,EDEVLTSKGDAWAKY,1,39246443,MS,D,1,reviewed
 Cavia porcellus,H0W524,H0W524_CAVPO,Trir,Telomerase RNA component interacting RNase,169,,HQCGDDDKTRPLVK_,1,39246443,MS,D,1,reviewed
 human,Q9H3H1,MOD5_HUMAN,TRIT1,tRNA dimethylallyltransferase (EC 2.5.1.75) (Isopentenyl-diphosphate:tRNA isopentenyltransferase) (IPP transferase) (IPPT) (hGRO1) (tRNA isopentenyltransferase 1) (IPTase),176,,VDPEMAAKLHPHDKR,1,42928233,MS,D,1,reviewed
-human,Q9H3H1,MOD5_HUMAN,TRIT1,tRNA dimethylallyltransferase (EC 2.5.1.75) (Isopentenyl-diphosphate:tRNA isopentenyltransferase) (IPP transferase) (IPPT) (hGRO1) (tRNA isopentenyltransferase 1) (IPTase),375,,QSFIQGHKPTATPIK,1,39853940,MS,D,2,reviewed
+human,Q9H3H1,MOD5_HUMAN,TRIT1,tRNA dimethylallyltransferase (EC 2.5.1.75) (Isopentenyl-diphosphate:tRNA isopentenyltransferase) (IPP transferase) (IPPT) (hGRO1) (tRNA isopentenyltransferase 1) (IPTase),375,,QSFIQGHKPTATPIK,1,39853940,MS,D,1,reviewed
 rat,D4A175,D4A175_RAT,Trit1,tRNA dimethylallyltransferase (EC 2.5.1.75),196,,AKLHPHDKRKVARSL,1,41764208,MS,D,1,reviewed
 Streptococcus mutans,Q8DT33,Q8DT33_STRMU,trk,Trk system potassium uptake protein TrkA,161,,NIPPLLDKKKIEEVL,1,40845146,MS,D,1,reviewed
 Streptococcus mutans,Q8DT33,Q8DT33_STRMU,trk,Trk system potassium uptake protein TrkA,163,,PPLLDKKKIEEVLPI,1,37669396,MS,D,1,reviewed
@@ -116630,7 +116630,7 @@ rat,Q9Z0J5,TRXR2_RAT,Txnrd2,"Thioredoxin reductase 2, mitochondrial",184,,KVTQLS
 rat,Q9Z0J5,TRXR2_RAT,Txnrd2,"Thioredoxin reductase 2, mitochondrial",331,,TRNLNLEKAGVNTNP,1,40963935,MS,D,1,reviewed
 mouse,Q99MD6,TRXR3_MOUSE,Txnrd3,Thioredoxin reductase 3 (EC 1.8.1.9) (Thioredoxin and glutathione reductase) (Thioredoxin reductase TR2),21,,QTSPGLGKVGVLPNR,1,41772647,MS,D,1,reviewed
 human,Q86VQ6,TRXR3_HUMAN,TXNRD3,Thioredoxin reductase 3 (EC 1.8.1.9) (Thioredoxin and glutathione reductase) (Thioredoxin reductase 3 intronic transcript 1) (Thioredoxin reductase 3 neighbor gene) (Thioredoxin reductase TR2),229,,QALCDSRKFGWEYNQ,1,42710626,MS,D,1,reviewed
-human,K7EJR6,K7EJR6_HUMAN,TYK2,Tyrosine kinase 2,53,,LGEGHFGKVSLYCYD,1,39853940,MS,D,2,reviewed
+human,K7EJR6,K7EJR6_HUMAN,TYK2,Tyrosine kinase 2,53,,LGEGHFGKVSLYCYD,1,39853940,MS,D,1,reviewed
 human,P19971,TYPH_HUMAN,TYMP,Thymidine phosphorylase (TP) (EC 2.4.2.4) (Gliostatin) (Platelet-derived endothelial cell growth factor) (PD-ECGF) (TdRPase),115,,WRQQLVDKHSTGGVG,2,39772686;36593272,MS,D,2,reviewed
 human,P19971,TYPH_HUMAN,TYMP,Thymidine phosphorylase (TP) (EC 2.4.2.4) (Gliostatin) (Platelet-derived endothelial cell growth factor) (PD-ECGF) (TdRPase),275,,AALTAMDKPLGRCVG,5,39018247;36593272;42928233;42305479;39407253,MS,D,6,reviewed
 human,P04818,TYSY_HUMAN,TYMS,Thymidylate synthase,77,,EFPLLTTKRVFWKGV,1,41696360,MS,D,1,reviewed
@@ -117111,8 +117111,8 @@ human,Q969T4,UB2E3_HUMAN,UBE2E3,Ubiquitin-conjugating enzyme E2 E3 (EC 2.3.2.23)
 human,Q969T4,UB2E3_HUMAN,UBE2E3,Ubiquitin-conjugating enzyme E2 E3 (EC 2.3.2.23) (E2 ubiquitin-conjugating enzyme E3) (UbcH9) (Ubiquitin carrier protein E3) (Ubiquitin-conjugating enzyme E2-23 kDa) (Ubiquitin-protein ligase E3),86,,PNCSAGPKGDNIYEW,1,41057295,MS,D,1,reviewed
 pig,A0A4X1U1G1,A0A4X1U1G1_PIG,UBE2E3,E2 ubiquitin-conjugating enzyme (EC 2.3.2.23),58,,LSSKTTAKLSTSAKR,1,40781717,MS,D,1,reviewed
 human,Q969M7,UBE2F_HUMAN,UBE2F,NEDD8-conjugating enzyme UBE2F (EC 2.3.2.34) (NEDD8 carrier protein UBE2F) (NEDD8 protein ligase UBE2F) (NEDD8-conjugating enzyme 2) (RING-type E3 NEDD8 transferase UBE2F) (Ubiquitin-conjugating enzyme E2 F),7,,_MLTLASKLKRDDGL,3,39351192;40702467;40251569,MS,D,3,reviewed
-human,K7EPR7,K7EPR7_HUMAN,UBE2G1,Ubiquitin conjugating enzyme E2 G1,2,,______MKFITEIWH,1,39853940,MS,D,2,reviewed
-human,K7EPR7,K7EPR7_HUMAN,UBE2G1,Ubiquitin conjugating enzyme E2 G1,14,,IWHPNVDKNGDVCIS,1,39853940,MS,D,2,reviewed
+human,K7EPR7,K7EPR7_HUMAN,UBE2G1,Ubiquitin conjugating enzyme E2 G1,2,,______MKFITEIWH,1,39853940,MS,D,1,reviewed
+human,K7EPR7,K7EPR7_HUMAN,UBE2G1,Ubiquitin conjugating enzyme E2 G1,14,,IWHPNVDKNGDVCIS,1,39853940,MS,D,1,reviewed
 human,P60604,UB2G2_HUMAN,UBE2G2,Ubiquitin-conjugating enzyme E2 G2,153,,DDREQFYKIAKQIVQ,1,39772686,MS,D,1,reviewed
 human,P60604,UB2G2_HUMAN,UBE2G2,Ubiquitin-conjugating enzyme E2 G2,156,,EQFYKIAKQIVQKSL,1,39772686,MS,D,1,reviewed
 human,H7C4M9,H7C4M9_HUMAN,UBE2H,Ubiquitin-conjugating enzyme E2 H (EC 2.3.2.23) (EC 2.3.2.24) ((E3-independent) E2 ubiquitin-conjugating enzyme H) (E2 ubiquitin-conjugating enzyme H) (Ubiquitin carrier protein H) (Ubiquitin-conjugating enzyme E2-20K) (Ubiquitin-protein ligase H),56,,LPDKYPFKSPSIEL_,1,43238211,MS,D,1,reviewed
@@ -121518,7 +121518,7 @@ human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (
 human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS) [Cleaved into: Tyrosine--tRNA ligase, cytoplasmic, N-terminally processed]",482,,GQPDEELKPKKKVFE,3,39772686;42736281;42537908,MS,D,3,reviewed
 human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS) [Cleaved into: Tyrosine--tRNA ligase, cytoplasmic, N-terminally processed]",484,,PDEELKPKKKVFEKL,1,42806865,MS,D,1,reviewed
 human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS) [Cleaved into: Tyrosine--tRNA ligase, cytoplasmic, N-terminally processed]",490,,PKKKVFEKLQADFKI,2,39772686;43238211,MS,D,2,reviewed
-human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS) [Cleaved into: Tyrosine--tRNA ligase, cytoplasmic, N-terminally processed]",513,,KQTNFMTKLGSISCK,3,42710626;38653238;39853940,MS,D,4,reviewed
+human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS) [Cleaved into: Tyrosine--tRNA ligase, cytoplasmic, N-terminally processed]",513,,KQTNFMTKLGSISCK,3,42710626;38653238;39853940,MS,D,3,reviewed
 human,P54577,SYYC_HUMAN,YARS1,"Tyrosine--tRNA ligase, cytoplasmic (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS) [Cleaved into: Tyrosine--tRNA ligase, cytoplasmic, N-terminally processed]",520,,KLGSISCKSLKGGNI,1,39772686,MS,D,1,reviewed
 pig,I3L804,I3L804_PIG,YARS1,Tyrosine--tRNA ligase (EC 6.1.1.1) (Tyrosyl-tRNA synthetase),26,,QEVLGEEKLKEILKE,1,40781717,MS,D,1,reviewed
 pig,I3L804,I3L804_PIG,YARS1,Tyrosine--tRNA ligase (EC 6.1.1.1) (Tyrosyl-tRNA synthetase),119,,LEKLKFIKGTDYQLS,1,40781717,MS,D,1,reviewed
@@ -122897,7 +122897,7 @@ human,O60293,ZC3H1_HUMAN,ZFC3H1,Zinc finger C3H1 domain-containing protein (Coil
 human,O60293,ZC3H1_HUMAN,ZFC3H1,Zinc finger C3H1 domain-containing protein (Coiled-coil domain-containing protein 131) (Proline/serine-rich coiled-coil protein 2),870,,NAEAKITKLTEQLQA,1,39772686,MS,D,1,reviewed
 human,O60293,ZC3H1_HUMAN,ZFC3H1,Zinc finger C3H1 domain-containing protein (Coiled-coil domain-containing protein 131) (Proline/serine-rich coiled-coil protein 2),1066,,KHTDTANKECINKLN,1,40019223,MS,D,1,reviewed
 human,O60293,ZC3H1_HUMAN,ZFC3H1,Zinc finger C3H1 domain-containing protein (Coiled-coil domain-containing protein 131) (Proline/serine-rich coiled-coil protein 2),1074,,ECINKLNKNTVEKPE,1,39772686,MS,D,1,reviewed
-human,O60293,ZC3H1_HUMAN,ZFC3H1,Zinc finger C3H1 domain-containing protein (Coiled-coil domain-containing protein 131) (Proline/serine-rich coiled-coil protein 2),1895,,QILKLQAKMFTYNIP,1,39853940,MS,D,2,reviewed
+human,O60293,ZC3H1_HUMAN,ZFC3H1,Zinc finger C3H1 domain-containing protein (Coiled-coil domain-containing protein 131) (Proline/serine-rich coiled-coil protein 2),1895,,QILKLQAKMFTYNIP,1,39853940,MS,D,1,reviewed
 human,Q15911,ZFHX3_HUMAN,ZFHX3,Zinc finger homeobox protein 3 (AT motif-binding factor 1) (AT-binding transcription factor 1) (Alpha-fetoprotein enhancer-binding protein) (Zinc finger homeodomain protein 3) (ZFH-3),258,,AKSSCVSKDVPNNVD,1,41848315,MS,D,1,reviewed
 human,Q15911,ZFHX3_HUMAN,ZFHX3,Zinc finger homeobox protein 3 (AT motif-binding factor 1) (AT-binding transcription factor 1) (Alpha-fetoprotein enhancer-binding protein) (Zinc finger homeodomain protein 3) (ZFH-3),1030,,KANEWRLKCVAIGNP,2,40503938;42327952,MS,D,2,reviewed
 human,Q15911,ZFHX3_HUMAN,ZFHX3,Zinc finger homeobox protein 3 (AT motif-binding factor 1) (AT-binding transcription factor 1) (Alpha-fetoprotein enhancer-binding protein) (Zinc finger homeodomain protein 3) (ZFH-3),1194,,TDSPATSKRISFPGS,6,39351192;41848315;40503938;40251569;42327952;41776188,MS,D,6,reviewed
@@ -123795,8 +123795,8 @@ human,Q92618,ZN516_HUMAN,ZNF516,Zinc finger protein 516,977,,APDSLKAKFSAQPQG,9,3
 human,Q92618,ZN516_HUMAN,ZNF516,Zinc finger protein 516,1005,,PPREPPSKAAQELRT,11,39772686;42736281;40900785;41848315;40702467;40503938;42327952;40634292;41580599;38653238;42258760,MS,D,11,reviewed
 human,Q92618,ZN516_HUMAN,ZNF516,Zinc finger protein 516,1143,,TTSADAPKQGRDHSN,1,39772686,MS,D,1,reviewed
 rat,Q499R0,Z518A_RAT,Znf518a,Zinc finger protein 518A,197,,YTLLDLTKHFTSKHC,1,40963935,MS,D,1,reviewed
-human,Q9C0D4,Z518B_HUMAN,ZNF518B,Zinc finger protein 518B,387,,GNSERMVKEKGSNEQ,1,39853940,MS,D,2,reviewed
-human,Q9C0D4,Z518B_HUMAN,ZNF518B,Zinc finger protein 518B,389,,SERMVKEKGSNEQEK,1,39853940,MS,D,2,reviewed
+human,Q9C0D4,Z518B_HUMAN,ZNF518B,Zinc finger protein 518B,387,,GNSERMVKEKGSNEQ,1,39853940,MS,D,1,reviewed
+human,Q9C0D4,Z518B_HUMAN,ZNF518B,Zinc finger protein 518B,389,,SERMVKEKGSNEQEK,1,39853940,MS,D,1,reviewed
 human,Q96K83,ZN521_HUMAN,ZNF521,Zinc finger protein 521 (Early hematopoietic zinc finger protein) (LYST-interacting protein 3),13,,QAKPRSLKDPNCKLE,1,39772686,MS,D,1,reviewed
 human,Q96K83,ZN521_HUMAN,ZNF521,Zinc finger protein 521 (Early hematopoietic zinc finger protein) (LYST-interacting protein 3),190,,FSRSDHLKIHLKTHT,1,41350284,MS,D,1,reviewed
 human,Q96K83,ZN521_HUMAN,ZNF521,Zinc finger protein 521 (Early hematopoietic zinc finger protein) (LYST-interacting protein 3),399,,DMTGPSSKQAKVTYS,1,39772686,MS,D,1,reviewed
@@ -124194,7 +124194,7 @@ human,Q9Y5V0,ZN706_HUMAN,ZNF706,Transcriptional regulator ZNF706 (Zinc finger pr
 human,Q9Y5V0,ZN706_HUMAN,ZNF706,Transcriptional regulator ZNF706 (Zinc finger protein 706),64,,HFESKHPKTPLPPEL,1,39351192,MS,D,1,reviewed
 pig,A0A8W4FLV5,A0A8W4FLV5_PIG,ZNF706,Transcriptional regulator ZNF706 (Zinc finger protein 706),7,,_MARGQQKIQSQQKN,1,40781717,MS,D,1,reviewed
 human,Q8N972,ZN709_HUMAN,ZNF709,Zinc finger protein 709,194,,ERTHTGEKPYECKEC,1,41350284,MS,D,1,reviewed
-human,Q8N972,ZN709_HUMAN,ZNF709,Zinc finger protein 709,306,,ERIHTGEKPYKCKKC,1,39853940,MS,D,2,reviewed
+human,Q8N972,ZN709_HUMAN,ZNF709,Zinc finger protein 709,306,,ERIHTGEKPYKCKKC,1,39853940,MS,D,1,reviewed
 human,Q9Y462,ZN711_HUMAN,ZNF711,Zinc finger protein 711 (Zinc finger protein 6),521,,FRHPSELKKHMRTHT,2,42305479;37919786,MS,D,2,reviewed
 human,Q9Y462,ZN711_HUMAN,ZNF711,Zinc finger protein 711 (Zinc finger protein 6),522,,RHPSELKKHMRTHTG,2,42305479;37919786,MS,D,2,reviewed
 human,Q9BY31,ZN717_HUMAN,ZNF717,Zinc finger protein 717 (Krueppel-like factor X17),868,,QRTHTGEKPYECKEC,1,41350284,MS,D,1,reviewed
